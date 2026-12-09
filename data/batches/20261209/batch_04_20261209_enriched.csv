@@ -1,0 +1,763 @@
+ticker,name,sector,industry,exchange,close,avg_volume_50d,market_cap,atr14,sma50,sma200,atr_extension,rs_3m,rs_6m,rs_12m,rs_score,rs_percentile,trend_strength,stage,52w_high,52w_low,pct_from_52w_high,rts_composite,rts_grade,rts_grade_rank,colour_band,run_date
+KLBAY,Klabin S.A.,Basic Materials,Paper & Paper Products,PNK,5.37,4351,16423276544,0.1837,6.51,6.97,-6.2094,-25.69,-16.16,-27.82,-23.2,0.0,5.0,4,10.23,5.3,-47.5,0.0,,8,,20261209
+VEMLF,Venture Corporation Limited,Technology,Electronic Components,PNK,12.78,0,3665463808,0.0003,12.78,12.79,0.0,5.62,-4.5,42.2,16.71,0.0,49.0,3,14.16,9.16,-9.75,0.0,,8,,20261209
+TAC,TransAlta Corporation,Utilities,Utilities - Independent Power Producers,NYSE,14.33,1587648,4532578816,0.5393,13.0,12.87,2.4664,21.22,17.15,-3.3,9.99,0.0,82.5,2,15.67,11.38,-8.55,0.0,,8,,20261209
+RXO,"RXO, Inc.",Industrials,Trucking,NYSE,29.48,3550426,4862756864,0.5134,28.05,22.78,2.7796,51.86,2.46,97.52,52.83,0.0,87.5,2,29.9,11.18,-1.4,0.0,,8,,20261209
+VEMLY,Venture Corporation Limited,Technology,Electronic Components,PNK,53.65,257,3077498368,1.0487,59.86,63.43,-5.9245,-14.06,-23.9,-13.1,-17.12,0.0,5.0,4,72.94,52.15,-26.45,0.0,,8,,20261209
+HCHDF,Hochschild Mining plc,Basic Materials,Other Precious Metals & Mining,OQX,5.88,14503,3025015552,0.28,6.13,7.36,-0.9106,-29.25,-13.78,-2.04,-12.95,0.0,25.75,4,11.23,4.84,-47.64,0.0,,8,,20261209
+SLGN,Silgan Holdings Inc.,Consumer Cyclical,Packaging & Containers,NYSE,40.45,1095818,4274837504,1.1708,39.14,40.35,1.118,10.76,6.8,-0.05,5.05,0.0,88.75,3,49.55,33.7,-18.37,0.0,,8,,20261209
+SOHVY,"Sumitomo Heavy Industries, Ltd.",Industrials,Specialty Industrial Machinery,PNK,7.68,522,3640145152,0.2994,8.45,8.48,-2.5766,-11.24,-0.34,11.61,1.72,0.0,20.75,4,10.16,6.69,-24.41,0.0,,8,,20261209
+TUIFF,TUI AG,Consumer Cyclical,Travel Services,PNK,7.4,60,3754989824,0.1011,7.91,8.04,-5.0628,-5.0,-3.9,-30.88,-14.97,0.0,37.0,4,11.0,7.1,-32.73,0.0,,8,,20261209
+GCWOF,"GCC, S.A.B. de C.V.",Basic Materials,Building Materials,PNK,8.6,3067,2805006336,0.0742,9.32,10.81,-9.7471,-17.91,-23.2,-12.07,-17.43,0.0,0.0,4,12.43,8.54,-30.81,0.0,,8,,20261209
+WPP,WPP plc,Communication Services,Advertising Agencies,NYSE,27.75,292868,5985832960,0.7208,26.4,20.96,1.8709,18.5,53.03,43.8,40.7,0.0,90.0,2,28.77,14.81,-3.55,0.0,,8,,20261209
+KRC,Kilroy Realty Corporation,Real Estate,REIT - Office,NYSE,33.66,1516001,3953116160,0.9995,35.14,34.0,-1.477,1.71,-8.87,-18.8,-10.2,0.0,59.0,3,41.38,27.36,-18.66,0.0,,8,,20261209
+ATMU,Atmus Filtration Technologies Inc.,Consumer Cyclical,Auto Parts,NYSE,55.14,704971,4477618176,1.9361,49.13,52.05,3.1044,23.67,15.46,-0.79,11.01,0.0,86.25,3,66.5,40.75,-17.08,0.0,,8,,20261209
+HP,"Helmerich & Payne, Inc.",Energy,Oil & Gas Drilling,NYSE,35.62,1139840,3560834304,1.4334,37.17,37.13,-1.081,-14.11,-3.63,15.64,1.46,0.0,36.5,4,48.17,27.04,-26.05,0.0,,8,,20261209
+PONY,Pony AI Inc.,Technology,Information Technology Services,NASDAQ,2.96,4102871,1288204544,0.2636,4.66,7.85,-6.44,-51.46,-64.32,-85.93,-69.75,0.0,6.25,4,17.67,2.82,-83.24,0.0,,8,,20261209
+SZGPY,Salzgitter AG,Basic Materials,Steel,PNK,5.37,1678,3080414208,0.145,5.29,5.73,0.5737,-16.74,-23.14,18.49,-4.89,0.0,40.75,3,7.99,3.72,-32.79,0.0,,8,,20261209
+UCB,"United Community Banks, Inc.",Financial Services,Banks - Regional,NYSE,33.01,930104,3947780096,0.8008,35.47,33.98,-3.0734,-0.34,0.5,2.63,1.14,0.0,43.25,3,38.63,29.38,-14.55,0.0,,8,,20261209
+IPGLF,Interpump Group S.p.A.,Industrials,Specialty Industrial Machinery,PNK,51.0,0,5359804416,0.0,51.0,50.9,0.0,5.62,1.95,5.74,4.38,0.0,62.0,3,56.8,37.25,-10.21,0.0,,8,,20261209
+AMRX,"Amneal Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,22.74,3263926,7922905600,0.7849,20.88,16.7,2.3661,36.58,56.02,79.92,60.72,0.0,86.25,2,23.88,11.71,-4.77,0.0,,8,,20261209
+FLNC,"Fluence Energy, Inc.",Industrials,Electrical Equipment & Parts,NASDAQ,5.14,8413715,1001245760,0.5013,5.74,13.05,-1.2037,-44.46,-76.87,-85.33,-72.15,0.0,7.5,4,33.51,3.41,-84.66,0.0,,8,,20261209
+MWA,"Mueller Water Products, Inc.",Industrials,Specialty Industrial Machinery,NYSE,22.96,1471754,3570923520,0.5642,22.93,25.19,0.0531,0.78,-10.35,-12.3,-8.35,0.0,70.75,3,31.0,20.9,-25.94,0.0,,8,,20261209
+SPASF,SATS Ltd.,Industrials,Airports & Air Services,PNK,2.8,128,4161964800,0.0058,2.84,3.01,-7.1752,-10.4,7.21,17.34,6.86,0.0,24.0,4,3.84,2.28,-27.08,0.0,,8,,20261209
+PEYUF,Peyto Exploration & Development Corp.,Energy,Oil & Gas E&P,PNK,17.62,113773,3639515392,0.4964,17.3,17.67,0.6396,4.57,2.56,3.96,3.62,0.0,77.0,3,21.26,15.09,-17.12,0.0,,8,,20261209
+ACRXF,"Acerinox, S.A.",Basic Materials,Steel,PNK,17.65,6,4397651968,0.0214,18.51,16.97,-40.0148,-3.24,-0.88,48.11,18.13,0.0,37.0,3,20.7,11.92,-14.73,0.0,,8,,20261209
+BLLN,"BillionToOne, Inc.",Healthcare,Diagnostics & Research,NASDAQ,103.91,636690,4964284416,6.3574,104.04,98.6,-0.0212,9.54,2.71,-13.7,-2.15,0.0,48.25,3,150.44,61.96,-30.93,0.0,,8,,20261209
+CVCO,"Cavco Industries, Inc.",Consumer Cyclical,Residential Construction,NASDAQ,675.34,107371,5153121792,24.031,608.8,559.91,2.769,30.1,18.0,9.93,17.8,0.0,86.25,2,719.55,443.34,-6.14,0.0,,8,,20261209
+POWI,"Power Integrations, Inc.",Technology,Semiconductors,NASDAQ,40.2,782498,2246458112,2.8362,45.61,58.01,-1.9076,-13.97,-44.47,5.11,-17.01,0.0,11.25,4,91.18,35.22,-55.91,0.0,,8,,20261209
+TDW,Tidewater Inc.,Energy,Oil & Gas Equipment & Services,NYSE,80.3,593214,3988057600,3.4513,79.22,80.73,0.3126,-8.97,11.0,32.56,14.63,0.0,50.75,3,101.58,49.54,-20.95,0.0,,8,,20261209
+SKY,"Champion Homes, Inc.",Consumer Cyclical,Residential Construction,NYSE,95.05,614004,5110091264,3.4404,87.8,82.93,2.1076,18.86,23.65,4.55,14.81,0.0,85.0,2,100.01,63.87,-4.96,0.0,,8,,20261209
+ENVA,"Enova International, Inc.",Financial Services,Credit Services,NYSE,167.13,353669,4088013056,6.274,171.92,185.42,-0.7631,-20.64,-5.62,16.67,-0.46,0.0,36.5,4,267.45,129.25,-37.51,0.0,,8,,20261209
+EDVGF,Endeavour Group Limited,Consumer Defensive,Beverages - Wineries & Distilleries,PNK,2.43,85,4372592128,0.0113,2.16,2.27,24.8392,11.03,21.3,-4.07,8.58,0.0,75.0,3,2.79,1.9,-12.72,0.0,,8,,20261209
+SZGPF,Salzgitter AG,Basic Materials,Steel,PNK,53.71,187,3081228544,1.6038,52.07,56.11,1.0265,-4.56,-28.24,21.16,-2.56,0.0,39.5,3,76.94,41.0,-30.19,0.0,,8,,20261209
+BNL,"Broadstone Net Lease, Inc.",Real Estate,REIT - Diversified,NYSE,18.15,2471890,3635084544,0.377,17.9,19.34,0.6659,-6.23,-9.5,4.03,-3.27,0.0,48.25,3,23.1,16.7,-21.43,0.0,,8,,20261209
+CDPYF,Canadian Apartment Properties Real Estate Investment Trust,Real Estate,REIT - Residential,PNK,22.08,61540,3389509632,0.3921,21.95,24.02,0.3362,0.71,-10.17,-19.71,-11.27,0.0,48.25,3,28.73,20.29,-23.15,0.0,,8,,20261209
+VEON,VEON Ltd.,Communication Services,Telecom Services,NASDAQ,78.44,178851,5401472000,3.9008,79.22,60.89,-0.2007,25.43,60.43,49.04,47.12,0.0,74.5,3,89.0,44.0,-11.87,0.0,,8,,20261209
+NGXXF,NGEx Minerals Ltd.,Basic Materials,Other Industrial Metals & Mining,OQX,12.53,40673,2717240576,0.7109,14.67,18.0,-3.0124,-33.95,-24.19,-37.48,-31.95,0.0,10.0,4,23.6,10.83,-46.91,0.0,,8,,20261209
+MNGPF,Man Group Plc,Financial Services,Asset Management,PNK,4.06,161,4499453952,0.0453,4.08,3.91,-0.4682,4.75,6.68,46.43,22.1,0.0,37.0,3,4.66,2.84,-12.88,0.0,,8,,20261209
+GFF,Griffon Corporation,Industrials,Building Products & Equipment,NYSE,103.27,351342,4644827648,3.6266,100.01,91.29,0.8995,10.82,13.66,34.31,21.21,0.0,85.0,2,109.36,67.51,-5.57,0.0,,8,,20261209
+SNNRF,Sunrise Communications AG,Unknown,Unknown,PNK,45.87,1507,0,1.5729,50.34,54.53,-2.8437,-21.56,-17.92,-21.22,-20.15,0.0,2.5,4,62.58,44.97,-26.7,0.0,,8,,20261209
+GPI,"Group 1 Automotive, Inc.",Consumer Cyclical,Auto & Truck Dealerships,NYSE,235.07,217506,2808453888,10.5422,250.32,292.39,-1.4467,-13.37,-26.87,-48.18,-32.02,0.0,8.75,4,429.0,224.65,-45.21,0.0,,8,,20261209
+NDGPY,Nine Dragons Paper (Holdings) Limited,Basic Materials,Paper & Paper Products,PNK,10.36,901,2430570240,0.3513,12.21,16.47,-5.2541,-38.6,-40.57,-35.08,-37.89,0.0,7.5,4,22.8,9.65,-54.56,0.0,,8,,20261209
+SNYYF,Sany Heavy Equipment International Holdings Company Limited,Industrials,Farm & Heavy Construction Machinery,PNK,0.83,5760,2735073280,0.0273,0.92,1.17,-3.3972,-31.29,-11.94,-21.65,-20.66,0.0,0.0,4,2.14,0.77,-61.15,0.0,,8,,20261209
+CWLLF,Cowell e Holdings Inc.,Technology,Electronic Components,PNK,2.69,5,2266386432,0.0036,2.84,2.69,-41.37,-4.42,-8.08,-31.43,-16.5,0.0,25.0,3,4.46,2.69,-39.69,0.0,,8,,20261209
+BETA,"BETA Technologies, Inc.",Industrials,Aerospace & Defense,NYSE,17.66,2653366,4149448192,1.5708,20.47,19.01,-1.7878,-7.6,8.45,-44.57,-16.77,0.0,20.75,4,32.7,13.43,-45.99,0.0,,8,,20261209
+OII,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services,NYSE,34.78,908995,3461640960,1.383,38.64,40.76,-2.7892,-23.52,-9.62,22.32,-0.32,0.0,10.0,4,54.25,23.2,-35.89,0.0,,8,,20261209
+KTB,"Kontoor Brands, Inc.",Consumer Cyclical,Apparel Manufacturing,NYSE,78.91,768633,4309432320,2.9862,75.21,73.76,1.2391,23.05,4.91,0.56,7.7,0.0,90.0,2,88.96,56.19,-11.3,0.0,,8,,20261209
+HGV,Hilton Grand Vacations Inc.,Consumer Cyclical,Resorts & Casinos,NYSE,42.53,1277333,3224740608,1.4501,40.02,44.32,1.7311,10.37,-11.54,-6.38,-4.0,0.0,77.0,3,55.4,33.98,-23.23,0.0,,8,,20261209
+NINOY,Nikon Corporation,Consumer Cyclical,Leisure,PNK,9.55,2221,3146467072,0.4704,10.66,11.95,-2.3693,-11.47,-13.81,-26.26,-18.21,0.0,5.0,4,15.0,8.99,-36.33,0.0,,8,,20261209
+PII,Polaris Inc.,Consumer Cyclical,Recreational Vehicles,NYSE,61.05,840523,3475330304,2.3469,59.14,61.0,0.8132,8.81,-9.07,-12.43,-5.94,0.0,88.75,3,77.98,47.14,-21.71,0.0,,8,,20261209
+SNPHY,"Santen Pharmaceutical Co., Ltd.",Healthcare,Drug Manufacturers - General,PNK,12.44,2285,4002924800,0.4111,11.69,11.65,1.818,11.26,2.94,18.12,11.09,0.0,87.5,2,13.93,9.86,-10.7,0.0,,8,,20261209
+NP,Neptune Insurance Holdings Inc.,Financial Services,Insurance Brokers,NYSE,28.09,671157,3865999360,1.1041,28.32,28.1,-0.2081,-6.41,12.91,6.9,5.68,0.0,34.0,4,35.15,14.78,-20.09,0.0,,8,,20261209
+MANDF,Mandatum Oyj,Financial Services,Financial Conglomerates,PNK,6.48,17,3260812288,0.0129,6.76,6.94,-21.491,-4.88,-13.43,-0.56,-6.15,0.0,24.0,4,8.6,4.23,-24.69,0.0,,8,,20261209
+BFLBF,Bilfinger SE,Industrials,Engineering & Construction,PNK,84.76,25,3130888960,0.0158,84.76,99.71,0.0,-6.18,-15.91,-24.7,-16.99,0.0,25.0,3,143.95,67.98,-41.12,0.0,,8,,20261209
+PBMRY,PT Bumi Resources Tbk,Energy,Thermal Coal,PNK,1.56,53,5156009984,0.0308,1.61,2.61,-1.6191,-25.29,-28.82,-43.11,-33.65,0.0,12.0,4,5.39,1.15,-71.06,0.0,,8,,20261209
+AMBA,"Ambarella, Inc.",Technology,Semiconductor Equipment & Materials,NASDAQ,32.16,1894168,1432090112,3.9922,57.49,65.45,-6.3438,-48.5,-49.86,-63.38,-54.93,0.0,10.0,4,96.36,30.5,-66.63,0.0,,8,,20261209
+CATY,Cathay General Bancorp,Financial Services,Banks - Regional,NASDAQ,58.25,466378,3828205312,1.4853,61.86,58.18,-2.4314,0.29,1.03,13.14,5.69,0.0,57.5,3,67.62,45.75,-13.86,0.0,,8,,20261209
+IRTC,"iRhythm Holdings, Inc.",Healthcare,Medical Devices,NASDAQ,105.65,742292,3551757056,5.1288,106.76,115.34,-0.2172,-6.89,-5.96,-47.55,-22.83,0.0,36.5,4,191.4,82.85,-44.8,0.0,,8,,20261209
+DRXGY,Drax Group plc,Utilities,Utilities - Renewable,PNK,24.0,2215,4043038208,0.3513,22.09,21.51,5.4293,31.21,9.11,18.31,18.32,0.0,75.0,2,25.25,19.33,-4.95,0.0,,8,,20261209
+TPC,Tutor Perini Corporation,Industrials,Engineering & Construction,NYSE,98.59,513168,5182789120,4.1468,87.74,83.07,2.6155,16.79,39.42,39.23,33.69,0.0,83.75,2,102.3,65.58,-3.63,0.0,,8,,20261209
+MMSI,"Merit Medical Systems, Inc.",Healthcare,Medical Instruments & Supplies,NASDAQ,89.42,643243,5357603328,2.8782,87.62,77.56,0.626,7.31,33.68,0.4,13.78,0.0,60.0,2,94.85,59.74,-5.72,0.0,,8,,20261209
+MRX,Marex Group Limited,Financial Services,Capital Markets,NASDAQ,64.84,761026,4698698240,3.338,67.68,60.1,-0.8515,-9.42,8.89,68.29,28.07,0.0,48.25,3,79.11,34.1,-18.04,0.0,,8,,20261209
+WING,Wingstop Inc.,Consumer Cyclical,Restaurants,NASDAQ,157.36,1293722,4257080832,9.6881,141.53,149.06,1.634,47.35,11.15,-45.14,-2.32,0.0,86.25,3,302.8,95.82,-48.03,0.0,,8,,20261209
+EXSNY,Exosens,Industrials,Aerospace & Defense,PNK,14.91,5,3022138880,0.191,18.14,14.91,-16.9119,-13.79,-12.6,-7.82,-10.99,0.0,25.0,3,18.5,14.57,-19.41,0.0,,8,,20261209
+BFLBY,Bilfinger SE,Industrials,Engineering & Construction,PNK,12.65,275,2336437248,0.1078,12.92,18.6,-2.4843,-28.95,-32.16,-51.49,-39.09,0.0,13.25,4,31.3,11.9,-59.58,0.0,,8,,20261209
+SEYMF,"Solaria Energía y Medio Ambiente, S.A.",Utilities,Utilities - Renewable,PNK,15.25,102,2007605504,0.1893,17.13,22.35,-9.9267,-14.12,-41.57,87.02,16.73,0.0,0.0,4,28.8,7.88,-47.05,0.0,,8,,20261209
+UNLRF,PT Unilever Indonesia Tbk,Consumer Defensive,Household & Personal Products,PNK,0.05,3130,2013005312,0.0021,0.07,0.09,-9.6322,-45.25,-27.15,-68.92,-48.38,0.0,0.0,4,0.17,0.05,-69.19,0.0,,8,,20261209
+NVST,Envista Holdings Corporation,Healthcare,Medical Instruments & Supplies,NYSE,24.04,3010906,3854692608,0.8252,23.89,25.51,0.1864,-4.25,-1.01,12.05,3.4,0.0,47.0,3,30.42,19.89,-20.97,0.0,,8,,20261209
+FRMI,Fermi Inc.,Real Estate,REIT - Specialty,NASDAQ,2.17,24200677,1403889024,0.3421,2.7,5.55,-1.5452,-56.01,-60.16,-92.47,-72.05,0.0,11.25,4,16.66,1.44,-86.97,0.0,,8,,20261209
+BTE,Baytex Energy Corp.,Energy,Oil & Gas E&P,NYSE,3.99,18668314,2694048000,0.1532,4.57,4.48,-3.8124,-15.03,-13.5,17.3,-1.56,0.0,10.0,4,5.61,2.96,-28.88,0.0,,8,,20261209
+WPPGF,WPP plc,Communication Services,Advertising Agencies,PNK,5.58,846,6020345856,0.0714,5.27,4.22,4.3609,5.92,50.33,29.18,30.76,0.0,75.0,2,5.7,2.94,-2.07,0.0,,8,,20261209
+BELFB,Bel Fuse Inc.,Technology,Electronic Components,NASDAQ,207.89,171265,3001952768,14.3155,225.06,248.9,-1.1994,-10.72,-23.42,18.61,-3.43,0.0,12.5,4,335.29,162.18,-38.0,0.0,,8,,20261209
+BELFA,Bel Fuse Inc.,Technology,Electronic Components,NASDAQ,168.72,94770,2436334080,11.426,179.66,213.1,-0.9572,-12.55,-30.01,9.6,-9.8,0.0,8.75,4,293.51,142.21,-42.52,0.0,,8,,20261209
+INDB,Independent Bank Corp.,Financial Services,Banks - Regional,NASDAQ,76.0,381078,3522040064,1.9287,80.92,79.88,-2.5529,-2.18,-3.03,-0.22,-1.69,0.0,18.25,4,88.58,72.0,-14.2,0.0,,8,,20261209
+HHH,Howard Hughes Holdings Inc.,Real Estate,Real Estate - Development,NYSE,76.44,797293,4564691968,2.5285,75.85,68.46,0.2323,26.57,14.17,-18.3,4.28,0.0,82.5,2,87.0,60.09,-12.14,0.0,,8,,20261209
+CCKRF,Clicks Group Limited,Healthcare,Pharmaceutical Retailers,PNK,12.06,2,2794425856,0.0002,12.06,13.06,0.0,5.49,-3.58,5.12,2.17,0.0,49.0,3,21.55,12.06,-44.04,0.0,,8,,20261209
+BBAJF,"Banco del Bajío, S.A., Institución de Banca Múltiple",Financial Services,Banks - Regional,PNK,2.77,572,3296110592,0.0351,3.07,1.74,-8.553,-12.44,109.64,533.42,248.63,0.0,27.5,3,3.38,2.45,-18.06,0.0,,8,,20261209
+RNST,Renasant Corporation,Financial Services,Banks - Regional,NYSE,37.23,744825,3357002240,0.9542,39.63,39.99,-2.5136,-2.62,-8.04,-1.73,-4.16,0.0,22.0,4,44.54,33.9,-16.41,0.0,,8,,20261209
+MAUTF,Montage Gold Corp.,Basic Materials,Gold,OQX,10.57,116130,4310164480,0.7617,11.12,11.65,-0.7214,-21.61,6.44,66.0,23.25,0.0,34.0,4,17.1,5.7,-38.16,0.0,,8,,20261209
+LMGIF,Lumine Group Inc.,Technology,Software - Application,PNK,18.54,28301,4757742080,0.5569,17.92,16.64,1.1084,21.65,15.92,-19.49,3.19,0.0,88.75,2,20.75,13.0,-10.65,0.0,,8,,20261209
+KAI,Kadant Inc.,Industrials,Specialty Industrial Machinery,NYSE,277.2,139896,3273664768,10.2808,276.08,300.41,0.1088,0.06,-4.09,-10.07,-5.45,0.0,72.0,3,354.07,253.41,-21.71,0.0,,8,,20261209
+TWST,Twist Bioscience Corporation,Healthcare,Biotechnology,NASDAQ,114.19,2483450,7785324544,11.4018,137.85,98.28,-2.0753,-4.27,64.21,246.75,120.11,0.0,37.5,3,219.71,30.21,-48.03,0.0,,8,,20261209
+UNLRY,PT Unilever Indonesia Tbk,Consumer Defensive,Household & Personal Products,PNK,1.7,3026,3449062912,0.0366,1.66,1.9,1.2156,-16.18,6.57,-49.47,-21.53,0.0,27.5,3,3.19,1.48,-46.71,0.0,,8,,20261209
+LRN,"Stride, Inc.",Consumer Defensive,Education & Training Services,NYSE,83.55,837492,3513181696,2.534,79.0,85.59,1.7966,7.01,-12.76,26.52,7.89,0.0,53.25,3,103.67,61.07,-19.41,0.0,,8,,20261209
+TCMFF,Telecom Argentina S.A.,Communication Services,Telecom Services,PNK,0.0,101,4307376,0.1296,1.34,1.25,-10.3347,-95.06,-98.66,-106.67,-100.97,0.0,0.0,4,2.4,0.0,-99.92,0.0,,8,,20261209
+SEDG,"SolarEdge Technologies, Inc.",Technology,Solar,NASDAQ,20.16,3125473,1248194304,1.797,27.47,40.82,-4.0664,-37.99,-63.9,-38.49,-47.26,0.0,13.75,4,81.25,17.3,-75.19,0.0,,8,,20261209
+UCTT,"Ultra Clean Holdings, Inc.",Technology,Semiconductor Equipment & Materials,NASDAQ,34.17,1260517,1638798592,3.7809,50.75,73.58,-4.3856,-49.69,-61.59,23.44,-24.6,0.0,11.25,4,144.22,23.82,-76.31,0.0,,8,,20261209
+YSS,"York Space Systems, Inc.",Industrials,Aerospace & Defense,NYSE,3.56,2593528,482627040,0.5652,5.9,18.05,-4.1361,-51.13,-85.91,-94.59,-80.69,0.0,8.75,4,44.54,3.25,-92.01,0.0,,8,,20261209
+ARX,Accelerant Holdings,Financial Services,Insurance Brokers,NYSE,20.06,1327847,4361562624,0.0499,19.84,15.95,4.4022,5.86,44.1,24.85,26.84,0.0,86.25,2,20.06,9.18,-0.0,0.0,,8,,20261209
+ESYJY,easyJet plc,Industrials,Airlines,PNK,8.93,9230,6675409408,0.0458,9.0,7.43,-1.4288,3.76,39.25,34.26,28.38,0.0,72.0,3,9.25,4.57,-3.46,0.0,,8,,20261209
+WAY,Waystar Holding Corp.,Healthcare,Health Information Services,NASDAQ,28.16,1908598,5417748992,1.1676,27.57,24.11,0.5073,22.78,48.12,-24.8,12.62,0.0,85.0,2,34.65,17.26,-18.73,0.0,,8,,20261209
+OPLN,"OPENLANE, Inc.",Consumer Cyclical,Auto & Truck Dealerships,NYSE,35.62,1085787,4324774912,1.004,35.95,34.91,-0.3261,5.83,-2.87,29.49,12.25,0.0,62.75,3,42.9,25.81,-16.97,0.0,,8,,20261209
+STUB,"StubHub Holdings, Inc.",Communication Services,Internet Content & Information,NYSE,4.99,6205780,1922123264,0.3243,5.49,7.62,-1.541,-12.22,-50.75,-66.6,-47.46,0.0,11.25,4,16.63,4.46,-69.99,0.0,,8,,20261209
+UTG,Reaves Utility Income Fund,Financial Services,Asset Management,NYSE,31.78,378726,2927229184,0.8592,33.64,37.6,-2.1631,-11.31,-16.91,-16.71,-15.43,0.0,10.0,4,43.9,30.08,-27.61,0.0,,8,,20261209
+BANF,BancFirst Corporation,Financial Services,Banks - Regional,NASDAQ,114.99,167700,3866507008,2.7405,113.36,111.47,0.5957,9.05,4.09,0.33,3.82,0.0,83.75,2,123.5,101.48,-6.89,0.0,,8,,20261209
+WYNMY,"Wynn Macau, Limited",Consumer Cyclical,Resorts & Casinos,PNK,4.81,12134,2537408768,0.1339,5.7,6.43,-6.6161,-26.15,-29.01,-42.86,-33.83,0.0,5.0,4,8.17,4.63,-41.13,0.0,,8,,20261209
+MFGHF,Mainfreight Limited,Industrials,Integrated Freight & Logistics,PNK,36.0,10,3954242816,0.019,36.88,38.53,-46.414,-5.73,1.31,0.99,-0.58,0.0,24.0,4,42.97,36.0,-16.22,0.0,,8,,20261209
+WSFS,WSFS Financial Corporation,Financial Services,Banks - Regional,NASDAQ,72.28,341254,3650698752,1.8621,77.09,74.1,-2.5826,-3.68,0.37,24.03,8.82,0.0,19.5,4,83.3,54.31,-13.23,0.0,,8,,20261209
+FBP,First BanCorp.,Financial Services,Banks - Regional,NYSE,23.05,1451520,3443042304,0.5228,25.61,24.9,-4.905,-11.41,-4.0,12.02,0.55,0.0,18.25,4,29.88,19.64,-22.86,0.0,,8,,20261209
+TWODY,Taylor Wimpey plc,Consumer Cyclical,Residential Construction,PNK,9.18,74803,3141712128,0.2446,10.26,10.83,-4.4228,-9.67,-8.08,-36.18,-19.72,0.0,7.5,4,16.0,9.15,-42.62,0.0,,8,,20261209
+TPZEF,Topaz Energy Corp.,Energy,Oil & Gas Midstream,PNK,20.58,162747,3193003520,0.2828,20.57,21.76,0.042,-3.19,-7.53,-5.19,-5.51,0.0,52.0,3,24.42,18.77,-15.74,0.0,,8,,20261209
+TWODF,Taylor Wimpey plc,Consumer Cyclical,Residential Construction,PNK,0.97,5296,3319673856,0.0051,1.03,1.07,-10.7508,-3.15,-3.1,-33.46,-15.26,0.0,12.0,4,1.55,0.95,-37.42,0.0,,8,,20261209
+ADOOY,PT Alamtri Resources Indonesia Tbk,Energy,Thermal Coal,PNK,7.23,676,4164551168,0.1017,6.65,6.79,5.6939,0.52,18.03,33.88,19.99,0.0,51.25,3,7.69,5.0,-5.98,0.0,,8,,20261209
+NHI,"National Health Investors, Inc.",Real Estate,REIT - Healthcare Facilities,NYSE,61.63,371003,3026675968,1.7166,65.0,72.52,-1.9621,-6.19,-10.22,-24.21,-14.81,0.0,6.25,4,91.38,59.05,-32.56,0.0,,8,,20261209
+SKLTF,SEEK Limited,Communication Services,Internet Content & Information,PNK,9.8,0,3506317824,0.0006,9.8,10.58,0.0,5.62,15.78,-50.81,-13.39,0.0,37.0,3,18.36,8.82,-46.66,0.0,,8,,20261209
+DAN,Dana Incorporated,Consumer Cyclical,Auto Parts,NYSE,19.81,1682059,1932010112,1.1023,24.94,29.8,-4.6535,-29.84,-44.04,-10.85,-27.22,0.0,8.75,4,39.56,19.46,-49.92,0.0,,8,,20261209
+TTVSY,TOTVS S.A.,Technology,Software - Application,PNK,11.27,82314,3171256576,0.7436,13.25,12.79,-2.6628,-8.08,-2.55,-38.25,-18.22,0.0,10.0,4,19.16,9.84,-41.19,0.0,,8,,20261209
+CNS,"Cohen & Steers, Inc.",Financial Services,Asset Management,NYSE,67.43,310710,3468121856,2.3312,69.99,71.44,-1.0991,-7.06,-10.0,5.7,-2.99,0.0,31.5,4,86.56,58.39,-22.1,0.0,,8,,20261209
+SECCF,Serco Group plc,Industrials,Specialty Business Services,PNK,3.43,117,3254264064,0.0163,3.44,3.46,-0.3438,3.84,9.16,-5.83,1.83,0.0,50.25,4,4.37,3.06,-21.42,0.0,,8,,20261209
+WYNMF,"Wynn Macau, Limited",Consumer Cyclical,Resorts & Casinos,PNK,0.52,2057,2743144704,0.0084,0.59,0.66,-7.9783,-20.96,-22.7,-40.09,-29.22,0.0,3.75,4,0.83,0.5,-37.35,0.0,,8,,20261209
+FG,"F&G Annuities & Life, Inc.",Financial Services,Insurance - Life,NYSE,20.5,704419,2684356608,0.854,21.63,24.78,-1.3227,-8.51,-24.73,-43.62,-28.24,0.0,6.25,4,35.33,18.75,-41.98,0.0,,8,,20261209
+ITRI,"Itron, Inc.",Technology,Scientific & Technical Instruments,NASDAQ,103.16,630457,4524641792,2.952,93.83,90.97,3.1602,13.74,26.51,-1.37,12.16,0.0,85.0,2,108.2,77.77,-4.66,0.0,,8,,20261209
+HGTY,"Hagerty, Inc.",Financial Services,Insurance - Property & Casualty,NYSE,15.88,776404,5383458816,0.5186,15.64,12.57,0.4609,24.51,50.75,19.05,31.51,0.0,87.5,2,19.41,9.36,-18.19,0.0,,8,,20261209
+HEGIY,Hengan International Group Company Limited,Consumer Defensive,Household & Personal Products,PNK,13.49,41590,3076712704,0.2456,13.16,14.55,1.3374,4.75,-9.41,-28.84,-13.64,0.0,67.0,3,19.17,10.38,-29.63,0.0,,8,,20261209
+BMI,"Badger Meter, Inc.",Technology,Scientific & Technical Instruments,NYSE,164.12,451339,4757321216,6.2288,147.51,138.12,2.6665,33.48,27.69,-14.6,12.22,0.0,86.25,2,186.76,112.09,-12.12,0.0,,8,,20261209
+RNG,"RingCentral, Inc.",Technology,Software - Application,NYSE,77.93,1556730,6570816512,3.6382,76.18,55.02,0.4809,16.85,100.71,157.55,102.48,0.0,65.0,2,98.14,24.14,-20.59,0.0,,8,,20261209
+HIMX,"Himax Technologies, Inc.",Technology,Semiconductors,NASDAQ,7.4,1211335,1290751872,0.5529,10.43,12.69,-5.4751,-42.2,-57.56,-23.76,-40.2,0.0,10.0,4,25.09,6.79,-70.51,0.0,,8,,20261209
+ISLMF,InSilico Medicine Cayman TopCo,Healthcare,Biotechnology,PNK,4.24,116307,2486087936,0.4081,5.09,4.24,-2.0855,-32.52,-15.56,-15.56,-19.8,0.0,33.75,3,8.99,3.65,-52.84,0.0,,8,,20261209
+JPSWY,"The Japan Steel Works, Ltd.",Industrials,Specialty Industrial Machinery,PNK,16.0,134,2355937536,0.8603,18.87,24.69,-3.3352,-28.16,-32.11,-52.56,-39.3,0.0,12.5,4,40.4,13.12,-60.4,0.0,,8,,20261209
+OTTR,Otter Tail Corporation,Industrials,Conglomerates,NASDAQ,75.35,255048,3163613440,2.1457,83.3,86.59,-3.7046,-10.47,-13.15,-12.52,-12.23,0.0,11.25,4,95.09,74.0,-20.76,0.0,,8,,20261209
+JOE,The St. Joe Company,Real Estate,Real Estate - Diversified,NYSE,64.82,242206,3663940864,1.8669,67.35,65.74,-1.3575,6.53,0.7,1.83,2.61,0.0,57.75,4,75.66,58.11,-14.33,0.0,,8,,20261209
+MJPNF,"Micronics Japan Co., Ltd.",Technology,Semiconductor Equipment & Materials,PNK,65.47,22,2538336768,1.0925,69.54,75.87,-3.7228,-12.8,-22.69,-229.45,-102.92,0.0,1.25,4,102.65,41.75,-36.22,0.0,,8,,20261209
+NPSKY,NSK Ltd.,Consumer Cyclical,Auto Parts,PNK,11.83,651,2894333696,0.358,12.94,14.32,-3.1117,-9.71,-16.51,-11.76,-12.91,0.0,5.0,4,18.45,11.08,-35.88,0.0,,8,,20261209
+OSIS,"OSI Systems, Inc.",Technology,Electronic Components,NASDAQ,203.17,201332,3195489536,6.8316,197.02,227.8,0.9007,7.63,-4.45,-30.4,-11.81,0.0,35.0,3,311.72,184.41,-34.82,0.0,,8,,20261209
+ORKA,"Oruka Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,95.58,1013689,6482461184,5.7882,92.85,78.15,0.4721,9.21,44.03,203.14,98.97,0.0,83.75,2,115.52,25.23,-17.26,0.0,,8,,20261209
+PAFRY,Pan African Resources PLC,Basic Materials,Gold,OQX,24.89,17,2650728704,0.2587,28.72,32.34,-14.8053,-24.49,-9.41,0.29,-9.3,0.0,0.0,4,49.61,24.89,-49.83,0.0,,8,,20261209
+PIFMF,PT Indofood Sukses Makmur Tbk,Consumer Defensive,Packaged Foods,PNK,0.4,7947,3512170496,0.0,0.4,0.44,0.0,2.31,-3.54,-26.78,-11.37,0.0,37.0,3,0.5,0.4,-20.0,0.0,,8,,20261209
+CALM,"Cal-Maine Foods, Inc.",Consumer Defensive,Farm Products,NASDAQ,66.62,1138101,3111860992,2.4184,65.56,76.41,0.4383,-4.27,-13.03,-27.09,-16.46,0.0,37.5,3,95.25,60.13,-30.06,0.0,,8,,20261209
+SUNC,SunocoCorp LLC,Energy,Oil & Gas Midstream,TEX,65.55,413822,3376952576,2.0391,68.06,67.08,-1.2315,-14.37,5.08,29.38,9.94,0.0,32.75,4,83.5,48.62,-21.5,0.0,,8,,20261209
+DOCS,"Doximity, Inc.",Healthcare,Health Information Services,NYSE,30.16,2644038,5380829184,1.2669,30.97,25.28,-0.6428,29.43,48.71,-41.11,7.96,0.0,74.5,3,46.75,17.15,-35.49,0.0,,8,,20261209
+RGAKF,Rigaku Holdings Corporation,Unknown,Unknown,PNK,8.67,1377,0,0.4737,9.4,8.67,-1.5385,-31.24,-52.85,49.92,-6.34,0.0,30.0,3,21.0,7.09,-58.71,0.0,,8,,20261209
+IPEU,IPE Universal Inc.,Technology,Software - Application,OID,14.0,0,3641550848,0.0015,14.0,13.79,0.0,5.62,18.62,-16.18,1.45,0.0,62.0,3,15.5,4.2,-9.68,0.0,,8,,20261209
+GBNXF,Gibson Energy Inc.,Energy,Oil & Gas Midstream,PNK,24.17,78852,4171051776,0.3748,22.99,21.35,3.14,11.76,22.12,34.09,24.32,0.0,88.75,2,24.36,17.49,-0.82,0.0,,8,,20261209
+APNHY,Aspen Pharmacare Holdings Limited,Healthcare,Drug Manufacturers - Specialty & Generic,PNK,10.48,1406,4379900416,0.0829,9.93,8.93,6.6704,14.07,22.51,84.87,45.35,0.0,76.25,2,10.59,5.35,-1.04,0.0,,8,,20261209
+VECO,Veeco Instruments Inc.,Technology,Semiconductor Equipment & Materials,NASDAQ,38.67,767292,2364289792,2.5846,42.7,47.84,-1.5596,-8.87,-41.22,13.88,-11.1,0.0,11.25,4,86.63,27.3,-55.36,0.0,,8,,20261209
+DRXGF,Drax Group plc,Utilities,Utilities - Renewable,PNK,10.99,16,3704433664,0.0388,10.07,10.2,23.903,19.6,13.37,7.66,12.64,0.0,75.0,3,12.75,7.5,-13.76,0.0,,8,,20261209
+ACAD,Acadia Pharmaceuticals Inc.,Healthcare,Biotechnology,NASDAQ,18.12,2237521,3131661312,0.7889,19.19,22.88,-1.3602,-29.78,-15.81,-40.74,-29.28,0.0,12.5,4,30.96,15.86,-41.47,0.0,,8,,20261209
+SURVF,Suntec Real Estate Investment Trust,Real Estate,REIT - Diversified,PNK,1.12,125,3313616128,0.0,1.12,1.12,0.0,8.46,8.92,5.22,7.32,0.0,62.0,3,1.24,1.0,-9.68,0.0,,8,,20261209
+TKKHF,Tikehau Capital,Financial Services,Asset Management,PNK,18.95,0,3259693824,0.0,18.95,18.6,0.0,5.62,-6.72,6.22,1.54,0.0,62.0,3,20.75,17.61,-8.67,0.0,,8,,20261209
+QLYS,"Qualys, Inc.",Technology,Software - Infrastructure,NASDAQ,251.35,817290,8774481920,15.5482,201.55,145.18,3.203,52.46,130.33,65.28,84.84,0.0,88.75,2,255.98,74.51,-1.81,0.0,,8,,20261209
+GPGI,"GPGI, Inc.",Industrials,Metal Fabrication,NYSE,15.75,1632242,4565954560,0.8678,13.32,14.55,2.8021,22.58,36.13,-30.0,6.29,0.0,85.0,3,26.5,10.43,-40.57,0.0,,8,,20261209
+BILL,"BILL Holdings, Inc.",Technology,Software - Application,NYSE,61.99,2822146,5334097920,1.3784,52.55,44.25,6.8482,34.06,83.07,9.2,41.27,0.0,91.25,2,66.58,31.41,-6.89,0.0,,8,,20261209
+CFEIY,China Feihe Limited,Consumer Defensive,Packaged Foods,PNK,3.81,91,3351316480,0.0367,3.44,3.76,10.0108,5.2,5.41,-19.75,-4.71,0.0,50.0,3,5.44,3.39,-30.06,0.0,,8,,20261209
+VCYT,"Veracyte, Inc.",Healthcare,Diagnostics & Research,NASDAQ,30.55,2052034,2465246976,2.0542,37.29,41.65,-3.2809,-25.59,-36.73,-38.3,-34.57,0.0,15.0,4,60.91,21.91,-49.84,0.0,,8,,20261209
+AYAAY,"Ayala Land, Inc.",Real Estate,Real Estate - Development,PNK,4.75,1,3392441088,0.0039,4.57,5.47,45.0198,26.22,-0.84,-35.06,-7.76,0.0,50.0,3,8.25,4.03,-42.46,0.0,,8,,20261209
+SMTUF,"Sumitomo Rubber Industries, Ltd.",Consumer Cyclical,Auto Parts,PNK,14.48,20,3806015744,0.0027,14.48,-3.53,0.0,13.16,-149.16,-83.14,-82.17,0.0,75.0,3,16.36,12.1,-11.49,0.0,,8,,20261209
+CVBF,CVB Financial Corp.,Financial Services,Banks - Regional,NASDAQ,20.52,1456989,3581303808,0.4627,22.02,21.11,-3.2457,-1.46,1.79,2.62,1.31,0.0,18.25,4,23.95,18.26,-14.32,0.0,,8,,20261209
+BHF,"Brighthouse Financial, Inc.",Financial Services,Insurance - Life,NASDAQ,37.11,1042217,2134279808,2.2565,44.86,56.24,-3.4359,-22.7,-39.66,-49.99,-39.55,0.0,10.0,4,66.8,34.55,-44.45,0.0,,8,,20261209
+BHFAO,"Brighthouse Financial, Inc.",Financial Services,Insurance - Life,NASDAQ,13.45,60723,0,0.3631,12.72,14.32,2.0018,0.16,-7.9,-15.91,-9.09,0.0,48.25,3,17.85,11.21,-24.65,0.0,,8,,20261209
+BHFAN,"Brighthouse Financial, Inc.",Financial Services,Insurance - Life,NASDAQ,10.85,84404,0,0.3071,10.3,11.4,1.7856,0.82,-5.39,-15.83,-8.01,0.0,50.75,3,14.05,9.16,-22.78,0.0,,8,,20261209
+BHFAP,"Brighthouse Financial, Inc.",Financial Services,Insurance - Life,NASDAQ,13.16,51100,1560789141,0.3608,12.46,13.93,1.9459,0.07,-7.49,-15.21,-8.69,0.0,47.0,3,17.3,11.06,-23.93,0.0,,8,,20261209
+BHFAM,"Brighthouse Financial, Inc.",Financial Services,Insurance - Life,NASDAQ,9.99,65979,0,0.3247,9.3,10.12,2.125,6.68,-2.67,-10.51,-3.47,0.0,53.25,3,12.71,8.35,-21.37,0.0,,8,,20261209
+BOX,"Box, Inc.",Technology,Software - Infrastructure,NYSE,49.85,2734584,6889943040,1.8091,42.0,31.36,4.3405,49.29,89.05,50.87,63.84,0.0,92.5,2,51.09,21.34,-2.43,0.0,,8,,20261209
+VKTX,"Viking Therapeutics, Inc.",Healthcare,Biotechnology,NCM,30.91,5638758,3941710848,1.8568,28.32,32.2,1.3949,-0.72,6.97,-26.6,-8.38,0.0,48.25,3,43.1,23.82,-28.28,0.0,,8,,20261209
+FCXXF,First Capital Real Estate Investment Trust,Real Estate,REIT - Retail,PNK,16.45,6014,3496526336,0.0628,16.27,16.02,2.8454,5.93,1.4,19.84,9.91,0.0,78.75,2,17.6,13.43,-6.53,0.0,,8,,20261209
+VLEEY,Valeo SE,Consumer Cyclical,Auto Parts,PNK,6.28,4184,3046773248,0.1576,6.73,7.15,-2.8636,-20.75,-21.63,-9.0,-16.36,0.0,12.5,4,9.93,5.63,-36.76,0.0,,8,,20261209
+CWYUF,SmartCentres Real Estate Investment Trust,Real Estate,REIT - Retail,PNK,19.96,49771,3918422272,0.1452,19.23,19.72,5.0087,6.42,-2.29,8.87,4.35,0.0,83.75,3,22.55,17.16,-11.49,0.0,,8,,20261209
+ZLDPF,Zealand Pharma A/S,Healthcare,Biotechnology,PNK,35.42,383,2349597952,0.6779,35.22,43.98,0.2999,-18.0,-7.1,-60.96,-31.37,0.0,31.25,3,79.86,30.51,-55.64,0.0,,8,,20261209
+AYAAF,"Ayala Land, Inc.",Real Estate,Real Estate - Development,PNK,0.21,682,3001451776,0.002,0.24,0.26,-13.6325,-9.09,-9.03,-42.44,-22.41,0.0,1.25,4,0.39,0.2,-46.15,0.0,,8,,20261209
+BBWI,"Bath & Body Works, Inc.",Consumer Cyclical,Specialty Retail,NYSE,17.0,6875451,3363020800,0.9726,19.43,19.05,-2.5008,1.77,-3.92,-12.78,-6.04,0.0,40.0,4,24.94,15.74,-31.84,0.0,,8,,20261209
+ASMOF,Asmodee Group AB (publ),Unknown,Unknown,PNK,14.82,1954,0,0.4725,15.05,14.82,-0.486,26.53,11.6,11.6,15.33,0.0,63.25,3,17.94,9.36,-17.39,0.0,,8,,20261209
+RUM,RUM Group Inc.,Communication Services,Internet Content & Information,NASDAQ,4.03,4636555,1612729600,0.4002,5.5,6.55,-3.6653,-41.66,-44.97,-50.18,-46.23,0.0,11.25,4,10.6,3.39,-61.96,0.0,,8,,20261209
+INFQ,"Infleqtion, Inc.",Technology,Software - Infrastructure,NYSE,8.86,7813047,2004547840,0.8403,9.26,11.72,-0.4801,-28.43,-34.15,-50.08,-39.09,0.0,18.25,4,21.28,5.77,-58.36,0.0,,8,,20261209
+BTDR,Bitdeer Technologies Group,Technology,Software - Application,NCM,3.04,12781834,839632256,0.6402,6.61,10.69,-5.5788,-70.59,-81.31,-81.04,-78.52,0.0,10.0,4,20.72,2.6,-85.33,0.0,,8,,20261209
+BFAM,Bright Horizons Family Solutions Inc.,Consumer Cyclical,Personal Services,NYSE,48.67,1109447,2332803328,2.0359,59.3,69.68,-5.2229,-21.35,-19.65,-59.59,-36.05,0.0,15.0,4,105.57,47.92,-53.9,0.0,,8,,20261209
+VRNS,"Varonis Systems, Inc.",Technology,Software - Infrastructure,NASDAQ,49.87,3663255,5749939712,0.3934,48.84,38.18,2.6184,12.95,54.76,58.35,45.75,0.0,90.0,2,50.31,19.7,-0.87,0.0,,8,,20261209
+DLO,DLocal Limited,Technology,Software - Infrastructure,NASDAQ,12.25,2289804,3509256960,0.4991,13.7,13.43,-2.9081,-11.71,4.17,-13.05,-6.69,0.0,22.0,4,16.15,10.64,-24.15,0.0,,8,,20261209
+ARIS,Aris Mining Corporation,Basic Materials,Gold,NYSE,14.53,1749545,3002693376,0.7908,15.49,17.28,-1.2102,-23.07,-2.42,-4.09,-8.25,0.0,7.5,4,23.29,11.57,-37.61,0.0,,8,,20261209
+EUZOF,Eurazeo SE,Financial Services,Asset Management,PNK,53.66,4,3377540864,0.0858,49.98,47.44,42.8175,22.26,15.44,-12.85,5.83,0.0,75.0,2,63.0,44.17,-14.83,0.0,,8,,20261209
+PALAF,Paladin Energy Ltd,Energy,Uranium,OQX,4.6,62757,2377742848,0.3079,5.21,7.13,-1.9951,-40.02,-31.13,-24.49,-30.7,0.0,10.0,4,10.5,3.71,-56.19,0.0,,8,,20261209
+FRTAY,freenet AG,Communication Services,Telecom Services,PNK,13.65,196,3220870400,0.1155,13.18,14.11,4.0639,0.69,-8.12,-17.45,-9.65,0.0,38.25,3,18.02,12.3,-24.25,0.0,,8,,20261209
+AB,AllianceBernstein Holding L.P.,Financial Services,Asset Management,NYSE,29.7,333528,2727393792,0.6957,33.16,34.95,-4.9738,-11.52,-14.52,-30.64,-20.22,0.0,7.5,4,44.11,28.96,-32.67,0.0,,8,,20261209
+TSPCF,Cleanaway Waste Management Limited,Industrials,Waste Management,PNK,2.01,519,4496159744,0.0106,2.02,1.76,-1.6345,10.42,26.95,8.44,15.41,0.0,62.0,3,2.2,1.38,-8.86,0.0,,8,,20261209
+KFY,Korn Ferry,Industrials,Staffing & Employment Services,NYSE,73.16,521976,3991525888,2.0988,74.03,71.59,-0.4162,-4.42,1.92,7.4,2.53,0.0,49.5,3,87.51,58.95,-16.4,0.0,,8,,20261209
+DORM,"Dorman Products, Inc.",Consumer Cyclical,Auto Parts,NASDAQ,135.15,226093,3986118144,4.2247,130.25,124.44,1.161,11.51,6.83,-0.05,5.25,0.0,86.25,2,155.37,98.45,-13.01,0.0,,8,,20261209
+LEU,Centrus Energy Corp.,Energy,Uranium,NYSE,76.99,830714,1587414400,8.0936,107.92,163.39,-3.8216,-52.83,-49.43,-77.86,-61.65,0.0,7.5,4,345.6,71.28,-77.72,0.0,,8,,20261209
+OGN,Organon & Co.,Healthcare,Drug Manufacturers - General,NYSE,13.93,2717847,3658318848,0.0361,13.81,12.21,3.2111,6.8,5.48,89.66,39.48,0.0,82.5,2,13.97,5.69,-0.29,0.0,,8,,20261209
+CCPPF,Shaftesbury Capital PLC,Real Estate,REIT - Retail,PNK,1.94,181,3551659776,0.0109,1.86,1.8,7.147,12.21,11.05,1.81,7.64,0.0,75.0,2,2.04,1.71,-4.9,0.0,,8,,20261209
+KGDEY,Kingdee International Software Group Company Limited,Technology,Software - Application,PNK,98.2,84,3428700928,3.6901,105.04,104.63,-1.8535,1.57,3.3,-51.46,-19.04,0.0,42.0,4,188.5,71.98,-47.9,0.0,,8,,20261209
+EWTX,"Edgewise Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,44.72,1603582,4896069120,2.6976,41.98,38.28,1.0171,7.82,32.52,82.79,46.45,0.0,83.75,2,49.91,19.76,-10.41,0.0,,8,,20261209
+SMGSY,SMG Swiss Marketplace Group Holding AG,Communication Services,Internet Content & Information,PNK,6.97,20,3377938944,0.0342,7.11,6.97,-4.2341,-3.27,2.38,-7.96,-3.17,0.0,37.0,3,8.15,5.79,-14.48,0.0,,8,,20261209
+CMTOY,Cementos Argos S.A.,Basic Materials,Building Materials,OID,16.13,1628,3938303744,0.3574,15.88,15.82,0.7035,-2.34,14.76,39.31,20.3,0.0,50.0,3,23.69,11.76,-31.91,0.0,,8,,20261209
+BFH,"Bread Financial Holdings, Inc.",Financial Services,Credit Services,NYSE,88.8,631295,3370958336,3.5062,97.95,94.17,-2.6098,-12.34,-4.07,17.47,2.48,0.0,23.25,4,114.53,67.78,-22.47,0.0,,8,,20261209
+ERAS,"Erasca, Inc.",Healthcare,Biotechnology,NASDAQ,17.23,5486236,6046979072,1.2335,15.25,15.61,1.6047,14.5,29.71,420.13,182.08,0.0,91.25,3,24.28,3.15,-29.04,0.0,,8,,20261209
+ABG,"Asbury Automotive Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,NYSE,193.35,279923,3471516928,7.7276,188.59,199.61,0.6161,-4.21,-2.6,-25.85,-12.3,0.0,75.75,3,258.75,160.3,-25.28,0.0,,8,,20261209
+AAP,"Advance Auto Parts, Inc.",Consumer Cyclical,Auto Parts,NYSE,40.75,1663012,2461299968,1.9738,44.17,50.55,-1.7318,-0.75,-30.19,-27.48,-21.75,0.0,35.0,4,65.2,37.89,-37.5,0.0,,8,,20261209
+SBCLY,Sumitomo Bakelite Company Limited,Basic Materials,Specialty Chemicals,PNK,17.89,75,1569787392,0.0163,17.64,17.89,15.422,18.41,31.84,31.84,28.48,0.0,75.0,3,19.0,14.0,-5.84,0.0,,8,,20261209
+VLEEF,Valeo SE,Consumer Cyclical,Auto Parts,PNK,11.5,12,2789640960,0.0774,13.72,14.7,-28.7381,-25.55,-39.65,-14.78,-26.18,0.0,0.0,4,19.45,11.4,-40.87,0.0,,8,,20261209
+RUN,Sunrun Inc.,Technology,Solar,NASDAQ,6.87,9755742,1662269696,0.5284,7.71,10.93,-1.5961,-17.18,-44.25,-67.7,-46.86,0.0,8.75,4,21.95,6.4,-68.7,0.0,,8,,20261209
+RPHCF,"Rohto Pharmaceutical Co.,Ltd.",Consumer Defensive,Household & Personal Products,PNK,17.67,3,3974437120,0.0771,16.55,-2.47,14.4972,-271.08,-274.75,-597.99,-403.13,0.0,75.0,2,17.67,14.34,0.0,0.0,,8,,20261209
+SOUN,"SoundHound AI, Inc.",Technology,Software - Application,NASDAQ,2.82,17731030,1377269376,0.2517,4.14,6.46,-5.2446,-51.73,-58.61,-84.68,-67.32,0.0,7.5,4,12.74,2.38,-77.86,0.0,,8,,20261209
+PRMRY,Paramount Resources Ltd.,Energy,Oil & Gas E&P,PNK,20.2,0,2951220224,0.0013,20.17,20.2,26.4706,6.14,-5.82,2.6,0.54,0.0,75.0,3,25.0,19.25,-19.2,0.0,,8,,20261209
+RDW,Redwire Corporation,Industrials,Aerospace & Defense,NYSE,6.69,12692260,1673967232,0.5858,8.13,10.66,-2.4587,-32.72,-56.3,-2.08,-28.72,0.0,12.5,4,26.64,5.39,-74.89,0.0,,8,,20261209
+KREVF,Keppel REIT,Real Estate,REIT - Office,PNK,0.61,684,3045841152,0.0008,0.63,0.67,-23.7233,-1.4,-1.18,-28.17,-12.03,0.0,24.0,4,1.2,0.5,-49.17,0.0,,8,,20261209
+CLCGY,Clicks Group Limited,Healthcare,Pharmaceutical Retailers,PNK,24.17,123840,2800218624,0.7151,25.84,28.86,-2.3399,6.18,-12.8,-46.35,-21.47,0.0,7.5,4,44.26,22.45,-45.39,0.0,,8,,20261209
+TSYHF,TravelSky Technology Limited,Technology,Information Technology Services,PNK,1.17,20200,3423665152,0.0555,1.18,1.19,-0.1513,9.22,5.69,-16.08,-2.14,0.0,52.75,4,1.53,0.94,-23.53,0.0,,8,,20261209
+GNW,"Genworth Financial, Inc.",Financial Services,Insurance - Life,NYSE,7.51,3916721,2750236416,0.2344,8.62,9.05,-4.733,-23.65,-12.55,-20.06,-18.33,0.0,7.5,4,10.69,7.49,-29.75,0.0,,8,,20261209
+IIJIY,Internet Initiative Japan Inc.,Communication Services,Telecom Services,OID,52.77,226,4680661504,0.9731,46.91,39.75,6.0269,30.76,38.44,41.46,37.73,0.0,78.75,2,52.0,27.0,1.49,0.0,,8,,20261209
+PRMRF,Paramount Resources Ltd.,Energy,Oil & Gas E&P,PNK,21.77,346907,3180596992,0.6038,22.68,21.62,-1.5113,0.05,4.42,9.16,5.22,0.0,55.75,3,25.24,15.6,-13.75,0.0,,8,,20261209
+ANF,Abercrombie & Fitch Co.,Consumer Cyclical,Apparel Retail,NYSE,179.5,1289875,7488725504,9.2023,156.93,113.18,2.4526,22.78,115.76,82.43,79.18,0.0,86.25,2,193.48,69.68,-7.23,0.0,,8,,20261209
+SEZL,Sezzle Inc.,Financial Services,Credit Services,NCM,149.31,553122,5044199424,11.2617,136.9,119.46,1.1022,32.22,24.11,111.54,61.11,0.0,87.5,2,195.71,55.0,-23.71,0.0,,8,,20261209
+TSYHY,TravelSky Technology Limited,Technology,Information Technology Services,PNK,11.8,2726,3479371008,0.4169,11.73,11.6,0.1646,6.48,9.75,-17.04,-1.79,0.0,81.25,2,14.68,10.11,-19.62,0.0,,8,,20261209
+MANU,Manchester,Communication Services,Entertainment,NYSE,24.26,335512,4184641280,1.0308,21.22,20.47,2.9457,23.56,8.52,48.04,28.09,0.0,85.0,2,25.92,14.85,-6.4,0.0,,8,,20261209
+FIBK,"First Interstate BancSystem, Inc.",Financial Services,Banks - Regional,NASDAQ,33.74,1147970,3123684096,0.8465,36.07,35.46,-2.752,-2.49,-3.0,-2.84,-2.81,0.0,19.5,4,40.6,31.62,-16.9,0.0,,8,,20261209
+RGRNF,Regis Resources Limited,Basic Materials,Gold,PNK,4.76,1071,3615188224,0.1321,4.63,4.86,1.0172,-14.93,21.48,-0.63,3.53,0.0,42.0,3,7.2,3.67,-33.82,0.0,,8,,20261209
+JUMSY,Jumbo S.A.,Consumer Cyclical,Specialty Retail,PNK,30.3,4351,4071008000,1.3936,29.33,26.98,0.6944,6.33,33.19,-7.39,10.24,0.0,90.0,2,34.98,23.65,-13.39,0.0,,8,,20261209
+SKE,Skeena Resources Limited,Basic Materials,Other Industrial Metals & Mining,NYSE,30.81,572247,3871092992,1.6358,29.48,30.19,0.8113,-1.74,19.63,32.89,19.59,0.0,63.75,3,38.77,22.41,-20.53,0.0,,8,,20261209
+SMG,The Scotts Miracle-Gro Company,Basic Materials,Agricultural Inputs,NYSE,58.84,1060567,3425904640,2.1917,57.98,60.24,0.3924,9.29,2.08,7.28,5.96,0.0,72.0,3,75.34,47.9,-21.9,0.0,,8,,20261209
+HTWSF,Helios Towers plc,Communication Services,Telecom Services,PNK,3.11,1417,3131151616,0.0205,2.94,2.81,8.2016,21.67,4.55,37.2,21.89,0.0,75.0,2,3.35,2.12,-7.16,0.0,,8,,20261209
+HLPMF,HELLENiQ ENERGY Holdings S.A.,Energy,Oil & Gas Refining & Marketing,PNK,20.06,140,6125023744,0.1725,17.01,13.47,17.7023,40.79,76.39,128.85,88.48,0.0,75.0,2,20.06,9.75,-0.0,0.0,,8,,20261209
+ARCAY,Arcadis NV,Industrials,Engineering & Construction,PNK,52.03,156,4467654656,0.2129,48.83,42.93,15.0114,8.81,31.17,5.57,15.34,0.0,76.25,2,54.44,27.03,-4.43,0.0,,8,,20261209
+FOUR,"Shift4 Payments, Inc.",Technology,Software - Infrastructure,NYSE,41.5,2177007,3110173696,2.6348,40.7,44.06,0.3048,5.65,10.12,-46.53,-13.66,0.0,72.0,3,70.74,34.56,-41.33,0.0,,8,,20261209
+SPTJF,Sinopec Shanghai Petrochemical Company Limited,Energy,Oil & Gas Refining & Marketing,PNK,0.14,9682,3246691072,0.0019,0.15,0.16,-3.2536,0.22,-3.45,-20.66,-9.42,0.0,25.25,4,0.21,0.12,-31.28,0.0,,8,,20261209
+AVA,Avista Corporation,Utilities,Utilities - Diversified,NYSE,38.94,734400,3261477632,0.6895,37.76,38.63,1.7107,10.17,-3.84,-1.16,0.73,0.0,85.0,3,43.5,34.46,-10.48,0.0,,8,,20261209
+YETI,"YETI Holdings, Inc.",Consumer Cyclical,Leisure,NYSE,36.75,1804976,2672875776,1.5291,40.79,42.99,-2.6437,-4.53,-24.2,-22.02,-18.41,0.0,10.0,4,53.99,34.9,-31.93,0.0,,8,,20261209
+PRBZF,Premium Brands Holdings Corporation,Consumer Defensive,Packaged Foods,PNK,56.72,21023,2950888960,0.8236,52.73,59.13,4.8483,6.39,-4.77,-24.18,-9.74,0.0,75.75,3,77.81,48.8,-27.1,0.0,,8,,20261209
+MMTOY,Mitsubishi Motors Corporation,Consumer Cyclical,Auto Manufacturers,PNK,18.33,7,2454085632,0.0652,19.46,21.3,-17.331,0.43,-3.23,-29.35,-12.76,0.0,0.0,4,30.37,18.33,-39.64,0.0,,8,,20261209
+AHEXY,Adecco Group AG,Industrials,Staffing & Employment Services,PNK,15.0,8992,5199658496,0.3275,14.14,12.62,2.6192,7.35,49.74,9.68,23.12,0.0,87.5,2,15.67,8.98,-4.28,0.0,,8,,20261209
+VRBCF,Virbac SA,Healthcare,Drug Manufacturers - General,PNK,383.25,0,3212257280,0.0019,383.25,385.11,0.0,5.62,-3.78,4.65,1.94,0.0,49.0,3,431.8,346.0,-11.24,0.0,,8,,20261209
+APLE,"Apple Hospitality REIT, Inc.",Real Estate,REIT - Hotel & Motel,NYSE,20.25,2799536,4781078016,0.4347,18.27,15.28,4.5477,36.88,31.99,79.04,52.03,0.0,91.25,2,20.48,11.36,-1.1,0.0,,8,,20261209
+ARCVF,Arcadis NV,Industrials,Engineering & Construction,PNK,51.97,196,4462502912,0.4256,48.21,42.75,8.8447,7.77,28.98,11.52,16.69,0.0,77.5,2,52.47,30.77,-0.95,0.0,,8,,20261209
+AAUC,Allied Gold Corporation,Basic Materials,Gold,NYSE,22.2,474247,3119102720,0.9045,20.42,24.77,1.9644,1.32,-11.68,-6.87,-6.51,0.0,36.25,3,32.2,16.93,-31.06,0.0,,8,,20261209
+AGO,Assured Guaranty Ltd.,Financial Services,Insurance - Specialty,NYSE,69.11,426139,3039466496,1.5786,71.09,76.59,-1.2574,0.95,-6.12,-27.26,-12.81,0.0,60.25,4,92.4,67.24,-25.21,0.0,,8,,20261209
+WGXRF,Westgold Resources Limited,Basic Materials,Gold,PNK,4.12,38146,3874591744,0.1837,3.66,3.83,2.5048,-0.15,35.84,2.16,13.37,0.0,63.75,3,5.92,2.91,-30.41,0.0,,8,,20261209
+NG,NovaGold Corporation,Basic Materials,Gold,NYSE,5.19,5552759,2277455104,0.3991,5.96,7.64,-1.9191,-31.17,-26.49,-54.04,-38.68,0.0,6.25,4,14.4,4.64,-63.96,0.0,,8,,20261209
+ASO,"Academy Sports and Outdoors, Inc.",Consumer Cyclical,Specialty Retail,NASDAQ,60.19,1653107,3706433536,2.9278,62.18,53.97,-0.6796,22.78,21.44,14.4,18.96,0.0,73.25,3,74.02,42.02,-18.68,0.0,,8,,20261209
+TBCCF,TBC Bank Group PLC,Financial Services,Banks - Regional,PNK,63.71,2369,3500410880,0.0522,64.66,60.98,-18.1489,9.17,14.24,2.46,8.26,0.0,37.0,3,70.84,52.68,-10.07,0.0,,8,,20261209
+NEA,Nuveen AMT-Free Quality Municipal Income Fund,Financial Services,Asset Management,NYSE,9.56,2305667,2888339200,0.168,9.95,10.7,-2.3007,-6.26,-12.9,-18.67,-13.55,0.0,18.25,4,11.9,9.51,-19.66,0.0,,8,,20261209
+ALHC,"Alignment Healthcare, Inc.",Healthcare,Healthcare Plans,NASDAQ,6.41,8288409,1341410432,0.4942,7.54,14.89,-2.2917,-46.05,-65.39,-73.99,-64.0,0.0,12.5,4,25.12,5.96,-74.48,0.0,,8,,20261209
+WOLF,"Wolfspeed, Inc.",Technology,Semiconductors,NYSE,18.36,3410236,983763328,2.2283,24.44,30.85,-2.7281,-27.94,-61.14,-23.59,-37.82,0.0,8.75,4,80.82,13.48,-77.28,0.0,,8,,20261209
+SKYW,"SkyWest, Inc.",Industrials,Airlines,NASDAQ,76.57,338301,2912275200,3.1117,87.73,93.29,-3.5859,-15.54,-11.55,-32.73,-21.02,0.0,12.5,4,117.72,75.47,-34.96,0.0,,8,,20261209
+ATS,ATS Corporation,Industrials,Specialty Industrial Machinery,NYSE,17.18,243175,1647861760,0.6335,17.99,25.01,-1.2779,-6.51,-36.39,-43.76,-31.87,0.0,24.5,4,35.82,16.44,-52.04,0.0,,8,,20261209
+BKU,"BankUnited, Inc.",Financial Services,Banks - Regional,NYSE,40.37,924148,2798885632,1.0447,42.49,45.02,-2.0275,-5.24,-12.84,-13.86,-11.35,0.0,20.75,4,52.11,39.19,-22.53,0.0,,8,,20261209
+GBDC,"Golub Capital BDC, Inc.",Financial Services,Asset Management,NASDAQ,11.91,1385143,3077691392,0.2513,12.4,12.37,-1.9339,0.04,-3.08,-13.92,-6.63,0.0,34.0,4,14.41,11.77,-17.35,0.0,,8,,20261209
+PEGRY,Pennon Group Plc,Utilities,Utilities - Regulated Water,PNK,9.25,9220,3200464384,0.265,9.07,11.15,0.6654,-10.8,-21.14,-31.85,-22.84,0.0,40.0,3,16.35,8.26,-43.43,0.0,,8,,20261209
+EXTR,"Extreme Networks, Inc.",Technology,Communication Equipment,NASDAQ,30.59,1598990,4013129472,1.5673,24.44,23.49,3.924,47.3,7.7,67.13,41.37,0.0,91.25,2,33.73,13.48,-9.31,0.0,,8,,20261209
+HSAI,Hesai Group,Consumer Cyclical,Auto Parts,NASDAQ,12.59,1512577,1979234304,0.7585,13.72,18.14,-1.4919,-26.45,-30.5,-44.14,-34.94,0.0,8.75,4,29.35,11.72,-57.1,0.0,,8,,20261209
+BBAR,Banco BBVA Argentina S.A.,Financial Services,Banks - Regional,NYSE,8.59,584771,1754393216,0.536,11.12,14.99,-4.7223,-38.58,-51.01,-54.03,-49.11,0.0,8.75,4,22.47,8.01,-61.77,0.0,,8,,20261209
+BWLP,BW LPG Limited,Energy,Oil & Gas Midstream,NYSE,24.14,471004,3665832704,0.8413,22.71,19.37,1.7037,9.17,29.85,124.6,62.58,0.0,67.5,2,26.71,11.99,-9.62,0.0,,8,,20261209
+EFXT,Enerflex Ltd.,Energy,Oil & Gas Equipment & Services,NYSE,20.48,649650,2500666880,1.0294,22.0,22.86,-1.4764,-4.35,-15.63,35.95,7.82,0.0,12.5,4,29.15,14.16,-29.74,0.0,,8,,20261209
+IIJIF,Internet Initiative Japan Inc.,Communication Services,Telecom Services,OID,18.51,0,3283461120,0.0438,18.08,2.79,9.8177,-713.45,-717.11,1996.35,369.19,0.0,75.0,2,19.1,14.51,-3.09,0.0,,8,,20261209
+AWTRF,Air Water Inc.,Industrials,Conglomerates,PNK,13.91,0,3188060160,0.0,13.91,13.99,0.0,4.75,-4.47,-23.58,-9.81,0.0,49.0,3,17.01,13.49,-18.22,0.0,,8,,20261209
+CLCMF,Sinch AB (publ),Communication Services,Telecom Services,PNK,4.31,39,3041491968,0.0021,4.32,3.79,-4.5385,18.74,5.76,22.92,15.87,0.0,62.0,3,4.79,2.35,-10.11,0.0,,8,,20261209
+MMED,"MiniMed Group, Inc.",Healthcare,Medical Instruments & Supplies,NASDAQ,19.58,9070744,5508831232,0.9847,18.47,19.58,1.1259,-9.22,30.72,-2.68,7.38,0.0,60.0,3,24.43,10.65,-19.85,0.0,,8,,20261209
+CBU,"Community Financial System, Inc.",Financial Services,Banks - Regional,NYSE,58.22,262340,3049521408,1.4363,61.81,62.2,-2.5002,-1.23,-7.54,-4.43,-4.72,0.0,45.75,4,71.11,54.9,-18.13,0.0,,8,,20261209
+SLG,SL Green Realty Corp.,Real Estate,REIT - Office,NYSE,48.68,913268,3739521792,1.7586,48.68,46.8,-0.0022,-1.21,-1.97,12.4,3.97,0.0,48.25,3,60.09,34.77,-18.99,0.0,,8,,20261209
+ICUI,"ICU Medical, Inc.",Healthcare,Medical Instruments & Supplies,NASDAQ,170.54,259842,4265222400,6.0002,168.37,151.5,0.3624,10.68,21.32,12.89,15.29,0.0,85.0,2,192.85,113.37,-11.57,0.0,,8,,20261209
+FHB,"First Hawaiian, Inc.",Financial Services,Banks - Regional,NASDAQ,22.33,2644012,2716536320,0.4888,24.3,25.71,-4.0463,-7.15,-17.06,-14.76,-13.66,0.0,6.25,4,30.58,22.02,-26.99,0.0,,8,,20261209
+WSBC,"WesBanco, Inc.",Financial Services,Banks - Regional,NASDAQ,34.11,789681,3274052864,0.8745,37.18,36.51,-3.5146,-9.18,-0.97,2.11,-1.79,0.0,18.25,4,43.02,32.2,-20.71,0.0,,8,,20261209
+WSBCO,"WesBanco, Inc.",Financial Services,Banks - Regional,NASDAQ,24.32,10295,0,0.2817,24.74,24.52,-1.4874,2.78,0.32,-3.31,-0.51,0.0,47.25,1,26.03,24.31,-6.57,0.0,,8,,20261209
+CLZNY,Clariant AG,Basic Materials,Specialty Chemicals,PNK,12.31,114,4048459264,0.0926,12.67,11.04,-3.8724,0.25,26.07,35.01,23.19,0.0,39.5,3,13.96,8.82,-11.82,0.0,,8,,20261209
+MHO,"M/I Homes, Inc.",Consumer Cyclical,Residential Construction,NYSE,128.4,286437,3214010112,4.2451,128.12,136.3,0.0669,-4.93,-7.57,-10.66,-8.15,0.0,49.5,3,163.66,113.4,-21.54,0.0,,8,,20261209
+GCPEF,GCL Technology Holdings Limited,Technology,Solar,PNK,0.06,2828,1896402304,0.0029,0.08,0.1,-5.5296,-40.7,-38.78,-66.78,-50.46,0.0,0.0,4,0.18,0.05,-66.67,0.0,,8,,20261209
+QNTQY,QinetiQ Group plc,Industrials,Aerospace & Defense,PNK,26.81,995,3407132160,0.6228,26.21,25.82,0.9624,8.91,8.27,16.62,11.77,0.0,58.75,3,31.35,21.48,-14.48,0.0,,8,,20261209
+TLPPF,Telix Pharmaceuticals Limited,Healthcare,Biotechnology,PNK,9.49,2894,3216179968,0.1512,9.67,9.96,-1.1662,-8.0,5.14,-2.87,-1.35,0.0,30.25,4,13.0,5.91,-26.97,0.0,,8,,20261209
+PIFMY,PT Indofood Sukses Makmur Tbk,Consumer Defensive,Packaged Foods,PNK,19.85,1918,3485829376,0.4365,18.86,19.02,2.271,4.7,22.09,-11.46,4.32,0.0,60.0,3,22.3,16.28,-10.99,0.0,,8,,20261209
+FIZZ,National Beverage Corp.,Consumer Defensive,Beverages - Non-Alcoholic,NASDAQ,39.52,367006,3699550464,1.132,35.31,32.43,3.7233,34.16,18.79,24.71,25.0,0.0,90.0,2,40.61,28.97,-2.68,0.0,,8,,20261209
+GEF,"Greif, Inc.",Consumer Cyclical,Packaging & Containers,NYSE,65.53,359075,3643064064,2.4915,75.66,73.43,-4.0641,-16.23,3.01,-3.33,-4.34,0.0,7.5,4,90.57,60.55,-27.65,0.0,,8,,20261209
+NATL,NCR Atleos Corporation,Technology,Software - Application,NYSE,49.64,826822,3670375680,0.7279,47.2,45.61,3.3556,12.71,13.05,27.75,18.84,0.0,85.0,2,50.19,35.94,-1.09,0.0,,8,,20261209
+XNYIF,Xinyi Solar Holdings Limited,Technology,Solar,PNK,0.19,168,1736914688,0.0026,0.23,0.3,-14.8651,-28.8,-44.83,-57.23,-45.78,0.0,0.0,4,0.45,0.19,-57.73,0.0,,8,,20261209
+MFRVF,"Minera Frisco, S.A.B. de C.V.",Basic Materials,Other Industrial Metals & Mining,PNK,0.5,352,3098341376,0.0085,0.68,0.66,-21.1335,-55.32,-7.14,12.54,-11.31,0.0,0.0,4,1.34,0.0,-62.77,0.0,,8,,20261209
+MSGE,Madison Square Garden Entertainment Corp.,Communication Services,Entertainment,NYSE,84.92,477879,4027428096,2.5984,80.23,73.07,1.8031,16.05,18.53,57.19,33.38,0.0,88.75,2,90.41,51.36,-6.07,0.0,,8,,20261209
+CGAU,Centerra Gold Inc.,Basic Materials,Gold,NYSE,20.43,1167168,3956715008,0.9235,20.6,19.09,-0.1844,-7.33,34.55,49.55,30.08,0.0,45.75,3,24.52,13.11,-16.68,0.0,,8,,20261209
+CLBT,Cellebrite DI Ltd.,Technology,Software - Infrastructure,NASDAQ,12.01,2164606,3018606080,0.5656,11.65,13.0,0.6354,9.83,-6.25,-41.08,-16.16,0.0,78.25,3,19.39,9.58,-38.06,0.0,,8,,20261209
+BULL,Webull Corporation,Technology,Software - Application,NCM,3.68,12659236,1989671168,0.3028,5.35,6.54,-5.5157,-56.18,-31.87,-67.92,-52.37,0.0,3.75,4,10.37,3.63,-64.51,0.0,,8,,20261209
+OPCH,"Option Care Health, Inc.",Healthcare,Medical Care Facilities,NASDAQ,31.58,4299467,4730674688,0.1618,30.6,25.88,6.0793,38.34,50.82,-1.13,26.92,0.0,82.5,2,36.8,18.01,-14.18,0.0,,8,,20261209
+CHCLY,"Citizen Watch Co., Ltd.",Consumer Cyclical,Footwear & Accessories,PNK,67.79,9,3308084992,0.0184,67.22,58.93,30.9934,6.08,-3.14,91.26,36.93,0.0,76.25,2,74.0,34.23,-8.39,0.0,,8,,20261209
+KYIV,Kyivstar Group Ltd.,Communication Services,Telecom Services,NASDAQ,11.4,453915,2632073216,0.4519,12.35,12.85,-2.1053,-12.16,-15.01,-24.76,-18.2,0.0,10.0,4,16.55,9.29,-31.12,0.0,,8,,20261209
+MCHB,Mechanics Bancorp,Financial Services,Banks - Regional,NASDAQ,13.23,540992,2930110976,0.3226,14.07,14.32,-2.6111,-6.89,-6.76,-7.83,-7.22,0.0,19.5,4,17.38,12.93,-23.88,0.0,,8,,20261209
+TGSNF,TGS ASA,Energy,Oil & Gas Equipment & Services,OQX,13.16,440,2589309440,0.1681,13.94,14.24,-4.6487,-10.34,-14.31,39.63,8.26,0.0,12.0,4,17.7,8.5,-25.65,0.0,,8,,20261209
+NHPEF,New Hope Corporation Limited,Energy,Thermal Coal,PNK,3.65,10832,3081277440,0.1304,3.87,3.93,-1.6872,-16.24,-14.87,29.41,2.5,0.0,18.25,4,4.7,2.57,-22.34,0.0,,8,,20261209
+CVI,"CVR Energy, Inc.",Energy,Oil & Gas Refining & Marketing,NYSE,29.04,1574317,3224771584,2.196,46.78,37.26,-8.0797,-34.26,-5.71,-19.44,-18.34,0.0,10.0,4,63.51,19.62,-54.27,0.0,,8,,20261209
+CSQ,Calamos Strategic Total Return Fund,Financial Services,Asset Management,NASDAQ,18.52,218643,2970045696,0.502,19.38,19.18,-1.7157,-4.63,-1.5,-3.42,-3.05,0.0,34.0,4,21.17,16.41,-12.52,0.0,,8,,20261209
+LIFX,"Life360, Inc.",Technology,Software - Application,PNK,13.41,12,3289345536,0.0394,12.49,17.25,23.4321,-2.53,-8.53,-53.92,-25.19,0.0,25.0,3,25.5,11.82,-47.41,0.0,,8,,20261209
+LIF,"Life360, Inc.",Technology,Software - Application,NASDAQ,39.08,702396,3194998016,2.2483,42.67,45.41,-1.5982,-2.4,-15.63,-56.68,-28.74,0.0,13.75,4,73.89,36.87,-47.11,0.0,,8,,20261209
+SLTCY,Siltronic AG,Technology,Semiconductors,PNK,5.64,281,1861200000,0.1366,6.84,8.31,-8.8088,-33.41,-44.84,-4.88,-26.0,0.0,1.25,4,12.29,5.32,-54.11,0.0,,8,,20261209
+KPLUF,K+S Aktiengesellschaft,Basic Materials,Agricultural Inputs,OQX,13.33,59,2407277568,0.1174,16.1,17.44,-23.636,-26.14,-19.43,-9.27,-17.04,0.0,0.0,4,21.21,13.03,-37.15,0.0,,8,,20261209
+TGSGY,TGS ASA,Energy,Oil & Gas Equipment & Services,OQX,14.53,32065,2858865152,0.4512,14.13,14.1,0.8826,-1.38,-3.83,61.94,23.09,0.0,61.25,2,17.17,8.13,-15.38,0.0,,8,,20261209
+ETOR,eToro Group Ltd.,Financial Services,Capital Markets,NASDAQ,18.33,1245311,1457731456,0.9248,22.6,31.59,-4.6117,-35.34,-50.75,-64.16,-52.26,0.0,6.25,4,43.31,17.77,-57.68,0.0,,8,,20261209
+COLM,Columbia Sportswear Company,Consumer Cyclical,Apparel Manufacturing,NASDAQ,70.22,759204,3536874752,2.5733,66.94,61.33,1.2751,30.51,9.01,23.09,20.02,0.0,90.0,2,81.6,51.72,-13.95,0.0,,8,,20261209
+CON,"Concentra Group Holdings Parent, Inc.",Healthcare,Medical Care Facilities,NYSE,43.68,1096623,5491350528,1.1927,40.4,31.0,2.7514,32.74,69.07,119.49,80.16,0.0,87.5,2,45.0,19.05,-2.93,0.0,,8,,20261209
+SIG,Signet Jewelers Limited,Consumer Cyclical,Luxury Goods,NYSE,103.22,981671,3831513344,5.9796,110.41,93.81,-1.2025,5.78,21.03,18.93,16.38,0.0,65.0,3,129.26,71.62,-20.15,0.0,,8,,20261209
+SKLTY,SEEK Limited,Communication Services,Internet Content & Information,PNK,17.08,3703,3057960192,0.3535,17.96,19.05,-2.4755,-3.14,-5.26,-50.53,-22.84,0.0,18.25,4,32.34,15.43,-47.17,0.0,,8,,20261209
+TLX,Telix Pharmaceuticals Limited,Healthcare,Biotechnology,NASDAQ,8.64,372680,2927033856,0.3047,9.73,10.15,-3.575,-25.23,-6.96,-19.06,-16.37,0.0,8.75,4,13.11,6.28,-34.1,0.0,,8,,20261209
+FFBC,First Financial Bancorp.,Financial Services,Banks - Regional,NASDAQ,29.07,909048,3057732096,0.6347,31.41,30.83,-3.682,-4.24,-4.61,9.91,1.29,0.0,15.75,4,36.25,24.59,-19.81,0.0,,8,,20261209
+PTRN,Pattern Group Inc.,Consumer Cyclical,Internet Retail,NASDAQ,22.8,1418914,4028775936,1.4038,18.69,18.45,2.9257,20.78,12.93,64.52,35.53,0.0,88.75,2,29.8,8.92,-23.49,0.0,,8,,20261209
+SII,Sprott Inc.,Financial Services,Asset Management,NYSE,104.52,127725,2686394112,3.926,107.65,123.08,-0.7966,-14.42,-9.54,8.21,-3.66,0.0,22.0,4,169.63,90.7,-38.38,0.0,,8,,20261209
+MMS,"Maximus, Inc.",Industrials,Specialty Business Services,NYSE,64.67,695003,3398091776,2.3938,61.38,61.28,1.3755,20.6,7.96,-28.78,-3.58,0.0,86.25,2,100.0,51.04,-35.33,0.0,,8,,20261209
+SA,Seabridge Gold Inc.,Basic Materials,Gold,NYSE,22.87,841889,2471786496,1.6182,24.71,28.69,-1.139,-24.49,-16.51,-30.39,-24.06,0.0,13.75,4,40.06,16.67,-42.91,0.0,,8,,20261209
+CC,The Chemours Company,Basic Materials,Specialty Chemicals,NYSE,11.55,2355653,1738673408,0.5768,12.76,17.53,-2.1033,-17.94,-40.94,-13.9,-24.37,0.0,10.0,4,28.67,10.6,-59.71,0.0,,8,,20261209
+CNALF,Canal+ SA,Communication Services,Entertainment,PNK,3.03,52,2978981888,0.0142,3.08,3.03,-3.5826,-9.77,-9.77,-9.77,-9.77,0.0,49.0,3,3.58,2.77,-15.38,0.0,,8,,20261209
+CRVL,CorVel Corporation,Financial Services,Insurance Brokers,NASDAQ,89.86,197828,4524056576,2.7865,83.8,66.37,2.1744,40.0,48.27,23.13,36.15,0.0,90.0,2,95.05,44.83,-5.46,0.0,,8,,20261209
+GPOR,Gulfport Energy Corporation,Energy,Oil & Gas E&P,NYSE,160.69,301507,2797939456,4.8882,160.64,173.94,0.0109,-4.12,-2.31,-32.58,-14.87,0.0,48.25,3,220.82,149.18,-27.23,0.0,,8,,20261209
+ARLP,"Alliance Resource Partners, L.P.",Energy,Thermal Coal,NASDAQ,22.17,336089,2852365568,0.5135,24.33,24.47,-4.2045,-10.36,-7.04,-6.03,-7.47,0.0,18.25,4,29.45,22.16,-24.72,0.0,,8,,20261209
+SMSMY,Sims Limited,Basic Materials,Steel,PNK,13.66,1917,2683314432,0.4588,14.65,16.01,-2.1522,-17.63,-27.69,11.18,-9.63,0.0,10.0,4,21.35,11.32,-36.02,0.0,,8,,20261209
+HWKN,"Hawkins, Inc.",Basic Materials,Specialty Chemicals,NASDAQ,153.79,142676,3197611008,4.0843,144.25,144.09,2.3351,27.6,0.34,5.77,9.33,0.0,82.5,2,174.12,116.05,-11.68,0.0,,8,,20261209
+TOWN,TowneBank,Financial Services,Banks - Regional,NASDAQ,33.85,520456,3091510528,0.7351,35.76,35.11,-2.5974,-2.7,0.47,-2.07,-1.34,0.0,23.25,4,39.03,32.08,-13.27,0.0,,8,,20261209
+SVYSF,Solvay SA,Basic Materials,Chemicals,PNK,27.0,176,2827438592,0.3186,26.81,29.18,0.5886,-5.84,-10.25,-19.8,-12.97,0.0,38.25,3,34.7,24.91,-22.19,0.0,,8,,20261209
+MAHLY,MediPal Holdings Corporation,Healthcare,Medical Distribution,PNK,20.6,425,4216783616,0.0875,19.78,18.69,9.3706,17.32,9.64,11.75,12.41,0.0,76.25,2,20.85,15.37,-1.2,0.0,,8,,20261209
+ROYUY,Royal Unibrew A/S,Consumer Defensive,Beverages - Brewers,PNK,7.69,0,3606517504,0.0001,7.69,7.69,0.0,5.62,14.21,14.21,12.06,0.0,62.0,3,7.69,6.85,0.0,0.0,,8,,20261209
+PEGRF,Pennon Group Plc,Utilities,Utilities - Regulated Water,PNK,3.97,2239,2747209472,0.0149,4.36,5.97,-26.247,-31.47,-32.71,-50.46,-39.5,0.0,0.0,4,7.86,3.54,-49.49,0.0,,8,,20261209
+TRMD,TORM plc,Energy,Oil & Gas Midstream,NASDAQ,37.53,1719933,3860401152,1.2652,36.37,29.41,0.9136,14.64,45.69,99.89,59.61,0.0,87.5,2,43.31,19.3,-13.35,0.0,,8,,20261209
+BKD,Brookdale Senior Living Inc.,Healthcare,Medical Care Facilities,NYSE,9.66,6401228,2311792896,0.4669,9.84,12.64,-0.3774,-15.67,-23.66,-17.17,-19.07,0.0,23.25,4,17.09,8.51,-43.48,0.0,,8,,20261209
+SDRL,Seadrill Limited,Energy,Oil & Gas Drilling,NYSE,41.86,660322,2574308608,1.704,45.05,45.43,-1.8702,-8.07,-3.75,24.03,6.28,0.0,23.25,4,55.47,29.4,-24.54,0.0,,8,,20261209
+GARPF,Golden Agri-Resources Ltd,Consumer Defensive,Farm Products,PNK,0.18,4292,2282701056,0.0048,0.22,0.23,-8.8538,-26.02,-13.06,-18.34,-18.41,0.0,0.0,4,0.26,0.17,-30.77,0.0,,8,,20261209
+SLVYY,Solvay SA,Basic Materials,Chemicals,PNK,2.63,26479,2800330240,0.0522,2.63,2.87,-0.0537,-5.79,-9.32,-17.12,-11.56,0.0,32.75,4,3.36,2.45,-21.73,0.0,,8,,20261209
+PPTA,Perpetua Resources Corp.,Basic Materials,Other Precious Metals & Mining,NCM,17.74,1461374,2219234816,1.1473,18.05,23.76,-0.2718,-23.6,-20.49,-38.34,-28.41,0.0,22.0,4,37.37,13.29,-52.53,0.0,,8,,20261209
+REDLF,Vault Minerals Limited,Basic Materials,Gold,PNK,2.69,846,2842054656,0.1425,3.85,3.65,-8.1385,-41.99,-7.45,-24.87,-23.05,0.0,1.25,4,5.02,2.19,-46.41,0.0,,8,,20261209
+BATRK,"Atlanta Braves Holdings, Inc.",Communication Services,Entertainment,NASDAQ,55.38,506517,3571955456,1.4669,51.71,49.68,2.5035,16.29,12.34,36.54,23.01,0.0,91.25,2,55.89,38.12,-0.91,0.0,,8,,20261209
+BATRA,"Atlanta Braves Holdings, Inc.",Communication Services,Entertainment,NASDAQ,59.19,54082,3817696768,1.4066,56.64,54.25,1.8118,12.55,11.47,32.2,20.03,0.0,90.0,2,60.48,41.5,-2.13,0.0,,8,,20261209
+XISHY,Xinyi Solar Holdings Limited,Technology,Solar,PNK,4.24,226,1935993088,0.0997,4.79,6.19,-5.5301,-18.3,-32.51,-57.56,-38.98,0.0,1.25,4,9.63,4.19,-55.97,0.0,,8,,20261209
+CZGZF,Colt CZ Group SE,Industrials,Aerospace & Defense,PNK,35.93,23,2250556160,0.1412,39.19,31.72,-23.083,-13.59,102.94,171.11,101.08,0.0,25.0,3,53.46,34.52,-32.79,0.0,,8,,20261209
+HYPMY,Hypera S.A.,Healthcare,Drug Manufacturers - Specialty & Generic,OID,4.08,107851,2872303616,0.1897,4.43,4.28,-1.8669,-2.39,3.53,-15.63,-5.61,0.0,20.75,4,5.77,3.39,-29.29,0.0,,8,,20261209
+JELCF,Johnson Electric Holdings Limited,Consumer Cyclical,Auto Parts,PNK,1.69,11,1566161920,0.0167,2.45,3.16,-45.4924,-45.77,-48.48,-57.69,-51.49,0.0,0.0,4,3.5,1.69,-51.71,0.0,,8,,20261209
+TMRAY,Tomra Systems ASA,Industrials,Waste Management,PNK,8.11,14793,2394075136,0.2644,9.58,10.55,-5.5717,-19.94,-16.94,-45.56,-29.14,0.0,13.75,4,14.18,7.85,-42.81,0.0,,8,,20261209
+MZTI,The Marzetti Company,Consumer Defensive,Packaged Foods,NASDAQ,116.34,379995,3169334272,3.8513,106.61,115.53,2.5276,20.79,8.99,-31.5,-4.26,0.0,87.5,3,176.26,97.0,-34.0,0.0,,8,,20261209
+FUL,H.B. Fuller Company,Basic Materials,Specialty Chemicals,NYSE,47.7,718029,2567649024,1.5881,49.78,56.02,-1.3121,-2.78,-21.16,-23.35,-17.44,0.0,19.5,4,68.63,46.11,-30.5,0.0,,8,,20261209
+TDC,Teradata Corporation,Technology,Software - Infrastructure,NYSE,36.06,1848215,3295884032,1.4883,33.35,30.56,1.819,34.19,8.96,13.98,17.28,0.0,91.25,2,41.78,23.86,-13.69,0.0,,8,,20261209
+AVNT,Avient Corporation,Basic Materials,Specialty Chemicals,NYSE,45.39,758939,4164343552,1.3438,42.97,39.01,1.8019,13.8,31.08,45.76,32.63,0.0,85.0,2,49.08,29.86,-7.52,0.0,,8,,20261209
+ELF,"e.l.f. Beauty, Inc.",Consumer Defensive,Household & Personal Products,NYSE,123.16,1391106,7284622848,5.7578,112.39,85.12,1.8706,27.82,122.46,44.52,67.62,0.0,87.5,2,128.31,48.82,-4.01,0.0,,8,,20261209
+GEO,"The GEO Group, Inc.",Industrials,Security & Protection Services,NYSE,34.06,2694471,4482963456,1.4434,30.37,26.23,2.5571,12.5,27.23,92.29,49.57,0.0,87.5,2,35.0,12.51,-2.69,0.0,,8,,20261209
+IPCFF,International Petroleum Corporation,Energy,Oil & Gas E&P,PNK,26.33,14211,2915841024,0.7453,26.18,25.19,0.1991,5.08,7.45,24.85,13.82,0.0,83.75,2,32.46,16.81,-18.9,0.0,,8,,20261209
+AANNF,Aroundtown SA,Real Estate,Real Estate Services,PNK,1.98,3419,2237254656,0.0213,1.72,2.43,11.9976,-8.34,-27.05,-51.81,-32.28,0.0,25.0,3,3.73,1.52,-46.87,0.0,,8,,20261209
+KN,Knowles Corporation,Technology,Electronic Components,NYSE,32.55,713663,2757668352,1.7339,34.22,33.93,-0.9619,-4.43,-13.59,32.5,7.14,0.0,37.75,4,42.93,21.38,-24.18,0.0,,8,,20261209
+YAMCY,Yamaha Corporation,Consumer Cyclical,Leisure,PNK,8.39,1007,3690730496,0.1426,8.04,7.62,2.4566,6.82,26.63,16.6,17.67,0.0,77.5,2,9.17,6.52,-8.51,0.0,,8,,20261209
+HG,"Hamilton Insurance Group, Ltd.",Financial Services,Insurance - Reinsurance,NYSE,37.38,424628,3680614656,0.9482,36.52,33.46,0.9078,13.51,22.19,44.16,28.81,0.0,87.5,2,39.5,25.53,-5.37,0.0,,8,,20261209
+CSMYF,COSMOS Pharmaceutical Corporation,Healthcare,Pharmaceutical Retailers,PNK,35.83,4,2840182528,2.139,3.35,0.18,15.1858,-1922.41,-1926.08,6884.43,1599.04,0.0,62.0,3,48.27,35.84,-25.76,0.0,,8,,20261209
+TMRAF,Tomra Systems ASA,Industrials,Waste Management,PNK,8.26,812,2438355200,0.1351,9.69,10.67,-10.6132,-14.35,-16.83,-41.11,-25.92,0.0,0.0,4,14.19,8.18,-41.79,0.0,,8,,20261209
+AFLYY,Air France-KLM SA,Industrials,Airlines,OID,1.54,57418,4041576192,0.0519,1.32,1.28,4.1651,23.22,23.45,19.45,21.79,0.0,86.25,2,1.59,0.99,-3.14,0.0,,8,,20261209
+OUTKY,Outokumpu Oyj,Basic Materials,Steel,PNK,1.77,3193,1668677120,0.0729,2.33,2.9,-7.7187,-40.79,-46.69,-29.96,-38.52,0.0,7.5,4,3.66,1.63,-51.64,0.0,,8,,20261209
+INOD,Innodata Inc.,Technology,Information Technology Services,NASDAQ,30.21,1524735,1039607424,2.8762,45.98,59.1,-5.4816,-39.96,-68.19,-54.49,-55.65,0.0,7.5,4,125.14,27.84,-75.86,0.0,,8,,20261209
+CHEF,"The Chefs' Warehouse, Inc.",Consumer Defensive,Food Distribution,NASDAQ,108.26,485460,4705293312,3.6515,107.3,92.05,0.2628,3.81,32.15,75.42,42.37,0.0,60.0,2,118.51,56.56,-8.65,0.0,,8,,20261209
+NICMF,Nickel Industries Limited,Basic Materials,Other Industrial Metals & Mining,PNK,0.39,1015,1692052480,0.0082,0.46,0.6,-8.0059,-29.03,-42.95,-13.5,-27.69,0.0,0.0,4,0.8,0.35,-51.29,0.0,,8,,20261209
+EQGPF,EQB Inc.,Financial Services,Banks - Regional,PNK,80.3,9279,3402078976,1.1693,85.8,88.08,-4.7,-8.95,-5.05,9.88,-0.05,0.0,15.75,4,106.64,70.54,-24.7,0.0,,8,,20261209
+CGNMF,CGN Mining Company Limited,Energy,Uranium,PNK,0.2,5735,1520136576,0.0041,0.25,0.37,-11.9606,-29.87,-41.07,-55.68,-44.11,0.0,0.0,4,0.7,0.2,-71.6,0.0,,8,,20261209
+SOCNF,Socionext Inc.,Industrials,Electrical Equipment & Parts,PNK,14.0,15,2456423424,0.0537,13.5,-1.94,9.3122,-239.13,-205.06,-27.77,-142.66,0.0,75.0,2,18.23,11.0,-23.18,0.0,,8,,20261209
+SXI,Standex International Corporation,Industrials,Specialty Industrial Machinery,NYSE,218.85,154504,2648897024,10.7893,248.44,274.41,-2.7426,-14.03,-24.37,-15.91,-18.4,0.0,8.75,4,363.89,204.58,-39.86,0.0,,8,,20261209
+SFNC,Simmons First National Corporation,Financial Services,Banks - Regional,NASDAQ,19.86,1774940,2864037376,0.6276,22.49,21.7,-4.197,-7.79,-5.55,4.07,-2.26,0.0,15.75,4,24.5,18.25,-18.94,0.0,,8,,20261209
+LOIMF,Loomis AB (publ),Industrials,Security & Protection Services,PNK,54.69,32,3659977728,0.3889,48.5,47.47,15.9219,19.89,18.28,33.67,24.84,0.0,75.0,2,55.5,38.94,-1.46,0.0,,8,,20261209
+BKV,BKV Corporation,Energy,Oil & Gas E&P,NYSE,11.75,2217488,1245633024,1.19,19.98,25.11,-6.9129,-46.49,-52.68,-66.26,-56.57,0.0,8.75,4,32.81,11.09,-64.19,0.0,,8,,20261209
+PHPRF,Primary Health Properties Plc,Real Estate,REIT - Healthcare Facilities,PNK,1.3,2482,3373499904,0.0042,1.26,1.23,8.6105,9.15,4.19,0.71,4.04,0.0,75.0,2,1.45,1.08,-10.34,0.0,,8,,20261209
+CNK,"Cinemark Holdings, Inc.",Communication Services,Entertainment,NYSE,38.65,1924695,4479145472,1.3363,38.7,33.05,-0.0393,14.34,22.5,71.28,39.97,0.0,74.5,3,41.67,21.6,-7.25,0.0,,8,,20261209
+SMUPF,Sims Limited,Basic Materials,Steel,PNK,13.67,28,2664393216,0.1512,15.33,16.23,-10.9978,-20.95,-28.09,14.01,-9.47,0.0,0.0,4,20.41,10.62,-33.02,0.0,,8,,20261209
+OUTFF,Outokumpu Oyj,Basic Materials,Steel,PNK,3.51,153,1716450304,0.048,4.84,5.74,-27.6088,-38.12,-44.69,-29.58,-37.01,0.0,0.0,4,7.02,3.51,-50.0,0.0,,8,,20261209
+BOH,Bank of Hawaii Corporation,Financial Services,Banks - Regional,NYSE,62.14,431920,2436435200,1.4634,67.41,73.89,-3.6022,-11.96,-17.52,-9.77,-13.03,0.0,6.25,4,86.31,61.64,-28.0,0.0,,8,,20261209
+WRBY,Warby Parker Inc.,Healthcare,Medical Instruments & Supplies,NYSE,23.63,3847596,2937553408,1.7785,25.26,25.15,-0.9175,0.93,-3.57,19.11,6.63,0.0,49.5,3,31.75,19.8,-25.57,0.0,,8,,20261209
+AFRAF,Air France-KLM SA,Industrials,Airlines,OID,15.49,77,4065195776,0.1964,13.69,13.23,9.1815,14.07,16.99,13.48,14.86,0.0,75.0,2,16.0,10.58,-3.19,0.0,,8,,20261209
+MAURY,"Marui Group Co., Ltd.",Financial Services,Credit Services,PNK,35.51,40,3089991424,0.1443,35.13,36.14,2.646,2.36,7.1,-12.26,-1.83,0.0,37.0,3,43.22,31.7,-17.84,0.0,,8,,20261209
+PRK,Park National Corporation,Financial Services,Banks - Regional,NYSE,162.28,91484,2932452864,4.0739,174.3,175.23,-2.9502,-7.14,-4.74,0.14,-3.39,0.0,23.25,4,215.0,149.06,-24.52,0.0,,8,,20261209
+EXXAF,Exxaro Resources Limited,Energy,Thermal Coal,PNK,10.88,359,2548183040,0.0277,10.44,5.14,15.8428,146.97,132.25,1048.88,502.58,0.0,75.0,2,13.39,10.0,-18.72,0.0,,8,,20261209
+RTOXF,Rotork plc,Industrials,Specialty Industrial Machinery,PNK,6.18,2280,5034035200,0.0594,6.37,5.35,-3.249,-1.65,54.57,36.94,33.46,0.0,37.0,3,6.7,3.7,-7.76,0.0,,8,,20261209
+SHOO,"Steven Madden, Ltd.",Consumer Cyclical,Footwear & Accessories,NASDAQ,33.25,1332129,2434290432,1.8913,42.15,40.96,-4.7034,-18.35,-24.45,-29.41,-24.91,0.0,7.5,4,49.7,31.33,-33.1,0.0,,8,,20261209
+APAM,Artisan Partners Asset Management Inc.,Financial Services,Asset Management,NYSE,34.62,1120153,2458681344,1.1977,34.82,35.96,-0.1648,-7.13,3.77,-17.06,-7.29,0.0,34.0,4,46.53,30.86,-25.6,0.0,,8,,20261209
+NHC,National HealthCare Corporation,Healthcare,Medical Care Facilities,NYSE,194.37,119306,3044670720,6.5191,213.22,199.45,-2.8919,-9.45,3.03,39.64,14.55,0.0,22.0,4,248.2,128.0,-21.69,0.0,,8,,20261209
+KPLUY,K+S Aktiengesellschaft,Basic Materials,Agricultural Inputs,OQX,6.85,5071,2453669888,0.1471,7.42,8.47,-3.8806,-27.96,-10.39,-7.92,-13.79,0.0,12.5,4,10.67,6.47,-35.8,0.0,,8,,20261209
+SSLLF,Siltronic AG,Technology,Semiconductors,PNK,55.77,98,1840476032,1.0328,70.24,83.87,-14.0079,-35.02,-45.1,-15.12,-30.59,0.0,1.25,4,122.95,53.7,-54.64,0.0,,8,,20261209
+AVEX,AEVEX Corp.,Industrials,Aerospace & Defense,NYSE,16.5,1873144,1141760512,1.2701,13.31,16.5,2.5141,5.55,-24.45,-41.25,-23.67,0.0,65.0,3,42.34,8.95,-61.03,0.0,,8,,20261209
+TATYF,Tate & Lyle plc,Consumer Defensive,Packaged Foods,OQX,7.38,971,3266126848,0.0127,7.35,6.55,2.0402,3.68,1.97,41.97,18.4,0.0,50.0,2,7.6,4.33,-2.89,0.0,,8,,20261209
+BHE,"Benchmark Electronics, Inc.",Technology,Electronic Components,NYSE,58.23,398621,2082615680,3.199,68.55,73.37,-3.225,-16.81,-31.37,18.58,-7.75,0.0,10.0,4,100.41,42.68,-42.01,0.0,,8,,20261209
+KURRY,"Kuraray Co., Ltd.",Basic Materials,Chemicals,PNK,33.62,35,3376533504,0.3494,33.87,32.88,-0.7224,3.93,9.82,6.12,6.86,0.0,62.0,3,38.0,27.99,-11.53,0.0,,8,,20261209
+CTRI,"Centuri Holdings, Inc.",Utilities,Utilities - Regulated Gas,NYSE,19.62,2387311,1980984192,1.3666,20.98,26.38,-0.9969,2.08,-32.29,-30.08,-22.81,0.0,35.0,4,42.98,18.5,-54.36,0.0,,8,,20261209
+KBH,KB Home,Consumer Cyclical,Residential Construction,NYSE,44.9,1437270,2728247040,1.6494,46.59,51.49,-1.0224,-4.51,-14.04,-34.56,-19.87,0.0,23.25,4,67.57,40.92,-33.55,0.0,,8,,20261209
+USLM,"United States Lime & Minerals, Inc.",Basic Materials,Building Materials,NASDAQ,114.55,136250,3286247936,4.0868,110.55,114.24,0.9792,3.88,7.95,-12.25,-1.15,0.0,60.0,3,141.44,96.27,-19.01,0.0,,8,,20261209
+ZIM,ZIM Integrated Shipping Services Ltd.,Industrials,Marine Shipping,NYSE,32.53,1449787,3924714240,0.7392,27.95,25.52,6.1908,23.25,37.75,72.9,48.19,0.0,92.5,2,32.55,18.56,-0.05,0.0,,8,,20261209
+MPT,"Medical Properties Trust, Inc.",Real Estate,REIT - Healthcare Facilities,NYSE,1.84,18754021,1083575936,0.1703,2.4,3.99,-3.2782,-46.95,-60.68,-70.5,-61.18,0.0,11.25,4,6.47,1.48,-71.56,0.0,,8,,20261209
+CAKE,The Cheesecake Factory Incorporated,Consumer Cyclical,Restaurants,NASDAQ,101.11,1424984,5040880640,4.5297,109.96,85.69,-1.9547,2.61,50.85,111.71,63.14,0.0,63.75,3,120.78,46.8,-16.29,0.0,,8,,20261209
+CPK,Chesapeake Utilities Corporation,Utilities,Utilities - Regulated Gas,NYSE,136.7,170303,3342170624,2.5763,134.71,129.55,0.7705,9.98,13.63,1.46,7.85,0.0,85.0,2,145.54,118.88,-6.07,0.0,,8,,20261209
+ADX,"Adams Diversified Equity Fund, Inc.",Financial Services,Asset Management,NYSE,23.43,283510,2927042560,0.5434,24.53,23.92,-2.0182,-2.66,0.26,2.7,0.51,0.0,35.25,4,26.56,20.91,-11.78,0.0,,8,,20261209
+PLAB,"Photronics, Inc.",Technology,Semiconductor Equipment & Materials,NASDAQ,25.3,893645,1492628352,1.4932,27.98,34.21,-1.7954,-8.3,-13.19,-2.02,-7.5,0.0,6.25,4,56.0,23.09,-54.82,0.0,,8,,20261209
+MMTOF,Mitsubishi Motors Corporation,Consumer Cyclical,Auto Manufacturers,PNK,1.78,218,2383127296,0.0365,2.12,2.18,-9.4413,-16.05,-9.83,-32.76,-20.55,0.0,1.25,4,2.9,1.71,-38.62,0.0,,8,,20261209
+ITGR,Integer Holdings Corp,Healthcare,Medical Devices,NYSE,126.97,795155,4316641792,0.6516,126.47,126.97,0.7606,4.85,33.27,33.27,26.16,0.0,81.25,3,133.06,69.12,-4.58,0.0,,8,,20261209
+VC,Visteon Corporation,Consumer Cyclical,Auto Parts,NASDAQ,86.21,601053,2130071168,4.2553,82.31,97.19,0.9157,-8.31,-25.94,-18.78,-18.67,0.0,38.75,3,126.95,69.89,-32.09,0.0,,8,,20261209
+BXMT,"Blackstone Mortgage Trust, Inc.",Real Estate,REIT - Mortgage,NYSE,10.39,3386301,1724614528,0.3983,10.82,14.81,-1.0861,-17.36,-38.37,-48.14,-37.03,0.0,19.5,4,20.67,10.12,-49.73,0.0,,8,,20261209
+CWK,Cushman & Wakefield Limited,Real Estate,Real Estate Services,NYSE,13.76,2731622,3230235904,0.5321,12.82,13.18,1.7636,9.23,0.86,-19.52,-5.2,0.0,83.75,3,17.4,10.88,-20.92,0.0,,8,,20261209
+BGSI,Boyd Group Services Inc.,Consumer Cyclical,Auto & Truck Dealerships,NYSE,73.86,63009,2043662848,2.9771,79.15,102.75,-1.7783,-6.64,-25.22,-63.07,-35.71,0.0,11.25,4,183.1,67.36,-59.66,0.0,,8,,20261209
+FSK,FS KKR Capital Corp.,Financial Services,Asset Management,NYSE,11.04,2192423,3019801856,0.3138,10.9,10.39,0.438,2.1,12.86,-24.44,-4.75,0.0,58.75,3,15.8,9.72,-30.13,0.0,,8,,20261209
+PLMR,"Palomar Holdings, Inc.",Financial Services,Insurance - Property & Casualty,NASDAQ,170.13,275369,4473559552,4.6865,147.58,130.18,4.8114,32.92,58.75,40.27,44.9,0.0,86.25,2,174.0,100.81,-2.22,0.0,,8,,20261209
+TATYY,Tate & Lyle plc,Consumer Defensive,Packaged Foods,OQX,29.35,375,3247317760,0.0518,29.94,26.56,-11.3981,1.84,0.91,43.35,18.12,0.0,37.0,3,30.5,17.64,-3.77,0.0,,8,,20261209
+VTMX,"Corporación Inmobiliaria Vesta, S.A.B. de C.V.",Real Estate,Real Estate - Diversified,NYSE,35.24,111111,3270981376,0.874,35.36,34.23,-0.1337,10.63,6.97,8.74,8.59,0.0,74.5,3,38.59,29.91,-8.68,0.0,,8,,20261209
+WBDSF,Webuild S.p.A.,Industrials,Engineering & Construction,PNK,2.09,3,2066621056,0.0032,2.23,2.96,-43.8743,-8.02,-28.38,-1.73,-12.63,0.0,0.0,4,3.9,2.05,-46.41,0.0,,8,,20261209
+NIC,"Nicolet Bankshares, Inc.",Financial Services,Banks - Regional,NYSE,157.92,152546,3283007744,3.7911,167.4,159.15,-2.5006,-2.5,8.89,16.39,9.04,0.0,18.25,4,180.0,119.31,-12.27,0.0,,8,,20261209
+GPK,Graphic Packaging Holding Company,Consumer Cyclical,Packaging & Containers,NYSE,11.01,7429973,3259951616,0.4499,9.91,10.18,2.4425,21.88,5.53,-35.09,-6.63,0.0,88.75,3,16.11,8.15,-31.66,0.0,,8,,20261209
+TXG,"10x Genomics, Inc.",Healthcare,Medical Devices,NASDAQ,62.47,3271726,8216941056,5.2843,68.51,45.69,-1.1424,-2.41,105.44,244.77,134.21,0.0,40.0,3,102.81,15.18,-39.24,0.0,,8,,20261209
+SBLK,Star Bulk Carriers Corp.,Industrials,Marine Shipping,NASDAQ,28.74,1619207,3335891456,0.7655,27.34,25.53,1.8234,0.43,18.27,48.75,26.0,0.0,61.25,2,32.88,17.86,-12.59,0.0,,8,,20261209
+HAYW,"Hayward Holdings, Inc.",Industrials,Electrical Equipment & Parts,NYSE,16.53,3879626,3444688896,0.5332,14.61,14.57,3.5927,29.13,13.67,-4.04,10.45,0.0,83.75,2,17.41,11.24,-5.08,0.0,,8,,20261209
+AZLGF,Azelis Group NV,Basic Materials,Specialty Chemicals,PNK,13.38,21,3256417792,0.0258,13.5,11.98,-4.5141,0.38,19.36,26.23,17.36,0.0,37.0,3,14.78,8.74,-9.47,0.0,,8,,20261209
+AWR,American States Water Company,Utilities,Utilities - Regulated Water,NYSE,89.93,225542,3564837888,1.518,85.66,81.22,2.8149,7.25,16.21,19.36,15.23,0.0,88.75,2,91.93,69.5,-2.18,0.0,,8,,20261209
+NETLF,NetLink NBN Trust,Communication Services,Telecom Services,PNK,0.75,1,2904217600,0.0006,0.73,0.73,27.3356,6.23,2.56,0.98,2.85,0.0,75.0,3,0.83,0.75,-10.3,0.0,,8,,20261209
+KOZAY,Turk Altin Isletmeleri A.S.,Basic Materials,Gold,PNK,7.0,62,2241750016,0.0645,8.26,8.25,-19.4524,-25.26,-28.79,7.32,-13.46,0.0,0.0,4,10.45,6.2,-33.01,0.0,,8,,20261209
+UNFI,"United Natural Foods, Inc.",Consumer Defensive,Food Distribution,NYSE,55.39,597265,3326343936,2.3287,47.57,47.12,3.3581,28.92,20.78,55.61,36.75,0.0,88.75,2,57.02,30.91,-2.86,0.0,,8,,20261209
+SGAMY,Sega Sammy Holdings Inc.,Communication Services,Electronic Gaming & Multimedia,PNK,4.85,8223,3938640896,0.1208,5.08,4.3,-1.9408,5.8,36.32,4.71,16.05,0.0,69.5,3,5.54,3.2,-12.45,0.0,,8,,20261209
+BTU,Peabody Energy Corporation,Energy,Thermal Coal,NYSE,15.25,2573387,1858974976,0.9404,20.21,25.48,-5.2719,-43.07,-42.14,-53.55,-46.94,0.0,7.5,4,41.14,15.12,-62.93,0.0,,8,,20261209
+PATK,"Patrick Industries, Inc.",Consumer Cyclical,Recreational Vehicles,NASDAQ,83.61,658128,2685408000,2.7187,75.24,87.87,3.0797,14.06,-2.47,-27.24,-8.25,0.0,75.75,3,148.5,63.0,-43.7,0.0,,8,,20261209
+CURB,Curbline Properties Corp.,Real Estate,REIT - Retail,NYSE,29.02,1387311,3523730176,0.6625,28.42,28.52,0.9089,4.36,-0.25,20.8,9.32,0.0,85.0,3,32.15,22.33,-9.74,0.0,,8,,20261209
+AEHR,"Aehr Test Systems, Inc.",Technology,Semiconductor Equipment & Materials,NCM,43.29,2683834,1419686528,6.4912,63.48,77.48,-3.1105,-49.95,-52.87,68.2,-3.71,0.0,10.0,4,147.4,19.9,-70.63,0.0,,8,,20261209
+BCCLF,"Becle, S.A.B. de C.V.",Consumer Defensive,Beverages - Wineries & Distilleries,PNK,0.7,11363,2513823232,0.0181,0.75,0.83,-2.9357,-14.51,-11.28,-45.38,-25.72,0.0,5.0,4,1.25,0.66,-44.0,0.0,,8,,20261209
+BKQNY,Bank of Queensland Limited,Financial Services,Banks - Regional,PNK,9.94,36,3253163008,0.094,9.31,8.8,6.6584,14.81,19.59,20.6,18.8,0.0,75.0,2,10.5,8.45,-5.33,0.0,,8,,20261209
+MITFY,Mitie Group plc,Industrials,Specialty Business Services,PNK,10.8,1190,3434692864,0.0874,11.06,9.97,-3.0244,2.38,21.37,26.93,18.85,0.0,51.5,3,12.11,7.97,-10.82,0.0,,8,,20261209
+CLMT,"Calumet, Inc.",Basic Materials,Specialty Chemicals,NASDAQ,29.63,1571043,2610178816,2.2383,43.6,39.78,-6.2402,-42.04,-11.76,46.43,3.95,0.0,10.0,4,59.87,18.23,-50.51,0.0,,8,,20261209
+HAE,Haemonetics Corporation,Healthcare,Medical Devices,NYSE,127.54,642075,5807854080,3.6489,118.76,86.17,2.406,28.39,63.26,45.16,47.3,0.0,87.5,2,132.0,51.0,-3.38,0.0,,8,,20261209
+JSGRY,LIXIL Corporation,Industrials,Building Products & Equipment,PNK,20.67,312,2972246528,0.2715,21.38,21.51,-2.6245,-4.75,-2.1,-18.41,-9.28,0.0,26.5,4,24.62,18.58,-16.04,0.0,,8,,20261209
+ATROB,Astronics Corporation,Industrials,Aerospace & Defense,PNK,64.0,7389,2760109312,3.0416,61.08,66.38,0.9587,-11.25,-7.35,37.01,9.42,0.0,53.25,3,94.29,42.75,-32.12,0.0,,8,,20261209
+IPAR,"Interparfums, Inc.",Consumer Defensive,Household & Personal Products,NASDAQ,141.22,232178,4522934784,3.8936,125.05,108.47,4.1531,32.18,49.23,69.67,53.15,0.0,87.5,2,144.97,81.09,-2.59,0.0,,8,,20261209
+NN,NextNav Inc.,Technology,Software - Infrastructure,NCM,9.8,3126798,1665816448,0.918,10.41,15.61,-0.6699,-31.73,-51.82,-45.11,-44.11,0.0,12.5,4,24.42,7.46,-59.87,0.0,,8,,20261209
+SBCF,Seacoast Banking Corporation of Florida,Financial Services,Banks - Regional,NASDAQ,29.64,819521,2859728896,0.8042,32.46,32.09,-3.5071,-7.22,-1.37,-12.91,-7.45,0.0,19.5,4,36.27,28.69,-18.28,0.0,,8,,20261209
+OLN,Olin Corporation,Basic Materials,Chemicals,NYSE,15.91,3601346,1813831168,0.732,16.19,20.95,-0.3817,-3.03,-32.32,-25.97,-22.46,0.0,22.0,4,30.46,14.64,-47.77,0.0,,8,,20261209
+ADEA,Adeia Inc.,Technology,Software - Application,NASDAQ,15.54,1357867,1715111936,1.0357,19.13,25.07,-3.4688,-37.01,-47.58,18.67,-18.44,0.0,12.5,4,34.34,12.69,-54.75,0.0,,8,,20261209
+HMNKF,HMS Networks AB (publ),Technology,Communication Equipment,PNK,48.73,0,2445954304,0.0006,48.73,48.39,0.0,5.62,-16.49,6.29,-1.85,0.0,62.0,3,59.75,43.95,-18.44,0.0,,8,,20261209
+DNLI,Denali Therapeutics Inc.,Healthcare,Biotechnology,NASDAQ,22.21,1768719,3560052736,0.984,19.69,21.24,2.563,7.72,8.05,4.49,6.55,0.0,61.25,3,27.3,15.34,-18.64,0.0,,8,,20261209
+BKFKF,P/F Bakkafrost,Consumer Defensive,Farm Products,PNK,43.5,46,2576188928,0.201,45.95,46.36,-12.179,-7.28,-4.21,-7.5,-6.29,0.0,12.0,4,52.23,40.8,-16.71,0.0,,8,,20261209
+JNPKF,Jenoptik AG,Technology,Electronic Components,PNK,42.12,1114,2410869504,0.9324,41.89,42.08,0.2456,-4.48,-12.75,101.64,35.07,0.0,52.5,3,56.25,21.1,-25.12,0.0,,8,,20261209
+HYMC,Hycroft Mining Holding Corporation,Basic Materials,Gold,NCM,17.85,2359225,1663326464,1.4397,16.99,26.92,0.5989,-16.99,-26.95,49.12,5.97,0.0,33.75,3,58.73,11.19,-69.61,0.0,,8,,20261209
+NSIT,"Insight Enterprises, Inc.",Technology,Electronics & Computer Distribution,NASDAQ,169.21,475028,4875018240,9.7594,164.28,123.21,0.5054,13.19,55.33,89.84,58.6,0.0,87.5,2,182.12,63.62,-7.09,0.0,,8,,20261209
+MITFF,Mitie Group plc,Industrials,Specialty Business Services,PNK,2.72,557,3460134912,0.0027,2.74,2.52,-5.816,0.87,22.02,24.9,17.88,0.0,37.0,3,3.01,1.9,-9.63,0.0,,8,,20261209
+PARR,"Par Pacific Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,NYSE,63.71,840941,3190403072,3.2639,74.32,67.75,-3.2522,-18.61,17.82,39.01,17.19,0.0,22.0,4,90.74,34.37,-29.79,0.0,,8,,20261209
+PAY,"Paymentus Holdings, Inc.",Technology,Software - Infrastructure,NYSE,34.68,801800,4373534720,1.3838,32.84,29.75,1.3317,3.19,65.51,-8.23,20.43,0.0,61.25,2,45.31,20.11,-23.46,0.0,,8,,20261209
+TR,"Tootsie Roll Industries, Inc.",Consumer Defensive,Confectioners,NYSE,36.53,176403,2729820160,0.966,37.27,39.32,-0.7628,0.71,-3.7,-5.75,-3.42,0.0,32.75,4,45.06,33.91,-18.93,0.0,,8,,20261209
+TROLB,"Tootsie Roll Industries, Inc.",Consumer Defensive,Confectioners,PNK,39.0,0,2914398976,0.0004,38.99,38.11,30.7543,4.98,1.69,9.12,5.48,0.0,75.0,2,42.5,33.98,-8.24,0.0,,8,,20261209
+RCUS,"Arcus Biosciences, Inc.",Healthcare,Biotechnology,NYSE,18.31,1981720,2636467968,1.1449,20.01,24.27,-1.4816,-30.98,-21.32,-34.83,-29.14,0.0,8.75,4,31.73,15.32,-42.3,0.0,,8,,20261209
+BEAM,Beam Therapeutics Inc.,Healthcare,Biotechnology,NASDAQ,27.47,2084303,2843025408,1.6029,24.97,27.64,1.5573,13.87,-8.62,-5.38,-1.7,0.0,52.0,3,38.26,20.44,-28.2,0.0,,8,,20261209
+YUEIY,Yue Yuen Industrial (Holdings) Limited,Consumer Cyclical,Footwear & Accessories,PNK,8.6,2720,2759808000,0.24,8.51,8.67,0.3892,9.92,-0.91,-19.46,-5.62,0.0,67.0,3,12.61,7.45,-31.8,0.0,,8,,20261209
+ACOPY,The a2 Milk Company Limited,Consumer Defensive,Packaged Foods,PNK,3.9,1226,2839417856,0.0747,4.6,4.85,-9.4303,-13.23,9.24,-37.59,-15.1,0.0,1.25,4,6.78,3.62,-42.48,0.0,,8,,20261209
+OPMXF,"Operadora de Sites Mexicanos, S.A.B. de C.V.",Industrials,Engineering & Construction,PNK,0.75,3549,2184777216,0.0379,0.83,0.75,-2.1744,-18.49,-17.05,84.49,23.2,0.0,14.5,4,1.07,0.69,-29.91,0.0,,8,,20261209
+BSM,"Black Stone Minerals, L.P.",Energy,Oil & Gas E&P,NYSE,13.45,461607,2862991360,0.2513,14.03,13.79,-2.2948,-2.72,4.12,-6.92,-2.01,0.0,34.0,4,15.49,12.95,-13.17,0.0,,8,,20261209
+ENEAY,ENEA S.A.,Utilities,Utilities - Regulated Electric,PNK,22.48,0,2977088768,0.0,22.48,22.25,0.0,5.62,4.67,138.61,58.48,0.0,62.0,3,22.48,9.42,-0.0,0.0,,8,,20261209
+LYSFF,Lerøy Seafood Group ASA,Consumer Defensive,Packaged Foods,PNK,4.85,44,2968083200,0.0057,4.78,4.73,12.805,13.99,14.01,-3.02,7.19,0.0,75.0,2,5.31,4.24,-8.66,0.0,,8,,20261209
+THYCY,Taiheiyo Cement Corporation,Basic Materials,Building Materials,PNK,5.97,8692,2608445440,0.1478,6.43,6.4,-3.1199,-3.4,-13.0,-15.07,-11.43,0.0,20.75,4,7.06,5.43,-15.44,0.0,,8,,20261209
+AKR,Acadia Realty Trust,Real Estate,REIT - Retail,NYSE,20.31,1350193,2977603584,0.3931,19.41,20.32,2.2833,6.86,-6.82,0.65,-0.41,0.0,78.25,3,23.03,17.96,-11.81,0.0,,8,,20261209
+NTCT,"NetScout Systems, Inc.",Technology,Software - Infrastructure,NASDAQ,36.63,577107,2603205632,1.5706,36.55,37.08,0.0498,2.96,-7.54,29.39,9.86,0.0,52.0,3,45.28,26.16,-19.1,0.0,,8,,20261209
+CECO,CECO Environmental Corp.,Industrials,Pollution & Treatment Controls,TEX,56.24,1013521,3297195264,4.4799,56.16,69.19,0.0173,-23.42,-39.86,-4.39,-21.56,0.0,36.25,3,101.24,37.15,-44.45,0.0,,8,,20261209
+WIX,Wix.com Ltd.,Technology,Software - Infrastructure,NASDAQ,63.8,940242,2741175040,4.0931,71.53,69.15,-1.8893,-9.3,33.53,-43.12,-7.84,0.0,23.25,4,108.7,40.16,-41.31,0.0,,8,,20261209
+TNGX,"Tango Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,26.0,3593069,4405834240,1.731,23.9,23.89,1.2122,13.09,-16.39,163.21,62.82,0.0,88.75,2,34.39,8.3,-24.4,0.0,,8,,20261209
+WSIOF,Wasion Holdings Limited,Industrials,Electrical Equipment & Parts,PNK,1.63,103,1659182976,0.0009,1.64,2.47,-15.981,-22.1,-48.73,90.09,13.45,0.0,12.0,4,4.1,0.97,-60.24,0.0,,8,,20261209
+DMPHF,Dermapharm Holding SE,Healthcare,Drug Manufacturers - Specialty & Generic,PNK,38.84,3,1924164992,0.2085,44.86,43.89,-28.8695,-12.94,1.79,-6.67,-5.28,0.0,0.0,4,53.0,38.84,-26.72,0.0,,8,,20261209
+JGHAF,Jungheinrich Aktiengesellschaft,Industrials,Specialty Industrial Machinery,PNK,22.78,9,2323560192,0.27,30.26,32.86,-27.7067,-27.07,-30.73,-38.61,-32.97,0.0,0.0,4,33.84,22.78,-32.68,0.0,,8,,20261209
+DNN,Denison Mines Corp.,Energy,Uranium,NYSE,1.95,26405618,1765618560,0.1186,2.18,3.08,-1.961,-37.04,-32.67,-35.61,-34.94,0.0,7.5,4,4.43,1.63,-55.98,0.0,,8,,20261209
+ULVAF,"ULVAC, Inc.",Industrials,Specialty Industrial Machinery,PNK,37.84,8,1860736768,0.341,45.64,-12.25,-22.8872,-13.44,-135.02,-149.13,-110.27,0.0,25.0,3,62.0,37.84,-38.97,0.0,,8,,20261209
+WT,"WisdomTree, Inc.",Financial Services,Asset Management,NYSE,20.64,2627632,3114244096,0.9468,21.27,19.55,-0.6628,-8.64,22.44,74.24,35.39,0.0,47.0,3,25.91,11.57,-20.34,0.0,,8,,20261209
+SMIZF,"Meliá Hotels International, S.A.",Consumer Cyclical,Lodging,PNK,11.0,3,2423420928,0.0009,11.0,11.81,0.0,2.1,-15.76,15.99,1.41,0.0,37.0,3,13.55,8.86,-18.82,0.0,,8,,20261209
+VGNT,Versigent PLC,Consumer Cyclical,Auto Parts,NYSE,43.13,774387,3055529984,1.8295,43.15,43.13,-0.0086,-0.68,-10.92,28.8,7.53,0.0,49.5,3,50.89,26.34,-15.25,0.0,,8,,20261209
+KXSCF,Kinaxis Inc.,Technology,Software - Application,PNK,172.08,11538,4658115584,3.6688,145.5,119.58,7.245,50.2,45.43,29.19,40.13,0.0,96.25,2,172.88,84.7,-0.46,0.0,,8,,20261209
+HOEGF,Höegh Autoliners ASA,Industrials,Marine Shipping,PNK,16.85,828,3357687552,0.4314,18.38,16.48,-3.5425,-2.41,9.72,78.51,34.2,0.0,31.25,3,20.14,9.15,-16.36,0.0,,8,,20261209
+WBRBY,Wienerberger AG,Basic Materials,Building Materials,PNK,3.23,21895,1766947456,0.1305,3.56,4.68,-2.497,-21.84,-37.95,-56.93,-41.51,0.0,10.0,4,7.33,3.13,-55.93,0.0,,8,,20261209
+FPAFY,First Pacific Company Limited,Consumer Defensive,Packaged Foods,PNK,3.04,82431,2591368960,0.0881,3.09,3.28,-0.5267,-1.13,-1.97,-26.14,-11.43,0.0,37.75,4,4.34,2.9,-29.95,0.0,,8,,20261209
+PANHF,Ping An Healthcare and Technology Company Limited,Healthcare,Health Information Services,PNK,0.62,296,1327014656,0.0077,0.75,1.08,-15.9337,-17.05,-52.35,-73.05,-51.8,0.0,0.0,4,2.05,0.62,-69.56,0.0,,8,,20261209
+DAVE,Dave Inc.,Technology,Software - Application,NASDAQ,241.25,338241,3086327296,18.1199,304.27,298.18,-3.4778,-28.58,-12.22,9.76,-7.52,0.0,12.5,4,458.25,152.21,-47.35,0.0,,8,,20261209
+KEEL,Keel Infrastructure Corp.,Technology,Information Technology Services,NASDAQ,1.33,28541942,821785600,0.2034,2.22,3.36,-4.3664,-59.4,-74.24,-61.23,-65.32,0.0,10.0,4,7.37,1.27,-81.95,0.0,,8,,20261209
+ACOPF,The a2 Milk Company Limited,Consumer Defensive,Packaged Foods,PNK,3.84,258,2795734528,0.0694,4.62,4.83,-11.3053,-14.51,4.3,-37.19,-17.0,0.0,0.0,4,6.86,3.65,-44.02,0.0,,8,,20261209
+BANC,"Banc of California, Inc.",Financial Services,Banks - Regional,NYSE,15.5,2313931,2456124416,0.4686,17.31,18.39,-3.8644,-10.46,-18.45,-23.6,-18.51,0.0,3.75,4,21.93,15.14,-29.32,0.0,,8,,20261209
+ATRO,Astronics Corporation,Industrials,Aerospace & Defense,NASDAQ,64.18,589029,2767872256,3.1912,61.38,66.02,0.8766,-10.35,-3.71,50.47,16.3,0.0,53.25,3,94.46,39.65,-32.06,0.0,,8,,20261209
+QNTQF,QinetiQ Group plc,Industrials,Aerospace & Defense,PNK,6.67,114,3390611456,0.0148,6.47,6.42,13.7594,11.47,7.53,21.68,14.18,0.0,50.0,3,8.0,5.2,-16.62,0.0,,8,,20261209
+AMSSY,ams-OSRAM AG,Technology,Semiconductors,PNK,9.29,7511,2034959232,0.5759,10.69,9.86,-2.4232,-12.92,-14.24,82.43,24.75,0.0,24.5,4,15.36,4.51,-39.52,0.0,,8,,20261209
+FPAFF,First Pacific Company Limited,Consumer Defensive,Packaged Foods,PNK,0.67,20554,0,0.0146,0.62,0.66,3.5943,11.1,2.36,-30.37,-8.55,0.0,50.0,3,0.9,0.55,-25.56,0.0,,8,,20261209
+CESDF,CES Energy Solutions Corp.,Energy,Oil & Gas Equipment & Services,OID,14.01,105517,2907475968,0.4126,13.96,13.07,0.1236,6.96,15.3,44.46,24.88,0.0,87.5,2,15.25,8.4,-8.13,0.0,,8,,20261209
+QTWO,"Q2 Holdings, Inc.",Technology,Software - Application,NYSE,63.19,673509,3903975680,2.6774,66.25,56.02,-1.1426,10.44,43.58,-20.83,9.53,0.0,69.5,3,76.37,40.79,-17.26,0.0,,8,,20261209
+GRAL,"GRAIL, Inc.",Healthcare,Diagnostics & Research,NASDAQ,111.44,1032549,5010584576,8.0471,125.66,80.28,-1.767,48.58,84.21,3.58,43.05,0.0,60.0,3,166.47,41.5,-33.06,0.0,,8,,20261209
+LGDDF,Lagardere SA,Consumer Cyclical,Specialty Retail,PNK,20.33,0,3165164800,0.0,20.33,20.66,0.0,4.75,1.22,-12.75,-3.48,0.0,49.0,3,22.15,20.33,-8.22,0.0,,8,,20261209
+FPLSF,5N Plus Inc.,Basic Materials,Specialty Chemicals,PNK,23.69,90628,2130567808,0.9793,22.04,23.75,1.688,34.14,-13.07,60.76,28.26,0.0,70.75,3,44.91,12.57,-47.25,0.0,,8,,20261209
+PFS,"Provident Financial Services, Inc.",Financial Services,Banks - Regional,NYSE,20.54,897128,2678810880,0.4506,22.18,22.22,-3.6406,-5.43,-7.49,0.18,-3.91,0.0,18.25,4,25.49,19.46,-19.42,0.0,,8,,20261209
+PHPPY,Signify N.V.,Industrials,Electrical Equipment & Parts,PNK,8.06,322,1915340544,0.0965,8.35,9.62,-3.0355,-2.5,-33.25,-28.87,-23.81,0.0,13.25,4,12.94,7.85,-37.71,0.0,,8,,20261209
+PRVA,"Privia Health Group, Inc.",Healthcare,Health Information Services,NASDAQ,26.4,1384944,3373082880,0.8376,23.19,22.96,3.8384,34.04,20.3,3.96,17.2,0.0,87.5,2,28.82,18.91,-8.4,0.0,,8,,20261209
+HTGC,"Hercules Capital, Inc.",Financial Services,Asset Management,NYSE,15.43,1324143,2924738048,0.3186,15.9,15.19,-1.486,-5.04,6.94,-15.24,-4.93,0.0,45.75,3,19.1,13.7,-19.21,0.0,,8,,20261209
+DYN,"Dyne Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,17.53,2803317,3284893440,0.9058,16.77,19.39,0.8366,-3.9,-0.95,-20.34,-9.44,0.0,47.0,3,27.3,14.0,-35.8,0.0,,8,,20261209
+YUEIF,Yue Yuen Industrial (Holdings) Limited,Consumer Cyclical,Footwear & Accessories,PNK,1.76,3,2823989504,0.0013,1.79,1.8,-23.5039,5.38,5.92,4.34,5.16,0.0,24.0,4,2.21,1.46,-20.36,0.0,,8,,20261209
+HAWK,"HawkEye 360, Inc.",Industrials,Aerospace & Defense,NYSE,18.99,1684930,1886036096,1.2908,15.25,18.99,2.8946,20.19,-20.76,-43.66,-19.68,0.0,87.5,3,35.73,11.25,-46.85,0.0,,8,,20261209
+KALU,Kaiser Aluminum Corporation,Basic Materials,Aluminum,NASDAQ,100.14,286854,1637277568,5.1244,120.96,148.25,-4.0629,-35.03,-42.61,-8.98,-27.26,0.0,11.25,4,199.89,89.3,-49.9,0.0,,8,,20261209
+LFST,"LifeStance Health Group, Inc.",Healthcare,Medical Care Facilities,NASDAQ,14.71,7047634,5577146880,0.792,13.28,10.24,1.8113,21.31,93.26,120.23,86.06,0.0,86.25,2,15.66,6.21,-6.07,0.0,,8,,20261209
+BOSSY,Hugo Boss AG,Consumer Cyclical,Apparel Manufacturing,PNK,8.27,265,2845750528,0.0418,8.68,8.69,-9.7161,-6.75,-0.16,-3.55,-3.16,0.0,25.25,4,9.7,8.0,-14.74,0.0,,8,,20261209
+EXG,Eaton Vance Tax-Managed Global Diversified Equity Income Fund,Financial Services,Asset Management,NYSE,9.34,536809,2857442560,0.1856,9.29,9.17,0.2502,2.26,4.08,2.48,2.98,0.0,62.5,2,10.16,8.25,-8.07,0.0,,8,,20261209
+GRBK,"Green Brick Partners, Inc.",Consumer Cyclical,Residential Construction,NYSE,53.7,331135,2278642688,1.9405,61.68,67.66,-4.1109,-17.23,-23.61,-25.09,-22.61,0.0,6.25,4,83.18,53.33,-35.44,0.0,,8,,20261209
+GNGYF,Guangshen Railway Company Limited,Industrials,Railroads,PNK,0.27,1620,1903738496,0.001,0.26,0.22,8.4703,-4.35,92.68,39.52,47.16,0.0,50.0,2,0.32,0.21,-15.62,0.0,,8,,20261209
+TCAPF,TP ICAP Group PLC,Financial Services,Capital Markets,PNK,3.79,17,2701200896,0.0154,4.15,4.05,-23.3463,-10.16,-2.03,2.22,-2.36,0.0,12.0,4,4.57,3.5,-17.07,0.0,,8,,20261209
+FSM,Fortuna Mining Corp.,Basic Materials,Gold,NYSE,8.68,5190904,2568910080,0.4001,9.5,10.02,-2.0521,-24.85,2.27,-13.04,-10.63,0.0,6.25,4,13.85,7.24,-37.33,0.0,,8,,20261209
+DREUF,Dream Industrial Real Estate Investment Trust,Real Estate,REIT - Industrial,PNK,9.0,182671,2589353472,0.105,9.0,9.46,-0.0327,-0.22,-8.41,2.44,-2.02,0.0,27.75,4,10.76,8.52,-16.36,0.0,,8,,20261209
+NMIH,"NMI Holdings, Inc.",Financial Services,Insurance - Specialty,NASDAQ,37.56,775603,2800411904,1.1536,39.93,40.25,-2.0506,-10.69,3.71,-6.81,-4.1,0.0,23.25,4,46.74,35.12,-19.64,0.0,,8,,20261209
+SSSAF,Shurgard Self Storage Ltd,Real Estate,REIT - Industrial,PNK,27.0,1085,2726252544,0.3045,26.74,28.11,0.8594,8.34,5.7,-25.95,-6.3,0.0,63.25,3,39.0,23.52,-30.77,0.0,,8,,20261209
+IMPJY,Webuild S.p.A.,Industrials,Engineering & Construction,PNK,5.46,295,2699462144,0.1177,4.81,5.43,5.5261,23.97,-2.99,-33.34,-8.39,0.0,77.5,3,8.88,4.05,-38.51,0.0,,8,,20261209
+RMTHF,Matrix IT Ltd.,Technology,Information Technology Services,PNK,37.0,1133,3424792320,1.1834,33.55,37.0,2.9122,13.07,50.76,12.45,26.01,0.0,77.5,3,37.6,21.05,-1.6,0.0,,8,,20261209
+STLJF,Stella-Jones Inc.,Basic Materials,Lumber & Wood Production,PNK,46.0,39031,2510735872,0.828,46.48,54.45,-0.5816,-2.06,-18.31,-29.97,-18.91,0.0,15.75,4,72.46,43.44,-36.52,0.0,,8,,20261209
+WDOFF,Wesdome Gold Mines Ltd.,Basic Materials,Gold,OQX,18.24,170028,2621940480,0.9428,20.33,20.18,-2.2192,-22.54,1.87,10.63,-0.73,0.0,20.75,4,27.27,14.57,-33.11,0.0,,8,,20261209
+HIW,"Highwoods Properties, Inc.",Real Estate,REIT - Office,NYSE,28.65,1180684,3218328064,0.687,29.69,27.38,-1.5174,0.92,0.51,11.73,5.1,0.0,57.75,3,35.44,20.45,-19.16,0.0,,8,,20261209
+WK,Workiva Inc.,Technology,Software - Application,NYSE,69.04,1042028,3762858752,3.1154,73.44,62.66,-1.4109,-0.36,43.63,-32.04,2.37,0.0,37.5,3,92.5,43.34,-25.36,0.0,,8,,20261209
+PLXNF,Pluxee N.V.,Industrials,Specialty Business Services,PNK,15.75,92,3160721408,0.0184,15.62,14.25,7.1835,10.27,18.62,-5.84,6.75,0.0,75.0,2,16.67,12.0,-5.52,0.0,,8,,20261209
+IHS,IHS Holding Limited,Real Estate,Real Estate Services,NYSE,8.48,601690,2869129216,0.0341,8.44,8.3,1.2605,4.99,3.89,6.14,5.06,0.0,73.25,2,8.95,7.08,-5.25,0.0,,8,,20261209
+ERO,Ero Copper Corp.,Basic Materials,Copper,NYSE,22.14,1538766,2311841280,1.4758,29.87,29.79,-5.2352,-37.36,-14.47,-18.22,-21.69,0.0,10.0,4,40.83,20.34,-45.78,0.0,,8,,20261209
+UE,Urban Edge Properties,Real Estate,REIT - Retail,NYSE,20.69,1093195,2848634112,0.3771,20.13,21.06,1.4894,5.11,-9.53,4.92,-0.09,0.0,74.5,3,24.11,18.5,-14.18,0.0,,8,,20261209
+ALMS,Alumis Inc.,Healthcare,Biotechnology,NASDAQ,4.09,2251409,530967776,0.4286,5.95,18.66,-4.3341,-53.51,-78.34,-70.0,-68.8,0.0,6.25,4,31.35,3.94,-86.95,0.0,,8,,20261209
+TENB,"Tenable Holdings, Inc.",Technology,Software - Infrastructure,NASDAQ,57.54,3983847,6013368832,3.3723,43.92,31.96,4.04,75.65,116.81,111.18,104.27,0.0,88.75,2,58.43,15.73,-1.52,0.0,,8,,20261209
+AMBBY,Ambu A/S,Healthcare,Medical Devices,PNK,14.2,155,3689709568,0.1073,12.37,10.97,17.0983,33.84,40.92,-2.25,21.88,0.0,77.5,2,14.2,8.54,-0.0,0.0,,8,,20261209
+BWIN,"The Baldwin Insurance Group, Inc.",Financial Services,Insurance Brokers,NASDAQ,32.22,2661565,4554984448,0.1279,32.01,26.56,1.6155,18.89,67.65,21.84,37.14,0.0,87.5,2,32.7,15.88,-1.48,0.0,,8,,20261209
+EXPO,"Exponent, Inc.",Industrials,Engineering & Construction,NASDAQ,92.9,527348,4417623040,2.1264,80.74,68.16,5.7192,42.91,64.82,22.3,42.33,0.0,95.0,2,95.13,51.91,-2.34,0.0,,8,,20261209
+DRMKY,dormakaba Holding AG,Industrials,Building Products & Equipment,PNK,17.27,4814,3591169536,1.0461,16.48,14.44,0.7538,11.7,44.66,2.75,19.66,0.0,92.5,2,25.75,10.61,-32.93,0.0,,8,,20261209
+JPC,Nuveen Preferred & Income Opportunities Fund,Financial Services,Asset Management,NYSE,6.62,2111151,2488328960,0.1165,6.75,7.21,-1.0755,-0.46,-9.26,-18.08,-10.59,0.0,31.5,4,8.3,6.55,-20.24,0.0,,8,,20261209
+KNKZF,KWS SAAT SE & Co. KGaA,Basic Materials,Agricultural Inputs,PNK,75.48,0,2490840064,0.256,80.02,84.09,-17.7345,-3.6,-7.51,-3.83,-5.06,0.0,0.0,4,90.0,74.8,-16.13,0.0,,8,,20261209
+DHT,"DHT Holdings, Inc.",Energy,Oil & Gas Midstream,NYSE,23.06,4858050,3718092032,0.8972,21.75,17.62,1.4642,21.36,58.93,112.75,71.07,0.0,90.0,2,26.91,11.64,-14.31,0.0,,8,,20261209
+TTAM,Titan America SA,Basic Materials,Building Materials,NYSE,10.45,325541,1926701440,0.4854,12.43,15.11,-4.0854,-24.43,-32.29,-38.99,-33.0,0.0,7.5,4,19.57,10.36,-46.6,0.0,,8,,20261209
+SUPN,"Supernus, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,NASDAQ,30.08,2867120,6248340992,1.1895,28.29,28.04,1.5073,16.25,2.55,3.61,6.4,0.0,90.0,2,42.81,25.92,-29.74,0.0,,8,,20261209
+MGEE,"MGE Energy, Inc.",Utilities,Utilities - Regulated Electric,NASDAQ,79.57,187342,3009617152,1.4507,75.07,76.48,3.105,9.04,5.96,-3.06,3.12,0.0,85.0,3,85.3,68.01,-6.72,0.0,,8,,20261209
+TNISY,"Técnicas Reunidas, S.A.",Industrials,Engineering & Construction,PNK,6.14,11,2341018368,0.001,6.13,6.9,5.5108,0.08,-13.38,-20.03,-12.67,0.0,25.0,3,8.9,6.08,-31.0,0.0,,8,,20261209
+RHI,Robert Half Inc.,Industrials,Staffing & Employment Services,NYSE,36.84,1838220,3770586112,1.7312,38.2,32.85,-0.7881,1.76,24.65,41.45,25.65,0.0,70.75,3,47.14,21.83,-21.85,0.0,,8,,20261209
+WDFC,WD-40 Company,Basic Materials,Specialty Chemicals,NASDAQ,229.67,129248,3075851520,5.9291,215.81,217.27,2.3369,20.27,9.62,15.96,14.82,0.0,90.0,3,298.9,175.38,-23.16,0.0,,8,,20261209
+GPCR,Structure Therapeutics Inc.,Healthcare,Biotechnology,NASDAQ,18.51,1228890,1325137408,1.3691,21.62,41.03,-2.2738,-50.35,-53.9,-53.22,-52.74,0.0,8.75,4,94.77,16.06,-80.47,0.0,,8,,20261209
+QUBT,Quantum Computing Inc.,Technology,Computer Hardware,NCM,5.49,7818036,1245855360,0.505,6.31,8.19,-1.6238,-26.96,-41.02,-64.02,-46.71,0.0,8.75,4,14.45,3.98,-62.01,0.0,,8,,20261209
+VISN,"Vistance Networks, Inc.",Technology,Communication Equipment,NASDAQ,4.02,7038900,818409856,0.2007,4.3,4.48,-1.375,-8.92,-18.88,-3.09,-10.07,0.0,10.0,4,20.55,3.76,-80.44,0.0,,8,,20261209
+ARCB,ArcBest Corporation,Industrials,Trucking,NASDAQ,130.72,231862,2882986496,6.3892,131.1,128.89,-0.0599,0.82,-23.18,77.55,23.11,0.0,74.5,3,176.69,68.75,-26.02,0.0,,8,,20261209
+KD,"Kyndryl Holdings, Inc.",Technology,Information Technology Services,NYSE,17.53,3932142,3818528000,0.8583,14.65,13.11,3.36,39.5,53.26,-39.87,12.57,0.0,87.5,2,27.84,10.1,-37.02,0.0,,8,,20261209
+SUEZY,Südzucker AG,Consumer Defensive,Packaged Foods,PNK,6.21,25,2535956480,0.0035,6.31,6.48,-27.685,-13.54,-11.31,2.36,-6.4,0.0,24.0,4,7.66,5.5,-18.93,0.0,,8,,20261209
+AEO,"American Eagle Outfitters, Inc.",Consumer Cyclical,Apparel Retail,NYSE,20.01,5865181,3355136000,1.0276,19.76,17.79,0.2395,24.06,16.77,-17.86,4.74,0.0,87.5,2,28.46,14.1,-29.69,0.0,,8,,20261209
+PHIN,PHINIA Inc.,Consumer Cyclical,Auto Parts,NYSE,69.29,413725,2491646208,2.2835,64.66,70.56,2.0282,9.11,-13.02,22.73,6.81,0.0,75.75,3,86.94,54.29,-20.3,0.0,,8,,20261209
+WHR,Whirlpool Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",NYSE,22.33,3852551,1467900800,1.6473,28.24,41.01,-3.5857,-34.62,-44.89,-77.03,-55.18,0.0,8.75,4,94.82,21.51,-76.45,0.0,,8,,20261209
+CALY,Callaway Golf Company,Consumer Cyclical,Leisure,NYSE,17.93,2043035,3140907008,0.6459,15.54,15.74,3.6969,21.26,13.29,49.0,29.56,0.0,90.0,3,20.28,10.97,-11.59,0.0,,8,,20261209
+NDVLY,New World Development Company Limited,Real Estate,Real Estate - Diversified,PNK,0.08,46785,402661280,0.0426,0.23,0.39,-3.595,-73.02,-80.17,-87.27,-81.22,0.0,10.0,4,0.8,0.07,-90.0,0.0,,8,,20261209
+AUKUF,ams-OSRAM AG,Technology,Semiconductors,PNK,14.99,47,1641767424,0.2661,21.31,19.1,-23.7447,-28.89,-39.99,60.89,3.14,0.0,0.0,4,30.67,8.4,-51.12,0.0,,8,,20261209
+ETRZF,Electra Limited,Industrials,Engineering & Construction,PNK,38.94,0,2985483264,0.0005,38.94,32.63,0.0,5.62,8.95,181.43,77.11,0.0,75.0,3,40.25,14.05,-3.25,0.0,,8,,20261209
+TNIPF,Theon International Plc,Industrials,Aerospace & Defense,PNK,47.4,300,3677839616,1.2906,32.57,47.4,11.4897,26.38,26.4,26.4,26.39,0.0,50.0,3,47.66,28.57,-0.55,0.0,,8,,20261209
+BICEY,Société BIC SA,Consumer Defensive,Household & Personal Products,PNK,35.38,5525,2852076800,0.4094,36.06,34.48,-1.651,-2.63,10.96,27.38,14.13,0.0,40.75,3,40.26,26.98,-12.12,0.0,,8,,20261209
+FCPT,"Four Corners Property Trust, Inc.",Real Estate,REIT - Retail,NYSE,22.66,1107146,2489676032,0.426,22.32,23.59,0.8074,-1.28,-4.28,-1.27,-2.32,0.0,47.0,3,26.86,20.86,-15.64,0.0,,8,,20261209
+KMT,Kennametal Inc.,Industrials,Tools & Accessories,NYSE,21.79,1637750,1678627072,0.9872,27.09,32.46,-5.3679,-21.09,-33.73,-26.52,-27.69,0.0,10.0,4,43.81,21.17,-50.26,0.0,,8,,20261209
+CZMWF,Carl Zeiss Meditec AG,Healthcare,Medical Instruments & Supplies,PNK,35.12,46,3074267136,0.4449,37.34,33.55,-4.9903,-7.36,18.84,-37.67,-10.31,0.0,25.0,3,52.7,26.42,-33.36,0.0,,8,,20261209
+ROKOF,Röko AB (publ),Unknown,Unknown,PNK,190.79,14,0,5.389,190.79,190.79,0.0,0.08,0.08,0.08,0.08,0.0,62.0,3,210.5,162.4,-9.36,0.0,,8,,20261209
+KLRA,"Kailera Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,13.04,1055038,1693250304,0.9575,12.34,13.04,0.7335,-7.38,-32.38,-52.37,-34.12,0.0,61.25,3,28.23,9.76,-53.81,0.0,,8,,20261209
+JOYY,JOYY Inc.,Communication Services,Internet Content & Information,NASDAQ,80.6,303015,3836631552,2.2517,80.15,68.27,0.1997,16.25,28.43,29.99,26.01,0.0,85.0,2,85.15,54.24,-5.34,0.0,,8,,20261209
+CSPKF,COSCO SHIPPING Ports Limited,Industrials,Marine Shipping,PNK,0.82,23,3392527104,0.0011,0.78,0.58,36.2634,85.93,69.56,68.96,73.41,0.0,75.0,2,0.82,0.64,-0.0,0.0,,8,,20261209
+SPNT,SiriusPoint Ltd.,Financial Services,Insurance - Reinsurance,NYSE,26.78,1006890,3080558848,0.6278,25.85,23.82,1.4838,15.14,21.96,17.84,18.61,0.0,86.25,2,27.55,19.15,-2.79,0.0,,8,,20261209
+DX,"Dynex Capital, Inc.",Real Estate,REIT - Mortgage,NYSE,9.63,7083160,2500209152,0.266,10.31,11.55,-2.5573,-16.58,-17.78,-26.09,-20.8,0.0,8.75,4,14.93,9.58,-35.5,0.0,,8,,20261209
+EOSE,"Eos Energy Enterprises, Inc.",Industrials,Electrical Equipment & Parts,NCM,1.52,25288844,556873280,0.2114,1.98,4.66,-2.1586,-58.62,-74.49,-96.64,-79.38,0.0,10.0,4,18.74,1.11,-91.89,0.0,,8,,20261209
+SGAMF,Sega Sammy Holdings Inc.,Communication Services,Electronic Gaming & Multimedia,PNK,21.42,21,4348747264,0.0519,18.95,15.36,47.5495,65.47,61.94,19.32,45.77,0.0,75.0,2,21.42,13.5,0.0,0.0,,8,,20261209
+UPST,"Upstart Holdings, Inc.",Financial Services,Credit Services,NASDAQ,17.38,4492607,1719032320,1.0154,21.13,27.3,-3.6974,-28.12,-42.82,-69.6,-49.86,0.0,11.25,4,52.1,15.54,-66.64,0.0,,8,,20261209
+CZMWY,Carl Zeiss Meditec AG,Healthcare,Medical Instruments & Supplies,PNK,35.19,2787,3080832256,0.6852,36.77,33.08,-2.294,3.45,19.25,-35.58,-6.63,0.0,70.75,3,50.98,26.65,-30.96,0.0,,8,,20261209
+GARPY,Golden Agri-Resources Ltd,Consumer Defensive,Farm Products,PNK,18.71,47,2372740864,0.2216,22.23,22.73,-15.8926,-18.13,-5.23,-14.82,-12.29,0.0,0.0,4,26.5,19.91,-29.4,0.0,,8,,20261209
+EXK,Endeavour Silver Corp.,Basic Materials,Silver,NYSE,7.14,7475404,2115062656,0.4407,7.62,9.09,-1.0805,-31.21,-7.59,-24.43,-20.23,0.0,7.5,4,15.15,5.38,-52.87,0.0,,8,,20261209
+SMTGY,SMA Solar Technology AG,Technology,Solar,PNK,5.38,489,1866860032,0.1476,5.75,5.97,-2.5066,-14.02,-15.38,19.49,-1.09,0.0,14.5,4,8.44,3.4,-36.26,0.0,,8,,20261209
+HNLGY,Hang Lung Group Limited,Real Estate,Real Estate Services,OID,7.33,270,1996132352,0.1066,7.72,8.73,-3.6856,-4.19,-14.53,-30.04,-18.15,0.0,1.25,4,11.7,7.06,-37.35,0.0,,8,,20261209
+DKL,"Delek Logistics Partners, LP",Energy,Oil & Gas Refining & Marketing,NYSE,51.04,149568,2950703872,1.3245,53.29,51.65,-1.6992,-3.26,4.1,14.2,6.3,0.0,34.0,4,61.5,43.79,-17.01,0.0,,8,,20261209
+BRZE,"Braze, Inc.",Technology,Software - Application,NASDAQ,46.64,4902346,5309414400,0.4031,40.63,27.97,14.9143,101.34,111.41,47.15,83.19,0.0,88.75,2,46.81,15.26,-0.36,0.0,,8,,20261209
+SRAIF,Stadler Rail AG,Industrials,Railroads,PNK,37.21,6,3720352256,0.1983,32.8,28.47,22.2294,36.3,38.94,41.28,39.21,0.0,75.0,2,39.14,24.14,-4.94,0.0,,8,,20261209
+WOR,"Worthington Enterprises, Inc.",Industrials,Metal Fabrication,NYSE,57.17,333548,2816177664,1.9828,60.82,56.62,-1.8383,0.74,-0.08,-1.83,-0.58,0.0,36.25,3,67.54,45.01,-15.35,0.0,,8,,20261209
+NAD,Nuveen Quality Municipal Income Fund,Financial Services,Asset Management,NYSE,9.93,1825395,2321013248,0.1716,10.25,11.02,-1.838,-4.36,-11.42,-18.87,-12.63,0.0,32.75,4,12.31,9.66,-19.33,0.0,,8,,20261209
+FBK,FB Financial Corporation,Financial Services,Banks - Regional,NYSE,48.27,484784,2366402816,1.2929,52.5,54.18,-3.2723,-6.65,-8.18,-20.67,-12.79,0.0,8.75,4,62.66,47.79,-22.96,0.0,,8,,20261209
+WLWHY,Woolworths Holdings Limited,Consumer Defensive,Grocery Stores,PNK,2.12,544,1896811264,0.0496,2.39,2.91,-5.3721,-15.19,-31.23,-43.92,-32.29,0.0,5.0,4,4.06,2.1,-47.78,0.0,,8,,20261209
+LCII,LCI Industries,Consumer Cyclical,Recreational Vehicles,NYSE,102.77,435473,2498552064,3.0182,92.57,102.82,3.3788,12.94,13.66,-13.35,2.68,0.0,74.5,3,159.66,77.58,-35.63,0.0,,8,,20261209
+HKUOY,Hakuhodo DY Holdings Inc,Communication Services,Advertising Agencies,PNK,16.35,79,2937342976,0.1231,17.49,15.39,-9.2677,-0.15,15.18,9.87,9.22,0.0,50.0,3,18.77,12.74,-12.89,0.0,,8,,20261209
+INTR,"Inter & Co, Inc.",Financial Services,Banks - Regional,NASDAQ,4.1,10022460,1810327168,0.2853,5.09,6.14,-3.4719,-20.43,-26.47,-56.45,-36.95,0.0,5.0,4,10.36,3.58,-60.42,0.0,,8,,20261209
+WTTR,"Select Water Solutions, Inc.",Energy,Oil & Gas Equipment & Services,NYSE,16.36,1717923,2457621760,0.8659,17.63,17.76,-1.4695,-15.1,-8.79,41.89,9.91,0.0,25.75,4,22.55,10.02,-27.45,0.0,,8,,20261209
+THYCF,Taiheiyo Cement Corporation,Basic Materials,Building Materials,PNK,24.5,421,2676168960,0.1382,26.24,24.53,-12.5962,7.41,4.82,4.99,5.53,0.0,37.0,4,31.8,22.25,-22.96,0.0,,8,,20261209
+KDKWF,Kadokawa Corporation,Communication Services,Publishing,PNK,21.01,4,3087748864,0.1316,21.03,16.74,-0.1777,11.62,7.96,-319.86,-122.25,0.0,62.0,3,23.48,17.9,-10.52,0.0,,8,,20261209
+MGRC,McGrath RentCorp,Industrials,Rental & Leasing Services,NASDAQ,125.58,284910,3059674368,3.7637,120.52,114.65,1.3437,18.33,13.52,17.12,16.16,0.0,86.25,2,134.61,100.82,-6.71,0.0,,8,,20261209
+AMFPY,Amplifon S.p.A.,Healthcare,Medical Distribution,PNK,51.69,10,4234146560,0.1253,48.46,50.91,25.7429,16.36,11.94,-47.81,-10.85,0.0,75.0,3,90.08,46.58,-42.62,0.0,,8,,20261209
+PENG,"Penguin Solutions, Inc.",Technology,Information Technology Services,NASDAQ,39.92,3084815,2419816192,4.3619,52.24,47.15,-2.8252,-17.06,-34.07,78.21,15.09,0.0,12.5,4,89.86,16.04,-55.58,0.0,,8,,20261209
+AMFPF,Amplifon S.p.A.,Healthcare,Medical Distribution,PNK,11.21,0,3673389312,0.0,11.21,11.35,0.0,5.62,-4.71,-32.74,-13.34,0.0,49.0,3,16.49,9.46,-32.02,0.0,,8,,20261209
+MXCHF,"Orbia Advance Corporation, S.A.B. de C.V.",Industrials,Conglomerates,PNK,1.01,323,1946484608,0.0162,1.16,1.24,-9.2866,-14.45,-21.68,1.82,-10.47,0.0,0.0,4,1.4,0.85,-27.86,0.0,,8,,20261209
+SHAK,Shake Shack Inc.,Consumer Cyclical,Restaurants,NYSE,72.28,1316104,3096976896,3.3766,70.55,72.61,0.513,19.47,35.62,-14.15,11.68,0.0,73.25,3,107.46,51.6,-32.74,0.0,,8,,20261209
+UNIT,Uniti Group Inc.,Real Estate,REIT - Specialty,NASDAQ,3.99,4470949,968878976,0.3867,5.31,9.01,-3.4157,-55.51,-63.81,-44.34,-53.94,0.0,10.0,4,12.94,3.46,-69.16,0.0,,8,,20261209
+TARS,"Tarsus Pharmaceuticals, Inc.",Healthcare,Biotechnology,NASDAQ,79.09,819703,3899575808,3.6483,74.82,69.14,1.1715,0.31,29.72,-10.06,6.46,0.0,61.25,2,91.53,53.89,-13.59,0.0,,8,,20261209
+TALO,Talos Energy Inc.,Energy,Oil & Gas E&P,NYSE,14.9,2844657,2470296832,0.6158,16.29,15.39,-2.2594,-10.15,2.24,18.96,5.83,0.0,25.75,4,18.76,10.33,-20.58,0.0,,8,,20261209
+DK,"Delek US Holdings, Inc.",Energy,Oil & Gas Refining & Marketing,NYSE,55.55,1888932,3367116032,2.9041,67.6,56.48,-4.1507,-21.11,21.56,48.96,21.85,0.0,19.5,4,82.27,25.85,-32.48,0.0,,8,,20261209
+CCC,CCC Intelligent Solutions Holdings Inc.,Technology,Software - Application,NASDAQ,7.71,24840788,4559956992,0.0495,7.5,6.22,4.2923,18.3,63.54,-2.87,25.67,0.0,80.0,2,8.68,4.08,-11.13,0.0,,8,,20261209
+STNE,StoneCo Ltd.,Technology,Software - Infrastructure,NASDAQ,7.18,6464039,1630865792,0.4497,9.01,10.48,-4.0717,-22.13,-31.42,-47.57,-35.56,0.0,12.5,4,18.19,6.99,-60.53,0.0,,8,,20261209
+TNK,Teekay Tankers Ltd.,Energy,Oil & Gas Midstream,NYSE,94.6,456056,3282027264,3.1315,94.02,81.44,0.1855,3.27,33.41,69.03,40.12,0.0,61.25,2,110.65,50.94,-14.51,0.0,,8,,20261209
+PLBL,Polibeli Group Ltd,Consumer Cyclical,Department Stores,NASDAQ,8.05,170277,2949419008,0.6654,6.43,6.99,2.4349,49.02,55.29,-30.91,19.24,0.0,92.5,3,11.75,5.1,-31.49,0.0,,8,,20261209
+SMTGF,SMA Solar Technology AG,Technology,Solar,PNK,57.37,23,1990738944,0.3248,61.94,60.05,-14.0853,-2.86,-2.14,34.04,12.15,0.0,13.25,4,82.0,34.0,-30.04,0.0,,8,,20261209
+VVVNF,Vivendi SE,Communication Services,Electronic Gaming & Multimedia,PNK,1.76,26806,1755213696,0.0551,1.74,2.15,0.3341,7.08,-32.11,-44.54,-27.29,0.0,53.75,3,3.28,1.49,-46.34,0.0,,8,,20261209
+VIVHY,Vivendi SE,Communication Services,Electronic Gaming & Multimedia,PNK,1.71,71912,1705349760,0.0346,1.69,2.06,0.5554,6.54,-27.82,-43.46,-25.49,0.0,60.0,3,2.83,1.52,-39.58,0.0,,8,,20261209
+DAIPF,DAIHEN Corporation,Industrials,Specialty Industrial Machinery,PNK,10.31,0,1217106176,0.0428,9.89,-3.06,9.8172,-190.83,-194.49,5.34,-113.64,0.0,75.0,2,13.55,10.31,-23.91,0.0,,8,,20261209
+APELY,"Alps Alpine Co., Ltd.",Technology,Electronic Components,PNK,23.62,2256,2193071104,0.4733,25.92,26.93,-4.8618,-10.28,-10.44,-17.98,-13.42,0.0,5.0,4,32.15,22.42,-26.53,0.0,,8,,20261209
+PASTF,OPmobility SE,Consumer Cyclical,Auto Parts,PNK,17.7,0,2527476736,0.0,17.7,18.24,0.0,5.62,-6.0,-6.65,-3.36,0.0,49.0,3,19.58,17.54,-9.6,0.0,,8,,20261209
+FBGGF,Fabege AB (publ),Real Estate,Real Estate Services,PNK,8.41,0,2645593344,0.0022,8.3,7.58,49.9664,12.62,16.44,46.19,27.38,0.0,75.0,2,8.93,7.26,-5.82,0.0,,8,,20261209
+VOYG,"Voyager Technologies, Inc.",Industrials,Aerospace & Defense,NYSE,21.25,1893685,1319590656,1.9318,24.98,30.79,-1.9288,-32.28,-44.94,-17.31,-30.72,0.0,10.0,4,52.4,16.19,-59.45,0.0,,8,,20261209
+FA,First Advantage Corporation,Industrials,Specialty Business Services,NASDAQ,22.03,1982114,3788505088,0.8671,20.77,17.59,1.4485,11.96,39.69,52.51,37.89,0.0,88.75,2,25.15,8.82,-12.41,0.0,,8,,20261209
+ALFRY,Alfresa Holdings Corporation,Healthcare,Medical Distribution,PNK,15.2,6,2666323456,0.0615,14.39,14.58,13.1836,17.79,12.1,-4.78,6.77,0.0,75.0,3,16.81,13.0,-9.58,0.0,,8,,20261209
+MLFNF,Maple Leaf Foods Inc.,Consumer Defensive,Packaged Foods,PNK,20.57,32300,2555894784,0.2996,18.89,20.1,5.6054,12.9,-2.34,9.93,6.38,0.0,91.25,3,23.33,17.19,-11.83,0.0,,8,,20261209
+ANSLY,Ansell Limited,Healthcare,Medical Instruments & Supplies,PNK,124.0,1,4362365440,0.0335,124.0,95.11,0.0,19.74,70.54,25.57,39.85,0.0,75.0,3,125.64,74.38,-1.31,0.0,,8,,20261209
+JBFCF,Jollibee Foods Corporation,Consumer Cyclical,Restaurants,PNK,2.35,2834,2633646592,0.0905,2.31,2.55,0.4575,-2.73,9.02,-32.52,-10.53,0.0,44.5,3,3.98,1.91,-40.95,0.0,,8,,20261209
+DRTGF,Jet2 plc,Consumer Cyclical,Travel Services,PNK,16.25,325,2855586048,0.1933,18.62,17.83,-12.2682,-15.98,-3.27,-15.28,-11.25,0.0,13.25,4,20.79,14.07,-21.82,0.0,,8,,20261209
+HSQVY,Husqvarna AB (publ),Industrials,Tools & Accessories,PNK,6.45,48281,1844302848,0.1487,6.63,7.79,-1.22,-12.19,-23.83,-37.52,-26.4,0.0,27.0,4,10.54,5.98,-38.8,0.0,,8,,20261209
+CWT,Watermark Utilities,Utilities,Utilities - Regulated Water,NYSE,50.28,412482,3161453312,0.9504,48.03,46.72,2.3679,7.15,11.05,8.5,9.05,0.0,87.5,2,53.82,41.29,-6.58,0.0,,8,,20261209
+VBVBF,Verbio SE,Basic Materials,Specialty Chemicals,PNK,29.84,3,1910013184,0.0487,31.35,38.77,-30.9736,-13.16,-29.85,71.25,14.76,0.0,12.0,4,53.13,16.9,-43.84,0.0,,8,,20261209
+NVG,Nuveen AMT-Free Municipal Credit Income Fund,Financial Services,Asset Management,NYSE,10.38,1376832,2240226560,0.1923,10.78,11.68,-2.0616,-4.53,-13.22,-18.49,-13.15,0.0,20.75,4,13.59,10.29,-23.62,0.0,,8,,20261209
+ASH,Ashland Inc.,Basic Materials,Specialty Chemicals,NYSE,71.58,869339,3286713088,1.6078,72.18,64.45,-0.3746,5.0,17.09,18.56,14.66,0.0,73.25,3,79.5,48.19,-9.96,0.0,,8,,20261209
+WU,The Western Union Company,Financial Services,Credit Services,NYSE,6.18,9245023,1928504192,0.2747,6.3,7.34,-0.4222,-3.03,-9.86,-29.95,-16.19,0.0,22.0,4,10.35,5.82,-40.29,0.0,,8,,20261209
+HLIO,"Helios Technologies, Inc.",Industrials,Specialty Industrial Machinery,NYSE,46.6,470881,1521937280,2.2338,58.42,70.61,-5.2903,-29.25,-43.0,-20.23,-30.45,0.0,8.75,4,95.05,41.89,-50.97,0.0,,8,,20261209
+UTF,"Cohen & Steers Infrastructure Fund, Inc",Financial Services,Asset Management,NYSE,25.45,315106,2845566976,0.376,25.28,25.57,0.4599,3.77,-0.71,8.59,4.13,0.0,74.5,3,28.11,23.47,-9.46,0.0,,8,,20261209
+FXCNF,FIH Mobile Limited,Technology,Consumer Electronics,PNK,1.59,221,1243294592,0.0073,1.89,2.71,-41.4022,-42.25,-47.49,-30.7,-39.46,0.0,0.0,4,3.76,1.59,-57.71,0.0,,8,,20261209
+ZNKKY,"ZENKOKU HOSHO Co.,Ltd.",Financial Services,Credit Services,PNK,10.1,28,2687438592,0.0224,9.97,9.78,5.639,3.87,16.21,-22.76,-2.46,0.0,51.25,2,11.13,8.66,-9.25,0.0,,8,,20261209
+FRSH,Freshworks Inc.,Technology,Software - Application,NASDAQ,13.0,5650060,3410262784,0.6412,13.39,10.84,-0.6131,13.72,39.82,-5.53,15.15,0.0,73.25,3,15.51,6.79,-16.18,0.0,,8,,20261209
+ARQT,"Arcutis Biotherapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,30.22,2502398,3821470976,1.4019,28.66,25.57,1.1133,31.52,33.83,-9.92,15.75,0.0,91.25,2,34.8,19.3,-13.16,0.0,,8,,20261209
+ELALF,El Al Israel Airlines Ltd.,Industrials,Airlines,PNK,6.26,743,3713218304,0.1347,6.02,4.9,1.7471,24.99,40.54,79.96,52.42,0.0,80.0,2,7.06,4.13,-11.33,0.0,,8,,20261209
+VNET,"VNET Group, Inc.",Technology,Information Technology Services,NASDAQ,2.08,6341346,592443136,0.3427,3.53,7.17,-4.2437,-63.34,-76.36,-83.51,-75.97,0.0,8.75,4,14.48,1.77,-85.64,0.0,,8,,20261209
+SVM,Silvercorp Metals Inc.,Basic Materials,Silver,NYSE,7.61,2582776,1686283008,0.4747,8.74,10.81,-2.3791,-34.49,-23.06,-10.29,-20.81,0.0,8.75,4,15.77,6.12,-51.74,0.0,,8,,20261209
+THUPY,Thule Group AB (publ),Consumer Cyclical,Leisure,PNK,10.15,571,2385502976,0.1463,10.06,10.69,0.6368,4.85,-2.81,-25.6,-10.01,0.0,67.0,3,13.36,9.18,-23.99,0.0,,8,,20261209
+WAFD,"WaFd, Inc.",Financial Services,Banks - Regional,NASDAQ,24.93,990582,1844989184,0.7324,28.42,32.78,-4.7668,-20.87,-28.54,-26.6,-25.84,0.0,3.75,4,39.49,24.44,-36.87,0.0,,8,,20261209
+WAFDP,"WaFd, Inc.",Financial Services,Banks - Regional,NASDAQ,14.0,60536,0,0.3605,14.63,15.59,-1.7382,-8.43,-9.86,-17.74,-12.65,0.0,20.75,4,17.49,13.27,-19.95,0.0,,8,,20261209
+TRMK,Trustmark Corporation,Financial Services,Banks - Regional,NASDAQ,41.39,545293,2389653248,1.1243,44.7,44.52,-2.9447,-3.54,-5.5,1.12,-2.36,0.0,19.5,4,49.04,37.37,-15.6,0.0,,8,,20261209
+TRN,"Trinity Industries, Inc.",Industrials,Railroads,NYSE,29.91,777539,2338545664,0.9019,28.07,30.89,2.0441,12.28,-9.38,5.89,2.15,0.0,72.0,3,38.31,24.28,-21.93,0.0,,8,,20261209
+MPJPY,Metaplanet Inc.,Unknown,Unknown,OQX,0.79,625665,0,0.1019,1.41,1.7,-6.1745,-47.61,-43.81,-79.68,-59.11,0.0,1.25,4,4.02,0.72,-80.45,0.0,,8,,20261209
+NESR,National Energy Services Reunited Corp.,Energy,Oil & Gas Equipment & Services,NCM,20.03,2432996,2045527296,1.2044,20.84,25.31,-0.6692,-37.24,-15.11,28.59,-3.16,0.0,22.0,4,36.94,14.21,-45.78,0.0,,8,,20261209
+TSRYY,Treasury Wine Estates Limited,Consumer Defensive,Beverages - Wineries & Distilleries,PNK,4.17,12957,3373268480,0.0851,4.08,3.45,1.072,15.66,31.54,1.53,15.57,0.0,82.5,2,4.49,2.25,-7.13,0.0,,8,,20261209
+BW,"Babcock & Wilcox Enterprises, Inc.",Industrials,Specialty Industrial Machinery,NYSE,4.03,5127825,586147392,0.4864,4.59,10.81,-1.15,-41.01,-72.76,-35.83,-50.05,0.0,12.5,4,22.03,3.06,-81.71,0.0,,8,,20261209
+RLAY,"Relay Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,17.83,2943774,3940812032,1.0867,18.2,16.29,-0.3343,0.33,27.8,125.45,59.99,0.0,50.75,3,21.27,7.01,-16.15,0.0,,8,,20261209
+NMRK,"Newmark Group, Inc.",Real Estate,Real Estate Services,NASDAQ,10.79,2214511,2625159680,0.4397,11.37,14.01,-1.3183,-21.19,-27.07,-43.95,-32.35,0.0,10.0,4,18.25,9.64,-40.88,0.0,,8,,20261209
+HMDPF,Hammond Power Solutions Inc.,Industrials,Electrical Equipment & Parts,PNK,126.34,6506,1504068096,10.1215,162.1,182.14,-3.5327,-25.59,-39.64,-3.74,-21.77,0.0,11.25,4,258.68,110.6,-51.16,0.0,,8,,20261209
+SMSGY,Samsonite Group S.A.,Consumer Cyclical,Footwear & Accessories,PNK,9.97,44107,2713400064,0.2331,8.93,9.22,4.4436,29.07,7.29,-25.85,-0.52,0.0,87.5,3,14.1,7.54,-29.29,0.0,,8,,20261209
+CDLR,Cadeler plc,Industrials,Engineering & Construction,NYSE,5.5,163606,1954726528,0.8064,15.54,22.27,-12.4506,-73.92,-74.75,-77.52,-75.65,0.0,7.5,4,32.81,5.45,-83.24,0.0,,8,,20261209
+BGAOY,Proximus PLC,Communication Services,Telecom Services,PNK,1.38,3715,2229166336,0.0148,1.3,1.43,5.1068,0.59,-2.94,-21.71,-9.57,0.0,37.0,3,1.98,1.06,-30.3,0.0,,8,,20261209
+VAC,Marriott Vacations Worldwide Corporation,Consumer Cyclical,Resorts & Casinos,NYSE,109.19,378226,3758206208,4.1025,110.48,92.88,-0.3137,14.13,24.02,100.28,52.05,0.0,73.25,3,131.34,52.38,-16.86,0.0,,8,,20261209
+CHRYY,Chorus Limited,Communication Services,Telecom Services,PNK,22.25,576,1930798336,0.1725,22.64,25.45,-2.2348,-5.47,-13.51,-14.56,-11.92,0.0,14.5,4,30.33,21.91,-26.64,0.0,,8,,20261209
+SMSOF,Samsonite Group S.A.,Consumer Cyclical,Footwear & Accessories,PNK,1.98,3625,2694349312,0.0222,1.74,1.81,10.959,29.28,11.84,-12.49,6.47,0.0,77.5,3,2.76,1.5,-28.26,0.0,,8,,20261209
+RH,RH,Consumer Cyclical,Specialty Retail,NYSE,89.25,883884,1689784576,6.8419,121.16,141.29,-4.6643,-31.21,-39.31,-51.37,-42.11,0.0,7.5,4,239.4,87.65,-62.72,0.0,,8,,20261209
+SHCAY,Sharp Corporation,Technology,Consumer Electronics,PNK,0.62,6178,1610279296,0.0319,0.81,0.89,-5.9439,-28.58,-33.51,-57.18,-41.75,0.0,5.0,4,1.26,0.59,-50.79,0.0,,8,,20261209
+DBD,"Diebold Nixdorf, Incorporated",Technology,Software - Application,NYSE,52.0,293982,1746486400,2.205,59.33,72.59,-3.3228,-17.03,-35.05,-27.18,-27.4,0.0,8.75,4,92.08,49.77,-43.53,0.0,,8,,20261209
+CURLF,"Curaleaf Holdings, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,OQX,6.96,198750,1844373120,0.5097,8.44,9.03,-2.8938,-27.01,-34.51,-21.8,-27.55,0.0,7.5,4,15.15,5.58,-54.06,0.0,,8,,20261209
+IVT,InvenTrust Properties Corp.,Real Estate,REIT - Retail,NYSE,31.17,621253,2430587648,0.5916,30.79,31.99,0.6447,1.96,-7.53,6.74,0.55,0.0,72.0,3,37.22,27.75,-16.25,0.0,,8,,20261209
+IDYA,"IDEAYA Biosciences, Inc.",Healthcare,Biotechnology,NASDAQ,27.87,973409,2694877952,1.5196,32.37,33.55,-2.962,-22.57,0.51,-29.08,-17.1,0.0,10.0,4,42.68,25.46,-34.7,0.0,,8,,20261209
+FSLY,"Fastly, Inc.",Technology,Software - Application,NASDAQ,20.67,6616563,3332004096,1.6331,21.19,22.25,-0.3184,-4.23,12.17,89.7,39.09,0.0,39.0,4,34.82,7.87,-40.64,0.0,,8,,20261209
+IRON,"Disc Medicine, Inc.",Healthcare,Biotechnology,NASDAQ,83.7,968412,3811768064,3.6276,75.98,71.92,2.1289,14.15,23.7,-17.03,5.02,0.0,85.0,2,94.5,40.0,-11.43,0.0,,8,,20261209
+AAMI,Acadian Asset Management Inc.,Financial Services,Asset Management,NYSE,89.7,429619,3166659328,3.5535,90.94,78.38,-0.3502,1.83,17.48,85.85,40.92,0.0,47.0,3,100.65,45.67,-10.88,0.0,,8,,20261209
+CARG,"CarGurus, Inc.",Communication Services,Internet Content & Information,NASDAQ,33.72,1285066,3014432768,1.2508,32.12,33.23,1.2784,8.57,20.54,-12.69,4.26,0.0,78.25,3,41.22,26.39,-18.2,0.0,,8,,20261209
+PPAAF,PT Perusahaan Gas Negara (Persero) Tbk,Utilities,Utilities - Regulated Gas,PNK,0.08,0,2020287232,0.0008,0.08,-54.09,0.0,5.62,-1.37,-106.57,-41.7,0.0,62.0,3,0.14,0.08,-40.47,0.0,,8,,20261209
+HUN,Huntsman Corporation,Basic Materials,Chemicals,NYSE,8.72,2767853,1528915584,0.3916,8.9,11.08,-0.4479,-2.48,-37.31,-16.39,-20.23,0.0,22.0,4,16.09,8.0,-45.8,0.0,,8,,20261209
+PDIYF,PDI Gold Limited,Basic Materials,Gold,PNK,3.0,4024,2966557696,0.1446,3.04,3.08,-0.2689,-7.43,12.07,12.71,7.45,0.0,25.25,4,11.6,2.07,-74.14,0.0,,8,,20261209
+HTFL,"Heartflow, Inc.",Healthcare,Health Information Services,NASDAQ,45.32,1733601,3983064320,2.8632,51.09,36.85,-2.0154,1.86,59.3,57.84,44.36,0.0,37.5,3,60.66,20.13,-25.28,0.0,,8,,20261209
+GDV,The Gabelli Dividend & Income Trust,Financial Services,Asset Management,NYSE,28.29,90440,2452631040,0.5304,28.29,28.26,0.0047,1.47,3.44,3.28,2.88,0.0,63.75,2,31.0,26.14,-8.74,0.0,,8,,20261209
+CUBI,"Customers Bancorp, Inc.",Financial Services,Banks - Regional,NYSE,72.98,323796,2434061056,2.5719,79.7,76.65,-2.614,-1.87,-1.86,-3.92,-2.69,0.0,43.25,3,89.6,63.75,-18.55,0.0,,8,,20261209
+BKE,"The Buckle, Inc.",Consumer Cyclical,Apparel Retail,NYSE,40.89,476832,2106339712,1.6084,44.13,45.79,-2.0151,5.84,-5.1,-27.03,-11.14,0.0,35.0,4,58.52,39.25,-30.13,0.0,,8,,20261209
+PAGS,PagSeguro Digital Ltd.,Technology,Software - Infrastructure,NYSE,7.76,4420611,2131962112,0.3864,8.95,9.16,-3.068,-12.08,-7.33,-23.26,-14.89,0.0,10.0,4,12.32,7.18,-37.01,0.0,,8,,20261209
+HUBG,"Hub Group, Inc.",Industrials,Integrated Freight & Logistics,NASDAQ,20.59,1236309,1259150848,1.2896,25.26,36.79,-3.6186,-36.44,-52.45,-56.11,-49.91,0.0,11.25,4,53.26,19.86,-61.34,0.0,,8,,20261209
+FRPT,"Freshpet, Inc.",Consumer Defensive,Packaged Foods,NASDAQ,63.32,1075500,3060803072,2.9408,64.8,63.22,-0.5037,-1.03,25.02,-4.73,6.6,0.0,74.5,3,86.0,46.45,-26.37,0.0,,8,,20261209
+WRD,WeRide Inc.,Technology,Software - Application,NASDAQ,3.19,2889457,1049370048,0.2455,4.11,5.97,-3.7549,-40.44,-49.47,-73.24,-56.72,0.0,8.75,4,10.02,2.7,-68.15,0.0,,8,,20261209
+ELVN,"Enliven Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,50.29,1371817,3701099520,2.4826,45.97,45.65,1.7408,-7.71,40.49,123.8,61.77,0.0,62.5,2,62.32,14.79,-19.3,0.0,,8,,20261209
+FRME,First Merchants Corporation,Financial Services,Banks - Regional,NASDAQ,36.04,458895,2258878720,0.7593,39.34,39.83,-4.3475,-5.85,-8.37,-6.55,-7.01,0.0,17.0,4,45.33,35.71,-20.49,0.0,,8,,20261209
+FRMEP,First Merchants Corporation,Financial Services,Banks - Regional,NASDAQ,24.95,488,0,0.0754,24.91,24.64,0.5761,6.29,4.61,-2.65,2.13,0.0,77.5,2,27.09,24.73,-7.9,0.0,,8,,20261209
+NIQ,NIQ Global Intelligence plc,Unknown,Unknown,NYSE,18.45,1282447,5448866816,0.8838,18.45,13.77,0.0032,6.63,122.98,10.51,48.91,0.0,57.5,2,21.52,7.93,-14.25,0.0,,8,,20261209
+EEFT,"Euronet Worldwide, Inc.",Technology,Software - Infrastructure,NASDAQ,67.25,760865,2470613504,2.4579,66.52,70.01,0.2957,0.08,3.61,-16.81,-5.44,0.0,48.25,3,83.97,57.48,-19.91,0.0,,8,,20261209
+RLX,RLX Technology Inc.,Consumer Defensive,Tobacco,NYSE,1.65,2809628,2016720000,0.0785,1.62,1.93,0.3514,-1.5,-15.44,-39.16,-21.44,0.0,36.25,3,2.46,1.31,-32.93,0.0,,8,,20261209
+HYSNY,Hysan Development Company Limited,Real Estate,Real Estate Services,PNK,3.92,2347,2125155200,0.1138,4.08,4.33,-1.3964,5.91,-3.67,-12.31,-4.73,0.0,59.0,4,6.0,3.88,-34.58,0.0,,8,,20261209
+NOG,"Northern Oil and Gas, Inc.",Energy,Oil & Gas E&P,NYSE,22.39,1879095,2371038464,0.8801,24.64,23.7,-2.5512,-6.51,13.96,-9.29,-0.46,0.0,19.5,4,31.17,17.18,-28.17,0.0,,8,,20261209
+EOGSF,Emerald Resources NL,Basic Materials,Gold,PNK,4.66,1104,3092179712,0.1307,4.43,4.32,1.7247,0.05,15.61,26.64,16.13,0.0,50.0,3,5.68,3.3,-17.96,0.0,,8,,20261209
+MXCHY,"Orbia Advance Corporation, S.A.B. de C.V.",Industrials,Conglomerates,PNK,1.98,477,1907940480,0.0309,2.27,2.4,-9.4491,-12.05,-18.68,18.54,-2.14,0.0,3.75,4,2.78,1.62,-28.78,0.0,,8,,20261209
+AYA,Aya Gold & Silver Inc.,Basic Materials,Silver,NASDAQ,23.34,1012426,3365519616,1.4648,24.13,21.47,-0.5406,-17.16,41.15,71.8,38.83,0.0,43.25,3,30.67,12.2,-23.9,0.0,,8,,20261209
+CALX,"Calix, Inc.",Technology,Software - Infrastructure,NYSE,33.42,1010728,2065430912,1.3336,34.7,39.96,-0.9621,1.79,-12.4,-45.08,-21.92,0.0,25.75,4,61.91,30.55,-46.02,0.0,,8,,20261209
+PTY,PIMCO Corporate & Income Opportunity Fund,Financial Services,Asset Management,NYSE,10.28,1687101,2280966400,0.198,10.63,11.09,-1.7774,-4.72,-6.12,-18.66,-10.79,0.0,32.75,4,13.24,10.15,-22.36,0.0,,8,,20261209
+HOG,"Harley-Davidson, Inc.",Consumer Cyclical,Recreational Vehicles,NYSE,31.54,2181312,3185298944,1.2845,30.5,25.51,0.8114,23.83,25.81,32.78,28.1,0.0,86.25,2,35.38,17.09,-10.85,0.0,,8,,20261209
+SRBEF,Vusion S.A.,Technology,Software - Application,PNK,157.65,56,2632084480,1.8878,148.94,143.45,4.6165,17.03,-2.82,-36.97,-11.52,0.0,76.25,2,244.5,118.75,-35.52,0.0,,8,,20261209
+DGII,Digi International Inc.,Technology,Communication Equipment,NASDAQ,57.62,430259,2193506304,3.2146,66.77,64.85,-2.8454,-11.63,-11.71,21.01,1.4,0.0,11.25,4,86.84,38.9,-33.65,0.0,,8,,20261209
+WFRSF,West African Resources Limited,Basic Materials,Gold,PNK,2.0,4113,2290022144,0.1419,2.47,2.11,-3.2795,-10.14,1.24,13.79,3.42,0.0,12.0,4,3.46,1.37,-42.19,0.0,,8,,20261209
+NYAX,Nayax Ltd.,Technology,Software - Infrastructure,NASDAQ,52.04,24641,1981765888,2.1239,48.79,57.67,1.5298,10.59,-17.78,2.48,-2.58,0.0,72.0,3,76.86,42.35,-32.29,0.0,,8,,20261209
+SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,Financial Services,Asset Management,NYSE,17.35,229021,311893056,0.4012,18.21,17.63,-2.1435,-1.56,1.69,-2.03,-0.61,0.0,31.5,4,19.39,15.78,-10.52,0.0,,8,,20261209
+CMPR,Cimpress plc,Industrials,Specialty Business Services,NASDAQ,53.86,244175,1326085760,3.1287,65.47,81.82,-3.7104,-32.1,-40.59,-30.35,-34.37,0.0,11.25,4,106.58,52.72,-49.47,0.0,,8,,20261209
+JBFCY,Jollibee Foods Corporation,Consumer Cyclical,Restaurants,PNK,9.32,1433,2611232512,0.1626,9.03,9.99,1.7866,-0.64,8.99,-29.33,-8.75,0.0,45.75,3,16.03,8.15,-41.86,0.0,,8,,20261209
+MTPLF,Metaplanet Inc.,Financial Services,Capital Markets,OQX,0.81,718382,1023274880,0.1221,1.44,1.69,-5.1542,-45.55,-42.18,-73.24,-55.45,0.0,16.25,4,3.97,0.7,-79.47,0.0,,8,,20261209
+PTON,"Peloton Interactive, Inc.",Consumer Cyclical,Leisure,NASDAQ,5.51,9566730,2456635904,0.2816,5.36,5.27,0.5416,13.65,0.15,-20.95,-4.92,0.0,86.25,2,7.02,3.65,-21.51,0.0,,8,,20261209
+PPAAY,PT Perusahaan Gas Negara (Persero) Tbk,Utilities,Utilities - Regulated Gas,PNK,4.3,185,2567599616,0.0789,3.92,4.43,4.7937,13.61,2.88,-5.26,2.31,0.0,63.25,3,6.76,3.2,-36.39,0.0,,8,,20261209
+SAH,"Sonic Automotive, Inc.",Consumer Cyclical,Auto & Truck Dealerships,NYSE,54.72,289546,1730033152,2.5836,60.91,72.52,-2.3957,-23.09,-33.6,-19.85,-25.47,0.0,10.0,4,113.67,54.11,-51.86,0.0,,8,,20261209
+ILKAY,Iluka Resources Limited,Basic Materials,Other Industrial Metals & Mining,PNK,19.36,1235,1669797888,0.7945,19.32,23.23,0.0476,-19.27,-19.39,-15.46,-17.79,0.0,33.75,3,32.01,16.44,-39.52,0.0,,8,,20261209
+EKTAY,Elekta AB (publ),Healthcare,Medical Devices,PNK,5.82,7033,2223921408,0.078,5.77,5.56,0.6669,16.25,8.53,-5.29,4.93,0.0,80.0,2,6.93,4.63,-16.02,0.0,,8,,20261209
+AMSC,American Superconductor Corporation,Industrials,Specialty Industrial Machinery,NASDAQ,24.47,812618,1185695232,1.8318,25.94,34.35,-0.8045,-11.76,-38.4,-31.42,-28.95,0.0,12.5,4,60.18,18.7,-59.34,0.0,,8,,20261209
+REMYY,Rémy Cointreau SA,Consumer Defensive,Beverages - Wineries & Distilleries,PNK,6.39,9234,3365227008,0.1447,5.55,4.96,5.8108,34.71,30.55,45.74,37.67,0.0,85.0,2,6.42,3.98,-0.39,0.0,,8,,20261209
+ILKAF,Iluka Resources Limited,Basic Materials,Other Industrial Metals & Mining,PNK,3.86,3434,1664622848,0.1896,3.86,4.64,-0.0074,-13.98,-22.64,-16.5,-18.02,0.0,17.0,4,6.36,3.3,-39.31,0.0,,8,,20261209
+FLOC,Flowco Holdings Inc.,Energy,Oil & Gas Equipment & Services,NYSE,22.22,626246,2030246016,0.8996,19.88,21.54,2.6014,10.61,-3.5,19.34,9.17,0.0,88.75,3,28.26,17.31,-21.37,0.0,,8,,20261209
+KWR,Quaker Chemical Corporation,Basic Materials,Specialty Chemicals,NYSE,147.08,145165,2528593408,4.9319,155.22,147.99,-1.6511,-0.09,4.81,3.97,3.25,0.0,24.5,4,183.01,112.18,-19.63,0.0,,8,,20261209
+MLYS,"Mineralys Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,13.55,1580892,1199948672,1.0894,18.33,24.98,-4.3892,-50.82,-42.74,-71.58,-56.3,0.0,7.5,4,39.15,13.21,-65.39,0.0,,8,,20261209
+BOWFF,Boardwalk Real Estate Investment Trust,Real Estate,REIT - Residential,PNK,42.77,11667,2117895040,0.7236,43.0,45.23,-0.3143,0.71,-4.51,-10.28,-5.51,0.0,30.25,4,51.0,40.0,-16.14,0.0,,8,,20261209
+GMRS,GMR Solutions Inc.,Healthcare,Medical Care Facilities,NYSE,11.2,1047739,747022848,0.666,10.88,11.2,0.4744,-9.62,-2.39,-17.96,-10.43,0.0,61.25,3,15.98,9.0,-29.91,0.0,,8,,20261209
+DFTX,"Definium Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,32.17,2084761,4404070912,2.1215,34.02,31.61,-0.8738,-10.57,41.4,153.71,73.33,0.0,35.0,3,49.7,12.0,-35.27,0.0,,8,,20261209
+IMNM,"Immunome, Inc.",Healthcare,Biotechnology,NCM,17.8,1385449,2101698304,1.1386,18.67,21.76,-0.7653,-27.1,-1.98,-16.7,-14.15,0.0,24.5,4,30.06,15.55,-40.79,0.0,,8,,20261209
+AEBZY,Anadolu Efes Biracilik ve Malt Sanayii Anonim Sirketi,Consumer Defensive,Beverages - Non-Alcoholic,PNK,0.3,10656,1776315904,0.0074,0.31,0.35,-2.016,-3.11,-18.76,-4.35,-9.08,0.0,13.25,4,0.47,0.28,-36.17,0.0,,8,,20261209
+VERA,"Vera Therapeutics, Inc.",Healthcare,Biotechnology,NASDAQ,30.94,1884680,2236923904,2.1199,30.08,35.16,0.406,-3.65,-1.51,-37.87,-16.59,0.0,36.25,3,56.05,25.08,-44.8,0.0,,8,,20261209
+BVNKF,Bavarian Nordic A/S,Healthcare,Biotechnology,PNK,36.54,26,2714084608,0.1572,35.97,31.21,3.6434,16.94,32.57,18.1,22.88,0.0,75.0,2,37.95,27.69,-3.72,0.0,,8,,20261209
+GRDN,"Guardian Pharmacy Services, Inc.",Healthcare,Medical Care Facilities,NYSE,53.2,698553,3370428672,2.2012,44.7,40.28,3.8618,27.36,28.41,71.98,45.58,0.0,88.75,2,55.36,26.34,-3.9,0.0,,8,,20261209
+USNZY,Usinas Siderúrgicas de Minas Gerais S.A.,Basic Materials,Steel,PNK,0.83,53639,1021682432,0.0593,1.11,1.43,-4.687,-41.7,-58.87,-29.21,-42.71,0.0,6.25,4,2.35,0.79,-64.68,0.0,,8,,20261209
+OSW,OneSpaWorld Holdings Limited,Consumer Cyclical,Leisure,NCM,32.65,891925,3268425472,0.9616,28.04,25.18,4.7907,50.87,38.03,57.61,49.07,0.0,87.5,2,33.22,19.06,-1.7,0.0,,8,,20261209
+SOTDY,Ströer SE & Co. KGaA,Communication Services,Advertising Agencies,PNK,11.02,1532,2458782464,0.1656,10.82,10.36,1.2321,5.8,7.0,-0.96,3.52,0.0,51.25,2,12.83,9.0,-14.14,0.0,,8,,20261209
+HTO,H2O America,Utilities,Utilities - Regulated Water,NASDAQ,59.1,674342,2855652352,1.524,59.21,59.03,-0.075,-2.67,5.21,20.35,9.29,0.0,45.75,3,67.09,46.39,-11.91,0.0,,8,,20261209
+AOZOY,"Aozora Bank, Ltd.",Financial Services,Banks - Regional,PNK,4.56,203,2523828480,0.0766,4.98,4.53,-5.5422,-10.01,16.57,16.36,9.84,0.0,25.0,3,5.67,3.7,-19.72,0.0,,8,,20261209
+HMSNF,Hammerson Plc,Real Estate,REIT - Retail,PNK,4.27,31,2490801152,0.0287,4.42,4.6,-5.2412,-12.33,5.37,9.32,2.52,0.0,24.0,4,5.2,3.68,-17.81,0.0,,8,,20261209
+FBNC,First Bancorp,Financial Services,Banks - Regional,NASDAQ,57.55,217345,2382525696,1.6935,62.07,60.67,-2.6674,-5.15,-2.13,7.98,1.16,0.0,19.5,4,67.74,49.98,-15.04,0.0,,8,,20261209
+BBT,Beacon Financial Corporation,Financial Services,Banks - Regional,NYSE,28.54,1041589,2377477888,0.7635,29.26,29.46,-0.9371,-2.41,0.42,11.61,4.19,0.0,61.5,3,32.83,25.54,-13.07,0.0,,8,,20261209
+BVNRY,Bavarian Nordic A/S,Healthcare,Biotechnology,PNK,12.83,3901,2858924800,0.2238,11.99,10.38,3.7755,27.13,39.18,23.47,29.89,0.0,83.75,2,12.97,8.67,-1.08,0.0,,8,,20261209
+AMBP,Ardagh Metal Packaging S.A.,Consumer Cyclical,Packaging & Containers,NYSE,4.45,1756455,2659792896,0.1337,4.45,4.28,0.0182,-0.39,18.32,17.98,13.51,0.0,58.75,2,5.47,3.74,-18.65,0.0,,8,,20261209
+CLBEY,"Calbee, Inc.",Consumer Defensive,Packaged Foods,PNK,5.3,412,2565978112,0.0774,5.01,4.74,3.7139,14.48,23.34,8.94,15.37,0.0,78.75,2,5.56,4.05,-4.68,0.0,,8,,20261209
+BGAOF,Proximus PLC,Communication Services,Telecom Services,PNK,6.95,4,2245319680,0.0003,6.96,7.42,-46.5709,4.04,-3.7,-20.34,-8.42,0.0,24.0,4,8.47,6.53,-17.95,0.0,,8,,20261209
+ANDE,"The Andersons, Inc.",Consumer Defensive,Food Distribution,NASDAQ,42.27,409225,1422915456,2.0006,57.25,67.13,-7.4893,-35.8,-39.83,-21.19,-31.37,0.0,6.25,4,82.11,41.95,-48.52,0.0,,8,,20261209
+CLDX,"Celldex Therapeutics, Inc.",Healthcare,Biotechnology,NCM,27.94,1407409,2194548736,1.4135,29.8,33.3,-1.3149,-23.2,-4.38,-11.91,-12.1,0.0,8.75,4,45.14,22.33,-38.1,0.0,,8,,20261209
+ROG,Rogers Corporation,Technology,Electronic Components,NYSE,119.16,243417,2120504704,6.4229,132.24,130.46,-2.0372,-3.36,-14.14,30.2,6.29,0.0,22.0,4,169.0,85.29,-29.49,0.0,,8,,20261209
+REMYF,Rémy Cointreau SA,Consumer Defensive,Beverages - Wineries & Distilleries,PNK,62.24,232,3275242240,0.4724,54.02,49.32,17.4057,29.23,26.69,44.26,34.36,0.0,75.0,2,62.24,40.01,0.0,0.0,,8,,20261209
+TGB,Trekor Metals Limited,Basic Materials,Copper,NYSE,6.17,4433054,2263005952,0.3652,7.32,7.45,-3.1391,-26.15,-4.86,9.64,-4.39,0.0,7.5,4,9.82,5.03,-37.17,0.0,,8,,20261209
+IWGFF,International Workplace Group plc,Real Estate,Real Estate Services,PNK,2.93,49855,2729196800,0.0644,2.64,2.56,4.4422,26.13,23.31,-9.76,10.79,0.0,90.0,2,3.53,2.15,-17.0,0.0,,8,,20261209
+ENDTF,Canoe EIT Income Fund,Financial Services,Asset Management,PNK,12.67,4953,2440343296,0.0664,12.4,12.09,4.1154,4.64,7.71,12.21,8.74,0.0,76.25,2,12.97,10.3,-2.31,0.0,,8,,20261209
+KYN,"Kayne Anderson Energy Infrastructure Fund, Inc.",Financial Services,Asset Management,NYSE,14.04,345917,2374529536,0.2851,13.77,13.7,0.9405,0.4,6.23,14.6,8.12,0.0,65.0,2,15.17,11.59,-7.45,0.0,,8,,20261209
+ICHR,"Ichor Holdings, Ltd.",Technology,Semiconductor Equipment & Materials,NASDAQ,25.9,1050541,973226240,2.8722,40.24,60.13,-4.9921,-50.5,-62.6,40.3,-18.42,0.0,10.0,4,113.58,16.61,-77.2,0.0,,8,,20261209
+NBTB,NBT Bancorp Inc.,Financial Services,Banks - Regional,NASDAQ,48.2,308943,2498114304,0.9703,51.03,47.83,-2.912,-0.27,4.94,11.74,6.36,0.0,30.0,3,55.35,39.96,-12.92,0.0,,8,,20261209
+NZF,Nuveen Municipal Credit Income Fund,Financial Services,Asset Management,NYSE,10.39,1246675,2040460928,0.1904,10.86,11.64,-2.4902,-4.19,-13.29,-18.54,-13.11,0.0,19.5,4,13.02,10.37,-20.2,0.0,,8,,20261209
+DNOW,DNOW Inc.,Industrials,Industrial Distribution,NYSE,13.62,2402920,2455322624,0.5217,14.78,13.9,-2.2205,-10.86,2.19,-9.14,-5.61,0.0,23.25,4,17.26,10.94,-21.09,0.0,,8,,20261209
+MRPLY,Mr Price Group Limited,Consumer Cyclical,Apparel Retail,PNK,10.32,295,2654028288,0.0937,10.43,9.97,-1.2108,7.54,10.17,-23.06,-3.78,0.0,62.0,3,12.76,8.72,-19.12,0.0,,8,,20261209
+WERN,"Werner Enterprises, Inc.",Industrials,Trucking,NASDAQ,25.69,897035,1540118528,1.0498,29.25,34.94,-3.394,-28.93,-39.29,-18.49,-28.38,0.0,13.75,4,47.49,25.14,-45.9,0.0,,8,,20261209
+PRRFY,Premier Foods plc,Consumer Defensive,Packaged Foods,PNK,12.26,175,2109878784,0.2011,13.03,12.98,-3.8096,-0.62,-3.0,-4.77,-3.11,0.0,38.25,3,14.6,10.5,-16.03,0.0,,8,,20261209
+TMDX,"TransMedics Group, Inc.",Healthcare,Medical Devices,NASDAQ,93.78,939498,3257343488,4.6332,82.86,88.5,2.3558,13.3,27.46,-38.08,-2.3,0.0,91.25,3,151.85,60.1,-38.24,0.0,,8,,20261209
+AESI,Atlas Energy Solutions Inc.,Energy,Oil & Gas Equipment & Services,NYSE,5.54,4426641,693928192,0.6372,8.1,12.66,-4.0102,-57.25,-65.24,-51.1,-57.59,0.0,12.5,4,20.13,4.54,-72.48,0.0,,8,,20261209
+DAC,Danaos Corporation,Industrials,Marine Shipping,NYSE,153.05,163384,2786062080,3.7209,153.83,135.1,-0.2098,4.28,20.18,53.73,29.63,0.0,50.75,3,172.76,92.02,-11.41,0.0,,8,,20261209
+MTX,Minerals Technologies Inc.,Basic Materials,Specialty Chemicals,NYSE,57.25,200454,1778657152,1.7807,62.14,70.01,-2.7473,-12.38,-23.69,-9.36,-15.13,0.0,10.0,4,84.34,56.39,-32.12,0.0,,8,,20261209
+SHCAF,Sharp Corporation,Technology,Consumer Electronics,PNK,2.77,25,1798578048,0.0396,3.75,3.91,-24.8118,-19.27,-22.8,-60.61,-37.04,0.0,0.0,4,6.0,2.77,-53.83,0.0,,8,,20261209
+CXT,"Crane NXT, Co.",Industrials,Business Equipment & Supplies,NYSE,55.56,636832,3198469888,2.3403,54.73,48.07,0.3567,14.76,47.48,-9.71,16.42,0.0,85.0,2,63.57,35.71,-12.6,0.0,,8,,20261209
+ALSSF,"Alsea, S.A.B. de C.V.",Consumer Cyclical,Restaurants,PNK,3.0,882,2360668160,0.0192,2.87,2.82,6.9277,21.03,4.67,6.43,9.46,0.0,75.0,2,3.69,2.24,-18.7,0.0,,8,,20261209
+MNR,Mach Natural Resources LP,Energy,Oil & Gas E&P,NYSE,7.96,909369,1356350464,0.3032,9.39,11.52,-4.7152,-30.85,-35.97,-33.68,-33.77,0.0,6.25,4,15.02,7.48,-47.0,0.0,,8,,20261209
+BCC,Boise Cascade Company,Basic Materials,Lumber & Wood Production,NYSE,61.99,358420,2157424384,2.2965,71.19,74.45,-4.0072,-13.32,-9.66,-20.87,-15.06,0.0,7.5,4,91.97,61.63,-32.6,0.0,,8,,20261209
+NSHBY,Nisshinbo Holdings Inc.,Industrials,Conglomerates,PNK,23.43,19,1830230016,0.0784,25.06,26.71,-20.7705,-7.48,-24.04,40.12,5.76,0.0,0.0,4,31.35,15.95,-25.26,0.0,,8,,20261209
+GGGSY,Greggs plc,Consumer Cyclical,Restaurants,PNK,9.81,207,3002065408,0.0604,9.73,7.93,1.3898,25.81,34.16,33.25,31.71,0.0,76.25,2,10.75,6.45,-8.7,0.0,,8,,20261209
+OXINF,Oxford Instruments plc,Technology,Scientific & Technical Instruments,PNK,31.3,47,1704822656,0.1463,35.13,36.65,-26.2022,-4.79,-26.14,25.89,0.01,0.0,0.0,4,45.9,23.79,-31.81,0.0,,8,,20261209
+HE,"Hawaiian Electric Industries, Inc.",Utilities,Utilities - Regulated Electric,NYSE,7.84,3550575,1354187520,0.2847,8.48,12.17,-2.235,-19.35,-40.49,-37.09,-33.84,0.0,7.5,4,17.38,7.55,-54.89,0.0,,8,,20261209
+RUSMF,Russel Metals Inc.,Industrials,Industrial Distribution,PNK,52.18,21060,2864681984,0.8639,58.78,47.56,-7.6354,0.47,20.55,75.25,37.41,0.0,30.0,3,66.95,29.69,-22.06,0.0,,8,,20261209
+OUST,"Ouster, Inc.",Technology,Electronic Components,NASDAQ,28.94,2608039,2112538112,2.9069,33.11,33.68,-1.4345,-15.39,-23.65,10.01,-8.12,0.0,11.25,4,63.79,16.4,-54.63,0.0,,8,,20261209
+GGGSF,Greggs plc,Consumer Cyclical,Restaurants,PNK,27.95,3431,2849642752,0.3995,28.28,23.6,-0.8349,18.88,36.35,18.62,24.89,0.0,63.25,3,31.47,19.5,-11.19,0.0,,8,,20261209
+ABM,ABM Industries Incorporated,Industrials,Specialty Business Services,NYSE,55.14,422187,3232008448,1.166,52.78,45.63,2.028,16.28,27.5,20.11,21.74,0.0,87.5,2,56.26,36.96,-1.99,0.0,,8,,20261209
+AKRTF,Aker Solutions ASA,Energy,Oil & Gas Equipment & Services,PNK,3.69,477,1795069568,0.0257,4.13,4.42,-17.149,-12.33,-22.14,14.2,-5.15,0.0,0.0,4,5.15,2.92,-28.35,0.0,,8,,20261209
+BIRDF,Bird Construction Inc.,Industrials,Engineering & Construction,PNK,56.45,32773,3329525760,2.031,53.89,44.36,1.2604,14.46,35.0,185.09,89.9,0.0,87.5,2,65.21,20.28,-13.43,0.0,,8,,20261209
+CROMF,Crombie Real Estate Investment Trust,Real Estate,REIT - Diversified,PNK,11.58,21732,2184956928,0.0351,11.4,11.65,5.1609,7.14,-2.68,5.41,3.01,0.0,62.0,3,12.5,10.81,-7.36,0.0,,8,,20261209
+TSRYF,Treasury Wine Estates Limited,Consumer Defensive,Beverages - Wineries & Distilleries,PNK,4.22,107,3413715200,0.0474,4.1,3.46,2.4738,16.39,46.74,6.36,23.0,0.0,76.25,2,4.54,2.15,-7.05,0.0,,8,,20261209
+TMC,TMC the metals company Inc.,Basic Materials,Other Industrial Metals & Mining,NASDAQ,2.24,5317815,1267824256,0.2273,2.56,4.27,-1.4217,-42.91,-54.07,-77.27,-60.56,0.0,7.5,4,10.05,1.49,-77.71,0.0,,8,,20261209
+SOTDF,Ströer SE & Co. KGaA,Communication Services,Advertising Agencies,PNK,41.0,35,2286980096,0.0095,41.29,40.87,-30.1943,6.85,3.19,-4.08,1.2,0.0,37.0,3,46.5,40.5,-11.83,0.0,,8,,20261209
+NGCRF,NagaCorp Ltd.,Consumer Cyclical,Resorts & Casinos,PNK,0.22,2459,973057856,0.0054,0.31,0.43,-17.3549,-47.42,-52.88,-72.71,-59.45,0.0,0.0,4,0.68,0.22,-67.65,0.0,,8,,20261209
+AERO,"Grupo Aeromexico, S.A.B. de C.V",Industrials,Airlines,NYSE,15.91,360246,2472141312,0.8205,16.05,15.8,-0.174,5.96,-3.39,-19.74,-7.59,0.0,73.25,3,23.05,12.26,-30.98,0.0,,8,,20261209
+LU,Lufax Holding Ltd,Financial Services,Credit Services,NYSE,7.77,288742,673417280,0.5853,8.29,14.49,-0.8808,-31.03,-40.79,-77.12,-52.88,0.0,10.0,4,32.1,5.85,-75.79,0.0,,8,,20261209
+ETY,Eaton Vance Tax-Managed Diversified Equity Income Fund,Financial Services,Asset Management,NYSE,13.01,363406,2072240768,0.2579,13.5,13.79,-1.9168,-2.23,-5.15,-16.62,-9.01,0.0,31.5,4,15.69,12.31,-17.08,0.0,,8,,20261209
+UA,"Under Armour, Inc.",Consumer Cyclical,Apparel Manufacturing,NYSE,4.35,2675867,1868523008,0.2231,4.68,5.55,-1.4709,-4.62,-21.24,-6.55,-11.21,0.0,8.75,4,7.91,4.07,-44.98,0.0,,8,,20261209
+UAA,"Under Armour, Inc.",Consumer Cyclical,Apparel Manufacturing,NYSE,4.53,9844023,1945841408,0.2366,4.83,5.7,-1.2849,-2.8,-20.4,-7.22,-10.73,0.0,10.0,4,8.15,4.22,-44.42,0.0,,8,,20261209
+NGVT,Ingevity Corporation,Basic Materials,Specialty Chemicals,NYSE,58.65,321023,1981239552,2.2165,65.99,70.04,-3.3102,-9.12,-13.83,4.07,-5.49,0.0,7.5,4,79.29,53.53,-26.03,0.0,,8,,20261209
+PK,Park Hotels & Resorts Inc.,Real Estate,REIT - Hotel & Motel,NYSE,17.37,3600550,3510166784,0.4513,16.14,13.61,2.7346,20.29,28.17,72.07,43.76,0.0,87.5,2,17.41,10.14,-0.26,0.0,,8,,20261209
+VVX,"V2X, Inc.",Industrials,Aerospace & Defense,NYSE,81.79,467744,2564251392,3.0622,75.17,75.2,2.1621,18.49,-3.14,40.46,19.71,0.0,87.5,3,93.98,52.21,-12.97,0.0,,8,,20261209
+ODFJF,Odfjell Drilling Ltd.,Energy,Oil & Gas Drilling,PNK,11.04,410,2647470336,0.1596,8.95,7.71,13.0915,65.37,58.19,110.96,81.09,0.0,78.75,2,12.0,7.98,-8.0,0.0,,8,,20261209
+HNWAF,"Hanwa Co., Ltd.",Industrials,Conglomerates,PNK,11.3,45,2167300096,0.1015,11.11,-3.55,1.8628,-160.87,-166.09,-70.99,-126.74,0.0,62.0,3,12.93,9.15,-12.61,0.0,,8,,20261209
+EXETF,Extendicare Inc.,Healthcare,Medical Care Facilities,PNK,20.87,157534,1983618432,0.4367,19.97,21.83,2.0581,-0.85,-9.25,24.84,6.48,0.0,44.5,3,28.45,12.94,-26.64,0.0,,8,,20261209
+RARE,Ultragenyx Pharmaceutical Inc.,Healthcare,Biotechnology,NASDAQ,18.62,4122311,1897826176,0.8675,16.4,22.1,2.5559,34.87,-17.07,-55.6,-19.5,0.0,65.0,3,36.81,12.73,-49.42,0.0,,8,,20261209
+TBBK,"The Bancorp, Inc.",Financial Services,Banks - Regional,NASDAQ,46.41,593003,1853169920,1.5347,48.02,56.4,-1.0461,-2.48,-13.88,-36.45,-20.06,0.0,22.0,4,73.02,43.43,-36.44,0.0,,8,,20261209
+GRND,Grindr Inc.,Technology,Software - Application,NYSE,15.33,1890465,2709263872,0.7067,14.17,14.03,1.6472,7.43,35.93,6.86,17.18,0.0,63.75,2,18.5,9.73,-17.14,0.0,,8,,20261209
+OSBGF,OSB Group Plc,Financial Services,Mortgage Finance,PNK,6.39,232,2129161984,0.0355,6.77,6.97,-10.8517,-1.39,-0.44,-10.61,-4.74,0.0,12.0,4,8.08,6.39,-20.93,0.0,,8,,20261209
+AEMFF,AEM Holdings Ltd.,Technology,Semiconductor Equipment & Materials,PNK,4.32,11,1379709312,0.1644,7.48,6.2,-19.2172,-34.91,-44.65,291.39,92.2,0.0,0.0,4,8.44,1.1,-48.78,0.0,,8,,20261209
+MH,"McGraw Hill, Inc.",Consumer Defensive,Education & Training Services,NYSE,13.34,619280,2552272896,0.6602,12.83,12.4,0.77,13.39,4.08,-27.47,-6.21,0.0,65.0,3,17.77,8.95,-24.93,0.0,,8,,20261209
+CSIOY,"Casio Computer Co.,Ltd.",Technology,Consumer Electronics,PNK,140.14,67,3073328640,4.871,138.27,121.8,0.3842,3.97,19.78,65.05,33.93,0.0,56.25,2,164.77,78.73,-14.95,0.0,,8,,20261209
+BMRRY,B&M European Value Retail plc,Consumer Defensive,Discount Stores,PNK,18.16,3677,4566820352,0.3189,15.75,11.77,7.551,53.48,71.4,104.67,80.23,0.0,81.25,2,19.16,8.23,-5.22,0.0,,8,,20261209
+BUSE,First Busey Corporation,Financial Services,Banks - Regional,NASDAQ,26.5,836842,2126807168,0.6214,28.66,27.86,-3.4818,-6.78,-3.19,7.75,0.29,0.0,18.25,4,31.7,23.48,-16.4,0.0,,8,,20261209
+BUSEP,First Busey Corporation,Financial Services,Banks - Regional,NASDAQ,24.95,10952,0,0.2537,25.25,25.68,-1.1718,1.27,-1.12,-8.92,-3.64,0.0,31.5,4,26.65,24.6,-6.38,0.0,,8,,20261209
+KGTHY,Krungthai Card Public Company Limited,Financial Services,Credit Services,PNK,10.48,261,2882940672,0.022,10.66,10.06,-8.1791,-2.06,15.72,19.44,12.76,0.0,37.0,3,11.45,7.16,-8.48,0.0,,8,,20261209
+OCDDY,Ocado Group plc,Consumer Defensive,Grocery Stores,PNK,7.55,6526,3162834944,0.2658,8.2,6.12,-2.4352,41.7,39.25,47.05,42.98,0.0,60.0,3,9.44,3.96,-19.98,0.0,,8,,20261209
+ZZHGY,"ZhongAn Online P & C Insurance Co., Ltd.",Financial Services,Insurance - Property & Casualty,PNK,1.03,222,1735357312,0.0032,1.11,1.45,-25.0644,-4.03,-32.86,-54.49,-34.3,0.0,0.0,4,1.98,1.03,-47.98,0.0,,8,,20261209
+GEBHY,Genting Berhad,Consumer Cyclical,Resorts & Casinos,OID,1.61,5589,1239885440,0.1314,1.89,2.67,-2.1637,-32.11,-45.11,-63.72,-49.3,0.0,8.75,4,4.29,1.46,-62.47,0.0,,8,,20261209
+LCID,"Lucid Group, Inc.",Consumer Cyclical,Auto Manufacturers,NASDAQ,2.32,11952292,919306560,0.2707,3.24,5.89,-3.3826,-40.91,-53.73,-89.49,-64.83,0.0,8.75,4,13.33,2.28,-82.6,0.0,,8,,20261209
+ANGGF,Angang Steel Company Limited,Basic Materials,Steel,PNK,0.15,0,1405383168,0.0,0.15,0.18,0.0,4.75,1.22,-49.09,-18.02,0.0,37.0,3,0.26,0.15,-42.31,0.0,,8,,20261209
+SOC,Sable Offshore Corp.,Energy,Oil & Gas Drilling,NYSE,0.58,17041726,120649368,0.1642,2.08,7.73,-9.1632,-83.46,-93.87,-96.5,-92.32,0.0,10.0,4,19.25,0.47,-96.99,0.0,,8,,20261209
+PBH,Prestige Consumer Healthcare Inc.,Healthcare,Drug Manufacturers - Specialty & Generic,NYSE,49.07,604043,2325775872,2.0364,48.4,51.86,0.3267,5.51,2.07,-26.1,-8.34,0.0,77.0,3,71.07,41.77,-30.96,0.0,,8,,20261209
+DRVN,Driven Brands Holdings Inc.,Consumer Cyclical,Auto & Truck Dealerships,NASDAQ,11.06,1153036,1824676736,0.4997,11.55,12.64,-0.9859,-6.98,-15.05,-33.05,-20.23,0.0,20.75,4,17.3,9.8,-36.07,0.0,,8,,20261209
+ASAIY,Sendas Distribuidora S.A.,Consumer Defensive,Grocery Stores,PNK,8.76,41965,2333281024,0.5208,9.91,8.9,-2.196,3.09,7.43,2.2,4.25,0.0,23.25,4,14.44,6.2,-39.32,0.0,,8,,20261209
+NZTCF,Spark New Zealand Limited,Communication Services,Telecom Services,PNK,1.15,5479,2180004608,0.0212,1.11,1.12,2.0712,-1.75,16.09,-7.1,2.35,0.0,51.25,3,1.4,0.95,-17.86,0.0,,8,,20261209
+AMPX,"Amprius Technologies, Inc.",Industrials,Electrical Equipment & Parts,NYSE,7.01,5756982,1027971776,0.6724,8.07,12.89,-1.5835,-24.22,-58.54,-49.23,-46.23,0.0,8.75,4,24.23,5.15,-71.06,0.0,,8,,20261209
+TCHBF,Tecan Group AG,Healthcare,Medical Instruments & Supplies,PNK,291.19,3,3587986944,2.426,287.74,220.09,1.4231,27.51,43.65,71.7,50.83,0.0,75.0,2,315.25,155.25,-7.63,0.0,,8,,20261209
+KOD,Kodiak Sciences Inc.,Healthcare,Biotechnology,NASDAQ,113.87,1814619,7446591488,6.4563,100.19,52.84,2.119,241.85,267.84,361.05,298.63,0.0,90.0,2,123.0,20.88,-7.42,0.0,,8,,20261209
+XIFR,"XPLR Infrastructure, LP",Utilities,Utilities - Renewable,NYSE,5.9,1605215,556209472,0.3059,8.45,10.55,-8.3487,-44.91,-48.09,-40.64,-44.31,0.0,12.5,4,13.25,5.88,-55.47,0.0,,8,,20261209
+FURCF,Forvia SE,Consumer Cyclical,Auto Parts,PNK,9.7,15,1897715072,0.0298,10.22,10.87,-17.5832,-1.64,-23.29,-42.11,-25.41,0.0,0.0,4,16.9,9.7,-42.6,0.0,,8,,20261209
+CEPU,Central Puerto S.A.,Utilities,Utilities - Regulated Electric,NYSE,10.44,304190,1561192704,0.5306,11.24,13.85,-1.5141,-21.47,-28.33,-45.73,-33.57,0.0,13.75,4,18.27,9.61,-42.87,0.0,,8,,20261209
+PENN,"PENN Entertainment, Inc.",Consumer Cyclical,Resorts & Casinos,NASDAQ,19.0,3044596,2550822144,0.6926,16.68,17.44,3.3444,15.41,-5.27,30.7,14.29,0.0,87.5,3,22.36,11.65,-15.03,0.0,,8,,20261209
+TE,T1 Energy Inc.,Industrials,Electrical Equipment & Parts,NYSE,1.19,21300060,366045856,0.2343,2.34,5.3,-4.9058,-71.01,-84.71,-86.37,-81.95,0.0,8.75,4,12.49,0.97,-90.47,0.0,,8,,20261209
+PLUS,ePlus inc.,Technology,Software - Application,NASDAQ,100.81,229067,2618901504,3.6941,94.68,86.64,1.6583,19.25,25.08,6.89,16.35,0.0,86.25,2,106.34,73.09,-5.2,0.0,,8,,20261209
+NKTR,Nektar Therapeutics,Healthcare,Biotechnology,NCM,28.92,1133990,989488640,1.9182,37.75,63.22,-4.6057,-55.8,-47.34,-55.95,-52.9,0.0,11.25,4,109.0,28.61,-73.47,0.0,,8,,20261209
+AGYS,AGYS,Unknown,Unknown,NASDAQ,117.98,273658,0,4.6248,114.24,95.49,0.8086,15.95,32.11,-13.16,9.96,0.0,85.0,2,129.32,61.5,-8.77,0.0,,8,,20261209
